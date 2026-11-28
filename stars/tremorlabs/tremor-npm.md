@@ -1,6 +1,6 @@
 ---
 project: tremor-npm
-stars: 16458
+stars: 16459
 description: |-
     React components to build charts and dashboards
 url: https://github.com/tremorlabs/tremor-npm

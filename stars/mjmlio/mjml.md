@@ -1,6 +1,6 @@
 ---
 project: mjml
-stars: 18300
+stars: 18309
 description: |-
     MJML: the only framework that makes responsive email easy
 url: https://github.com/mjmlio/mjml

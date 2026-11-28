@@ -1,6 +1,6 @@
 ---
 project: mr-boxington
-stars: 785
+stars: 834
 description: |-
     null
 url: https://github.com/jdx/mr-boxington

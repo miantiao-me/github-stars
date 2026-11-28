@@ -1,12 +1,12 @@
 ---
 project: css-doodle
-stars: 6082
+stars: 6085
 description: |-
     A web component for visual art and creative coding
 url: https://github.com/css-doodle/css-doodle
 ---
 
-<a href="https://css-doodle.com"><img src="docs/images/hero.webp" alt="houses, drawn with css-doodle"></a>
+<a href="https://css-doodle.com"><img src="docs/images/hero-v3.webp" alt="hollyhocks against a sunlit wall, drawn with css-doodle"></a>
 
 <h1>css-doodle</h1>
 

@@ -1,6 +1,6 @@
 ---
 project: icalendar
-stars: 1189
+stars: 1194
 description: |-
     icalendar parser library for Python
 url: https://github.com/PyCalendar/icalendar

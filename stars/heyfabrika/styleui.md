@@ -1,6 +1,6 @@
 ---
 project: styleui
-stars: 70
+stars: 71
 description: |-
     null
 url: https://github.com/heyfabrika/styleui

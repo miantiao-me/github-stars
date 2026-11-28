@@ -1,6 +1,6 @@
 ---
 project: Docker-Warp-Socks
-stars: 640
+stars: 639
 description: |-
     Connet to CloudFlare WARP, exposing `socks5` proxy all together.
 url: https://github.com/Mon-ius/Docker-Warp-Socks

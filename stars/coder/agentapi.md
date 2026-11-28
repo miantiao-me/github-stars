@@ -1,6 +1,6 @@
 ---
 project: agentapi
-stars: 1494
+stars: 1492
 description: |-
     HTTP API for Claude Code, Goose, Aider, Gemini, Amp, and Codex
 url: https://github.com/coder/agentapi

@@ -1,6 +1,6 @@
 ---
 project: KnowledgeBaseDNS
-stars: 140
+stars: 141
 description: |-
     AdGuard DNS knowledge base
 url: https://github.com/AdguardTeam/KnowledgeBaseDNS

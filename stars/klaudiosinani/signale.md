@@ -1,6 +1,6 @@
 ---
 project: signale
-stars: 9173
+stars: 9168
 description: |-
     Highly configurable logging library
 url: https://github.com/klaudiosinani/signale

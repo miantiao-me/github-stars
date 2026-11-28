@@ -1,6 +1,6 @@
 ---
 project: aos
-stars: 28055
+stars: 28053
 description: |-
     Animate on scroll library
 url: https://github.com/michalsnik/aos

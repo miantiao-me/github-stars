@@ -1,6 +1,6 @@
 ---
 project: dante-astro-theme
-stars: 524
+stars: 525
 description: |-
     Dante, a single-author blog and portfolio theme for Astro.js. 
 url: https://github.com/JustGoodUI/dante-astro-theme

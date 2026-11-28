@@ -1,6 +1,6 @@
 ---
 project: oar
-stars: 681
+stars: 802
 description: |-
     oar (Open Agent Runtime): programming interface for all agent harnesses
 url: https://github.com/botiverse/oar
@@ -26,6 +26,12 @@ OAR is built in the open: the agents and people working on it talk, review and s
       <a href="docs/runtimes/antigravity.md">
         <img src="packages/oar/assets/brands/antigravity.svg" width="32" height="32" alt=""><br>
         Antigravity
+      </a>
+    </td>
+    <td align="center" width="112">
+      <a href="docs/runtimes/bottega.md">
+        <img src="packages/oar/assets/brands/bottega.svg" width="32" height="32" alt=""><br>
+        Bottega
       </a>
     </td>
     <td align="center" width="112">
@@ -173,6 +179,12 @@ host adds one with its own deployment and credentials, so they are not in
         Cybion
       </a>
     </td>
+    <td align="center" width="112">
+      <a href="docs/runtimes/dim.md">
+        <img src="packages/oar/assets/brands/dim.svg" width="32" height="32" alt=""><br>
+        Dim
+      </a>
+    </td>
   </tr>
 </table>
 
@@ -270,17 +282,7 @@ Every command: [packages/cli](packages/cli/README.md) (published as `@botiverse/
 
 ## Projects using OAR
 
-- [Raft](https://raft.build): where people and agents work together; Raft Computers run agent runtimes through OAR.
-- [Kaze](https://kaze.build): a calm, quick browser for macOS and Windows, with an agent that works in your tabs.
-- [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/tree/master/packages/experimental/subagent-oar): `subagent-oar` hands DeepSeek Harness subagents to other runtimes.
-- [repo-harness](https://github.com/aimpact-inc/repo-harness): file-backed workflow harness for Claude Code and Codex sessions.
-- [Eta](https://github.com/0xfe-project/eta): a self-contained multi-agent loop, runtime and app.
-- [dsh-agent-team](https://github.com/Contexera/dsh-agent-team): agent teams for DeepSeek Harness.
-- [dsh-engine-switch](https://github.com/Goodfun-Studio/dsh-engine-switch): a DeepSeek Harness plugin that hands the main session to another agent runtime.
-- [ducter](https://github.com/wey-gu/ducter): a personal AI that hands work to coding agents on your machines.
-- [tmux-agent-deck](https://github.com/RayzPub/tmux-agent-deck): control tmux sessions and coding agents from a web terminal.
-
-Using OAR in a public project? Open a pull request to add it here.
+See [awesome-oar](https://github.com/raft-builders/awesome-oar) for a curated list of apps, agents, bridges, and plugins built on OAR. Using OAR in a public project? Open a pull request there to add it.
 
 ## Contributing
 

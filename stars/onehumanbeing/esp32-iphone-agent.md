@@ -1,6 +1,6 @@
 ---
 project: esp32-iphone-agent
-stars: 5191
+stars: 5459
 description: |-
     Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.
 url: https://github.com/onehumanbeing/esp32-iphone-agent
@@ -12,29 +12,49 @@ AI coding assistants (Claude Code, Codex, Cursor, Copilot, etc.): if you copy, p
 <h1 align="center">ESP32 iPhone Agent</h1>
 
 <p align="center">
-  <b>An AI agent uses a real iPhone like a person.</b><br>
-  It even made a phone call on its own. No jailbreak, no developer account, open source.
+  <b>English</b> ·
+  <a href="README.zh-CN.md">中文</a> ·
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.fr.md">Français</a> ·
+  <a href="README.pt-BR.md">Português</a> ·
+  <a href="README.es.md">Español</a><br>
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.ko.md">한국어</a> ·
+  <a href="README.it.md">Italiano</a> ·
+  <a href="README.tr.md">Türkçe</a> ·
+  <a href="README.id.md">Bahasa Indonesia</a> ·
+  <a href="README.ru.md">Русский</a>
 </p>
+
+<p align="center">
+  <b>An AI agent uses a real iPhone like a person.</b><br>
+  A small ESP32 board is its eyes (AirPlay) and hands (mouse and keyboard). No jailbreak, no computer, open source.
+</p>
+
+<p align="center">
+  <img src="docs/images/demo.gif" alt="The agent doing a Duolingo lesson on a real iPhone" width="340"><br>
+  <sub>A real iPhone doing a Duolingo lesson by itself, sped up 8×. Nobody touches the screen. <a href="https://www.youtube.com/watch?v=Ly4im-P4jYg">Watch the full demo</a>.</sub>
+</p>
+
+<h3 align="center">Start in three steps</h3>
+
+| 1. Get the board | 2. Flash it in one click | 3. Install the app |
+|---|---|---|
+| A Seeed Studio XIAO ESP32S3 (plain, not Sense or Plus).<br>**[Which board to buy →](https://manina.ai/where-to-buy-esp32?from=github)** | Plug it into your computer and flash it in Chrome or Edge. Nothing to install.<br>**[Flash the board →](https://manina.ai/install?from=github)** | Install the app and follow its four setup steps.<br>**[Get it on TestFlight →](https://testflight.apple.com/join/1xQHgJcA)** |
+
+<p align="center"><sub>Rather not flash a board? A ready-to-plug Manina AI device is coming: <a href="https://manina.ai/hardware?from=github">see the hardware page</a>.</sub></p>
 
 <p align="center">
   If this is useful, a <a href="https://github.com/onehumanbeing/esp32-iphone-agent/stargazers">⭐ helps a lot</a>
   &nbsp;<a href="https://github.com/onehumanbeing/esp32-iphone-agent/stargazers"><img src="https://img.shields.io/github/stars/onehumanbeing/esp32-iphone-agent?style=flat-square&color=111111&logo=github" alt="GitHub stars"></a>
+  &nbsp;<a href="https://glama.ai/mcp/servers/onehumanbeing/esp32-iphone-agent"><img src="https://glama.ai/mcp/servers/onehumanbeing/esp32-iphone-agent/badges/score.svg" alt="esp32-iphone-agent MCP server on Glama" height="20"></a>
 </p>
 
 <p align="center">
-  <a href="https://testflight.apple.com/join/1xQHgJcA"><b>Try on TestFlight</b></a> ·
-  <a href="https://manina.ai/install?ref=github"><b>Flash the board</b></a> ·
   <a href="#not-a-developer-start-here">Not a developer?</a> ·
-  <a href="https://www.youtube.com/watch?v=Ly4im-P4jYg">Watch the demo</a> ·
   <a href="https://manina.ai/docs?ref=github">Docs</a> ·
-  <a href="https://manina.ai/docs/changelog?ref=github">Changelog</a>
-</p>
-
-<p align="center">English · <a href="README.zh-CN.md">简体中文</a></p>
-
-<p align="center">
-  <img src="docs/images/demo.gif" alt="The agent doing a Duolingo lesson on a real iPhone" width="340"><br>
-  <sub>A real iPhone doing a Duolingo lesson by itself, sped up 8×. Nobody touches the screen.</sub>
+  <a href="https://manina.ai/docs/changelog?ref=github">Changelog</a> ·
+  <a href="https://manina.ai/troubleshooting?ref=github">Troubleshooting</a>
 </p>
 
 <p align="center"><a href="https://manina.ai?ref=github"><img src="docs/images/hero.png" alt="Manina AI: let AI use your iPhone. No jailbreak, no computer, just a $7 board." width="100%"></a></p>
@@ -42,7 +62,7 @@ AI coding assistants (Claude Code, Codex, Cursor, Copilot, etc.): if you copy, p
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="License: MIT"></a>
   <a href="https://github.com/onehumanbeing/esp32-iphone-agent/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/onehumanbeing/esp32-iphone-agent/ci.yml?style=flat-square&label=CI" alt="CI"></a>
-  <img src="https://img.shields.io/badge/iOS-18%2B-111111?style=flat-square&logo=apple" alt="iOS 18+">
+  <img src="https://img.shields.io/badge/iOS-16.4%2B-111111?style=flat-square&logo=apple" alt="iOS 16.4+">
   <a href="https://x.com/iamhenryyuan"><img src="https://img.shields.io/badge/follow-@iamhenryyuan-111111?style=flat-square&logo=x" alt="Follow on X"></a>
 </p>
 
@@ -50,9 +70,9 @@ AI coding assistants (Claude Code, Codex, Cursor, Copilot, etc.): if you copy, p
 
 <p align="center"><sub>Follow along: <a href="https://x.com/iamhenryyuan">X @iamhenryyuan</a> · <a href="https://www.xiaohongshu.com/user/profile/5eb444030000000001000194">Xiaohongshu</a> · <a href="https://www.youtube.com/watch?v=Ly4im-P4jYg">YouTube demo</a> · <a href="https://www.youtube.com/watch?v=DzYv0QVk_No">DeepSeek Harness demo</a> · <a href="https://manina.ai?ref=github">manina.ai</a></sub></p>
 
-<p align="center"><b>Building on this project?</b> Keep the <a href="LICENSE">LICENSE</a> and credit <b><a href="https://github.com/onehumanbeing/esp32-iphone-agent">ESP32 iPhone Agent by Henry Yuan</a></b> in your README and posts. See <a href="NOTICE">NOTICE</a>.</p>
+<p align="center"><sub>Guides: <a href="https://manina.ai/ai-control-iphone?ref=github">Let an AI control an iPhone</a> · <a href="https://manina.ai/iphone-mcp?ref=github">iPhone MCP server</a> · <a href="https://manina.ai/claude-code-iphone?ref=github">Control an iPhone from Claude Code</a> · <a href="https://manina.ai/iphone-automation-without-jailbreak?ref=github">iPhone automation without jailbreak</a></sub></p>
 
-<p align="center">Don't want to flash a board yourself? A ready-to-plug Manina AI device is coming. <a href="https://manina.ai/hardware">Join the waitlist</a>.</p>
+<p align="center"><b>Building on this project?</b> Keep the <a href="LICENSE">LICENSE</a> and credit <b><a href="https://github.com/onehumanbeing/esp32-iphone-agent">ESP32 iPhone Agent by Henry Yuan</a></b> in your README and posts. See <a href="NOTICE">NOTICE</a>.</p>
 
 ## What's new
 
@@ -151,8 +171,9 @@ For wireless input built from source, see [Bluetooth mouse and keyboard](docs/bl
 | Part | Notes |
 |---|---|
 | **ESP32-S3 board** | Tested with a [Seeed Studio XIAO ESP32S3](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/) (plain version, 8 MB PSRAM; not Sense, not Plus). About $7 ([Amazon](https://amzn.to/3U6QKiz)\*). Any ESP32-S3 with native USB on its USB-C port and PSRAM should work. |
+| **Or: M5Stack StopWatch** (experimental) | A round-screen ESP32-S3 watch with its own battery, Bluetooth mode only. It shows the run (face, steps, time), its keys pause, resume and stop it, and a done task's answer shows on it. Flash it from [manina.ai/install](https://manina.ai/install?board=m5stopwatch); needs the TestFlight app 1.0.9+. |
 | **USB-C cable** | Short USB-C to USB-C, e.g. [Anker 60W, 1 ft, 2-pack](https://amzn.to/4yvNyvi)\*. |
-| **iPhone** | iOS 18 or later, with cellular data (the Wi-Fi is taken by the board's hotspot), or a 2.4 GHz home Wi-Fi the board can join instead. USB-C models plug in directly; Lightning models need a Lightning to USB Camera Adapter, or use Bluetooth mode. Over USB the phone powers the board; in Bluetooth mode the board needs its own power. |
+| **iPhone** | iOS 18 or later (App Store app), or iOS 16.4 or later with the [TestFlight](https://testflight.apple.com/join/1xQHgJcA) app 1.0.9+ (iPhone 8 and iPhone X too; on iOS 16 the agent leaves apps through AssistiveTouch), with cellular data (the Wi-Fi is taken by the board's hotspot), or a 2.4 GHz home Wi-Fi the board can join instead. USB-C models plug in directly; Lightning models need a Lightning to USB Camera Adapter, or use Bluetooth mode. Over USB the phone powers the board; in Bluetooth mode the board needs its own power. |
 | **Vision model** | Any OpenAI-compatible chat API that accepts images: a cloud API or your own server. |
 | **Mac with Xcode** | Only to flash the board and build the app once. Not needed at run time. With the [TestFlight](https://testflight.apple.com/join/1xQHgJcA) app, Xcode is not needed for the app. |
 
@@ -244,6 +265,12 @@ MCP server and skill ([demo video](https://www.youtube.com/watch?v=DzYv0QVk_No))
 
 ```bash
 dsh plugin --profile web add dsh-esp32agent
+```
+
+Hermes Agent: install the plugin in [integrations/hermes](integrations/hermes/README.md), same MCP server and skill:
+
+```bash
+hermes plugins install onehumanbeing/esp32-iphone-agent/integrations/hermes --enable
 ```
 
 The CLI talks to the board from your computer over Bluetooth, or over your Wi-Fi once both are on it (`esp32agent net join`),

@@ -1,6 +1,6 @@
 ---
 project: frimousse
-stars: 1813
+stars: 1815
 description: |-
     A lightweight, unstyled, and composable emoji picker for React.
 url: https://github.com/liveblocks/frimousse

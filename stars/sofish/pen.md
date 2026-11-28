@@ -1,6 +1,6 @@
 ---
 project: pen
-stars: 4791
+stars: 4788
 description: |-
     enjoy live editing (+markdown)
 url: https://github.com/sofish/pen

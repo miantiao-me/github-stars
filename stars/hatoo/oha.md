@@ -1,6 +1,6 @@
 ---
 project: oha
-stars: 10712
+stars: 10763
 description: |-
     Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation.
 url: https://github.com/hatoo/oha

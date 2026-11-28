@@ -1,6 +1,6 @@
 ---
 project: wxocr
-stars: 894
+stars: 893
 description: |-
     nothing
 url: https://github.com/golangboy/wxocr

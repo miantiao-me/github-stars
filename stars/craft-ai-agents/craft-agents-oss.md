@@ -1,6 +1,6 @@
 ---
 project: craft-agents-oss
-stars: 7336
+stars: 7341
 description: |-
     null
 url: https://github.com/craft-ai-agents/craft-agents-oss
@@ -42,8 +42,6 @@ We built Craft Agents because we wanted a better, more opinionated (and preferab
 **How do I connect to Linear, Gmail, Slack...?**
 Tell the agent "add Linear as a source." It finds public APIs and MCP servers, reads their docs, sets up credentials, and configures everything. No config files, no setup wizards.
 
-[Check out how I just connected to Slack →](https://thecraftagents.com/s/DRNQEiy8w2e1v5LPgKl8b)
-
 **I already have my MCP config JSON.**
 Paste it. The agent handles the rest.
 
@@ -58,8 +56,6 @@ Craft Agents connects to anything. We have it hooked up to a direct Postgres DB 
 
 **How do I import my Claude Code skills and MCPs?**
 Tell the agent you want to import your skills from Claude Code. It handles the migration.
-
-[Here I imported all my skills in one go →](https://thecraftagents.com/s/gWCFqwhObFWaNJIEJmd6j)
 
 **How do I create a new skill?**
 Describe what the skill should do, give it context. The agent takes care of the rest.
@@ -414,6 +410,20 @@ SLACK_OAUTH_CLIENT_SECRET=your-slack-client-secret
 ```
 
 **Note:** Google OAuth credentials are NOT baked into the build. Users provide their own credentials via source configuration. See the [Google OAuth Setup](#google-oauth-setup-gmail-calendar-drive) section below.
+
+**Microsoft without `MICROSOFT_OAUTH_CLIENT_ID`:** a Microsoft source can bring its own app registration instead. Register an app in the Microsoft Entra admin center with the redirect URIs `https://thecraftagents.com/auth/callback` and `http://localhost/callback` under **Mobile and desktop applications** (no client secret), then add its IDs to the source's `config.json`:
+
+```json
+{
+  "api": {
+    "microsoftService": "outlook",
+    "microsoftOAuthClientId": "your-application-client-id",
+    "microsoftTenantId": "your-directory-tenant-id"
+  }
+}
+```
+
+`microsoftTenantId` is needed only for a single-tenant app. Full steps: [Microsoft App Setup](https://thecraftagents.com/docs/source-guides/microsoft-oauth-setup).
 
 ### Google OAuth Setup (Gmail, Calendar, Drive, YouTube, Search Console)
 

@@ -1,6 +1,6 @@
 ---
 project: discourse
-stars: 48105
+stars: 48131
 description: |-
     A platform for community discussion. Free, open, simple.
 url: https://github.com/discourse/discourse

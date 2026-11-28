@@ -1,6 +1,6 @@
 ---
 project: scenejs
-stars: 2787
+stars: 2790
 description: |-
     🎬 Scene.js is JavaScript & CSS timeline-based animation library
 url: https://github.com/daybrush/scenejs

@@ -1,6 +1,6 @@
 ---
 project: luci-app-bandix
-stars: 1019
+stars: 1027
 description: |-
     A network traffic monitoring application for OpenWrt
 url: https://github.com/timsaya/luci-app-bandix

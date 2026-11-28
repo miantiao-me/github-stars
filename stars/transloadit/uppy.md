@@ -1,6 +1,6 @@
 ---
 project: uppy
-stars: 31086
+stars: 31094
 description: |-
     The next open source file uploader for web browsers :dog: 
 url: https://github.com/transloadit/uppy

@@ -1,6 +1,6 @@
 ---
 project: asuswrt-merlin.ng
-stars: 6293
+stars: 6299
 description: |-
     Third party firmware for Asus routers (main development)
 url: https://github.com/Asuswrt-Merlin/asuswrt-merlin.ng

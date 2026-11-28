@@ -1,6 +1,6 @@
 ---
 project: microsandbox
-stars: 9165
+stars: 9255
 description: |-
     🧱 easy, fast, programmable and local-first microVM runtime and library
 url: https://github.com/superradcompany/microsandbox
@@ -36,6 +36,18 @@ url: https://github.com/superradcompany/microsandbox
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache 2.0-blue.svg?style=for-the-badge" alt="Apache 2.0 License"></a>
 </div>
 
+
+<br />
+
+<div align="center">
+  <a href="https://microsandbox.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/microsandbox-cloud-banner-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/microsandbox-cloud-banner-light.png">
+      <img width="100%" src="./assets/microsandbox-cloud-banner-dark.png" alt="we are launching microsandbox cloud. learn more.">
+    </picture>
+  </a>
+</div>
 
 <br />
 
@@ -160,7 +172,7 @@ The `msb` CLI provides a complete interface for managing sandboxes, snapshots, i
 > ```sh
 > # Snapshot now, resume later.
 > msb snap create --sandbox app --full -o snapshot.msb
-> msb snap restore snapshot.msb --name app3
+> msb create --from-snapshot ./snapshot.msb --name app3
 > ```
 >
 > ```sh
@@ -221,8 +233,8 @@ The `msb` CLI provides a complete interface for managing sandboxes, snapshots, i
 >
 > Run:<br />
 > · `msb --help` for quick help menu. <br />
-> · `msb --tree` for complete command hierarchy and descriptions. <br />
-> · `msb <command> --tree` for a specific command tree.
+> · `msb --tree` for the complete command hierarchy and descriptions. <br />
+> · `msb --tree -CL 2` for a compact two-level view.
 
 <br />
 

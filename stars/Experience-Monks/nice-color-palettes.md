@@ -1,6 +1,6 @@
 ---
 project: nice-color-palettes
-stars: 980
+stars: 981
 description: |-
     nice colour palettes as JSON
 url: https://github.com/Experience-Monks/nice-color-palettes

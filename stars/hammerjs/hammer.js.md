@@ -1,129 +1,93 @@
 ---
 project: hammer.js
-stars: 24319
+stars: 24317
 description: |-
     A javascript library for multi-touch gestures :// You can touch this
 url: https://github.com/hammerjs/hammer.js
 ---
 
-# [hammer.js][hammerjs-url]  [![NPM Version][npm-image]][npm-url]  [![NPM Downloads][downloads-image]][downloads-url]  [![Build Status][travis-image]][travis-url]
-> A JavaScript library for detecting touch gestures.
+# Hammer.js
 
+[![CI](https://github.com/hammerjs/hammer.js/actions/workflows/ci.yml/badge.svg)](https://github.com/hammerjs/hammer.js/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/hammerjs.svg)](https://www.npmjs.com/package/hammerjs)
+
+A JavaScript library for multi-touch gestures.
+
+Visit [hammerjs.github.io](https://hammerjs.github.io) for detailed documentation.
 
 ## Installation
-### NPM
-```sh
-npm install --save hammerjs
+
+```bash
+npm install hammerjs
 ```
 
-**or**
+Or download the pre-built bundle from [GitHub Releases](https://github.com/hammerjs/hammer.js/releases) or load it from a CDN:
 
-### Yarn
-```sh
-yarn add hammerjs
+```html
+<script src="https://cdn.jsdelivr.net/npm/hammerjs/hammer.min.js"></script>
 ```
-
-**or**
-
-### CDN
-[https://cdnjs.com/libraries/hammer.js/](https://cdnjs.com/libraries/hammer.js/)
-
 
 ## Usage
-hammer.js has a quick start option for gestures it already recognizes.
+
+Create a `Hammer` instance on a DOM element to listen for the default gestures (`pan`, `swipe`, `tap`, `doubletap`, and `press`):
+
 ```js
-// Get a reference to an element.
-var square = document.querySelector('.square');
+import Hammer from 'hammerjs';
 
-// Create an instance of Hammer with the reference.
-var hammer = new Hammer(square);
+const element = document.getElementById('my-element');
+const mc = new Hammer(element);
 
-// Subscribe to a quick start event: press, tap, or doubletap.
-// For a full list of quick start events, read the documentation.
-hammer.on('press', function(e) {
-  e.target.classList.toggle('expand');
-  console.log("You're pressing me!");
-  console.log(e);
+mc.on('panleft panright tap press', (ev) => {
+    console.log(ev.type + ' gesture detected.');
 });
 ```
 
-If you want to recognize your own gestures, such as `tripletap`, then you'll have to use these steps:
+For full control over recognizers and how they interact (such as simultaneous gestures or requiring another gesture to fail), use `Hammer.Manager`:
+
 ```js
-// Get a reference to an element.
-var square = document.querySelector('.square');
+const mc = new Hammer.Manager(element);
 
-// Create a manager to manage the element.
-var manager = new Hammer.Manager(square);
+mc.add(new Hammer.Pan({ direction: Hammer.DIRECTION_ALL, threshold: 0 }));
+mc.add(new Hammer.Tap({ event: 'doubletap', taps: 2 }));
+mc.add(new Hammer.Tap());
 
-// Create a recognizer.
-var TripleTap = new Hammer.Tap({
-  event: 'tripletap',
-  taps: 3
+mc.get('doubletap').recognizeWith('tap');
+mc.get('tap').requireFailure('doubletap');
+
+mc.on('doubletap', (ev) => {
+    console.log('doubletap', ev);
 });
 
-// Add the recognizer to the manager.
-manager.add(TripleTap);
-
-// Subscribe to the event.
-manager.on('tripletap', function(e) {
-  e.target.classList.toggle('expand');
-  console.log("You're triple tapping me!");
-  console.log(e);
+mc.on('tap', (ev) => {
+    console.log('tap', ev);
 });
 ```
 
+## Building & Testing
 
-## Examples
-- [tap][tap]
-- [double tap][double-tap]
-- [press][press]
-- [swipe][swipe]
+Requires **Node.js >= 22**.
 
+```bash
+npm install
+npm test       # runs ESLint and the QUnit suite in headless Chrome
+npm run lint   # runs ESLint only
+npm run build  # builds hammer.js, hammer.min.js, sourcemaps, and runs tests
+```
 
-## Documentation
-For further information regarding hammer.js, please read our [documentation][hammerjs-url].
+## Contributing
 
+Read the [contributing guidelines](./CONTRIBUTING.md) before opening an issue or pull request.
 
-## Contributions  [![Github Issues][issues-image]][issues-url]  [![Github PRs][pulls-image]][pulls-url]  [![Slack][slack-image]][slack-url]
-Feel encouraged to report issues or submit pull requests. When you're ready to do either, read our [contribution guidelines][contribution-guidelines]. If you're looking for another form of contribution, we love help answering questions on our [slack channel][slack-url].
+For pull requests:
 
+- Use [Angular-style commit messages](https://github.com/angular/angular.js/blob/v1.4.8/CONTRIBUTING.md#commit)
+- Make changes in `src/` and `tests/` (do not commit rebuilt `hammer.js` / `hammer.min.js` bundles)
+- Add or update unit tests for any bug fix or behavior change
+- Run `npm test` to verify linting and all unit tests pass
+
+For maintainers cutting a release, see [RELEASING.md](./RELEASING.md).
 
 ## License
-[MIT][license]
 
-[hammerjs-url]: http://hammerjs.github.io
-
-[npm-image]: https://img.shields.io/npm/v/hammerjs.svg
-[npm-url]: https://npmjs.org/package/hammerjs
-
-[travis-image]: https://img.shields.io/travis/stream-utils/raw-body/master.svg
-[travis-url]: https://travis-ci.org/hammerjs/hammer.js
-
-[downloads-image]: https://img.shields.io/npm/dm/hammerjs.svg
-[downloads-url]: https://npmjs.org/package/hammerjs
-
-
-<!-- Examples -->
-[tap]: https://codepen.io/choskim/pen/WZggmg
-[double-tap]: https://codepen.io/choskim/pen/vezzwZ
-[press]: https://codepen.io/choskim/pen/RLYebL
-[pan]: ''
-[swipe]: https://codepen.io/choskim/pen/rGZqxa
-[pinch]: ''
-[rotate]: ''
-
-
-<!-- Contributions -->
-[issues-image]: https://img.shields.io/github/issues/hammerjs/hammer.js.svg
-[issues-url]: https://github.com/hammerjs/hammer.js/issues
-
-[pulls-image]: https://img.shields.io/github/issues-pr/hammerjs/hammer.js.svg
-[pulls-url]: https://github.com/hammerjs/hammer.js/pulls
-
-[slack-image]: https://hammerjs.herokuapp.com/badge.svg
-[slack-url]: https://hammerjs.herokuapp.com/
-
-[contribution-guidelines]: ./CONTRIBUTING.md
-
-[license]: ./LICENSE.md
+Licensed under the [MIT License](./LICENSE.md).
 

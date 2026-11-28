@@ -1,29 +1,56 @@
 ---
 project: jimp
-stars: 14673
+stars: 14708
 description: |-
-    An image processing library written entirely in JavaScript for Node, with zero external or native dependencies.
+    Image processing in pure JavaScript for Node.js and the browser, with zero native dependencies.
 url: https://github.com/jimp-dev/jimp
 ---
 
 <div align="center">
-  <img width="200" height="200"
-    src="https://s3.amazonaws.com/pix.iemoji.com/images/emoji/apple/ios-11/256/crayon.png">
-  <h1>Jimp</h1>
+  <img width="420" alt="Jimp" src=".github/assets/jimp-logo.svg">
   <p>JavaScript Image Manipulation Program</p>
-  <p>An image processing library for Node written entirely in JavaScript, with zero native dependencies</p>
+  <p>An image processing library for Node and the browser written entirely in JavaScript, with zero native dependencies</p>
+  <p><a href="https://jimp-dev.github.io/jimp/">Documentation</a> · <a href="https://jimp-dev.github.io/jimp/guides/getting-started/">Getting Started</a> · <a href="https://jimp-dev.github.io/jimp/playground/">Playground</a></p>
 </div>
+
+## Installation
+
+```bash
+npm install jimp
+```
+
+Jimp 2.0 needs Node.js 22 or later.
+
+## Usage
+
+```js
+import { Jimp } from "jimp";
+
+const image = await Jimp.read("test.png");
+
+image.resize({ w: 256 });
+
+await image.write("test-small.png");
+```
+
+Methods like `resize` only change the image in memory, so call `write` (or `getBuffer`) to save the result. To start from a blank image, use `new Jimp({ width, height, color })`. To load an image you already have in memory, use `await Jimp.fromBuffer(buffer)`. See [Getting Started](https://jimp-dev.github.io/jimp/guides/getting-started/).
+
+[Read the full docs](https://jimp-dev.github.io/jimp/). Upgrading? See the [v2 migration guide](https://jimp-dev.github.io/jimp/guides/migrate-to-v2/) if you're on 1.x, or the [v1 migration guide](https://jimp-dev.github.io/jimp/guides/migrate-to-v1/) if you're on v0.
 
 ## Custom Jimp
 
-If you want to extend jimp or omit types or functions visit [@jimp/custom](./packages/custom).
+If you want to extend jimp or omit types or functions, create a custom Jimp with `createJimp` from `@jimp/core`. See the [Custom Jimp guide](https://jimp-dev.github.io/jimp/guides/custom-jimp/).
 
 - Add file-types or switch encoder/decoders
-- Add add/remove plugins (image manipulation methods)
+- Add or remove plugins (image manipulation methods)
 
 ## Contributing
 
 Please read the [CONTRIBUTING documentation](CONTRIBUTING.md).
+
+## Security
+
+To report a vulnerability, please follow the [security policy](SECURITY.md). Don't open a public issue.
 
 ## Contributors ✨
 
@@ -224,6 +251,9 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
   </tr>
   <tr>
     <td align="center"><a href="http://www.benmccann.com/"><img src="https://avatars.githubusercontent.com/u/322311?v=4?s=100" width="100px;" alt=""/><br /><sub><b>Ben McCann</b></sub></a><br /><a href="https://github.com/jimp-dev/jimp/commits?author=benmccann" title="Code">💻</a></td>
+    <td align="center"><a href="https://ilyas.life/"><img src="https://avatars.githubusercontent.com/u/93825870?v=4?s=100" width="100px;" alt=""/><br /><sub><b>Ilyas Landikov</b></sub></a><br /><a href="https://github.com/jimp-dev/jimp/commits?author=ilandikov" title="Code">💻</a></td>
+    <td align="center"><a href="https://about.bishwajeetparhi.dev/"><img src="https://avatars.githubusercontent.com/u/62933155?v=4?s=100" width="100px;" alt=""/><br /><sub><b>Bishwajeet Parhi</b></sub></a><br /><a href="https://github.com/jimp-dev/jimp/commits?author=2002Bishwajeet" title="Documentation">📖</a></td>
+    <td align="center"><a href="https://github.com/Shrusti-pk"><img src="https://avatars.githubusercontent.com/u/334113427?v=4?s=100" width="100px;" alt=""/><br /><sub><b>Shrusti-pk</b></sub></a><br /><a href="https://github.com/jimp-dev/jimp/commits?author=Shrusti-pk" title="Tests">⚠️</a> <a href="https://github.com/jimp-dev/jimp/commits?author=Shrusti-pk" title="Code">💻</a></td>
   </tr>
 </table>
 

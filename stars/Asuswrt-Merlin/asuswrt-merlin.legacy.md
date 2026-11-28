@@ -1,6 +1,6 @@
 ---
 project: asuswrt-merlin.legacy
-stars: 6747
+stars: 6746
 description: |-
     Enhanced version of Asus's router firmware (Asuswrt) (legacy code base)
 url: https://github.com/Asuswrt-Merlin/asuswrt-merlin.legacy

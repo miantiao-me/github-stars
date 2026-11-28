@@ -1,6 +1,6 @@
 ---
 project: Google-Chinese-Results-Blocklist
-stars: 7442
+stars: 7440
 description: |-
     我终于能用谷歌搜中文了……
 url: https://github.com/cobaltdisco/Google-Chinese-Results-Blocklist

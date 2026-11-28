@@ -1,6 +1,6 @@
 ---
 project: remark
-stars: 9042
+stars: 9048
 description: |-
     markdown processor powered by plugins part of the @unifiedjs collective
 url: https://github.com/remarkjs/remark

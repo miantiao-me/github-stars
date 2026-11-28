@@ -1,6 +1,6 @@
 ---
 project: WhatsNewKit
-stars: 4440
+stars: 4439
 description: |-
     Showcase your awesome new app features 📱
 url: https://github.com/SvenTiigi/WhatsNewKit

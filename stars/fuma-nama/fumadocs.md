@@ -1,6 +1,6 @@
 ---
 project: fumadocs
-stars: 13681
+stars: 13730
 description: |-
     The beautiful & flexible React.js docs framework.
 url: https://github.com/fuma-nama/fumadocs

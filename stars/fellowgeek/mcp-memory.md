@@ -1,6 +1,6 @@
 ---
 project: mcp-memory
-stars: 224
+stars: 225
 description: |-
     An OKF-backed Model Context Protocol (MCP) server delivering persistent long-term memory and SQLite FTS5 search for AI agents.
 url: https://github.com/fellowgeek/mcp-memory

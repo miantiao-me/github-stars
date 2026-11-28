@@ -1,6 +1,6 @@
 ---
 project: countries
-stars: 6279
+stars: 6282
 description: |-
     World countries in JSON, YAML, CSV and XML. Any help is welcome!
 url: https://github.com/mledoze/countries

@@ -1,6 +1,6 @@
 ---
 project: astro
-stars: 64117
+stars: 64289
 description: |-
     The web framework for content-driven websites.
 url: https://github.com/withastro/astro

@@ -1,6 +1,6 @@
 ---
 project: movies
-stars: 2224
+stars: 2223
 description: |-
     🍿 A TMDB client built with Nuxt
 url: https://github.com/nuxt/movies

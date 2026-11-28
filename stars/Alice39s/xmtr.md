@@ -1,6 +1,6 @@
 ---
 project: xmtr
-stars: 51
+stars: 52
 description: |-
     Meet xmtr, a better alternative to mtr. Run probes against multiple targets in parallel and export clean, easy-to-read MTR visualizations in one-click.
 url: https://github.com/Alice39s/xmtr

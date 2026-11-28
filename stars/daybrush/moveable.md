@@ -1,6 +1,6 @@
 ---
 project: moveable
-stars: 10767
+stars: 10763
 description: |-
     Moveable! Draggable! Resizable! Scalable! Rotatable! Warpable! Pinchable! Groupable! Snappable!
 url: https://github.com/daybrush/moveable

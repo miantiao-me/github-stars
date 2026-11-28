@@ -1,6 +1,6 @@
 ---
 project: pouchdb
-stars: 17633
+stars: 17635
 description: |-
     :kangaroo: - PouchDB is a pocket-sized database.
 url: https://github.com/apache/pouchdb

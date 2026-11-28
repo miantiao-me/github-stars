@@ -1,6 +1,6 @@
 ---
 project: cacheable
-stars: 2013
+stars: 2014
 description: |-
     a robust, scalable, and maintained set of caching packages
 url: https://github.com/jaredwray/cacheable

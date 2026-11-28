@@ -1,6 +1,6 @@
 ---
 project: Cknife
-stars: 2420
+stars: 2419
 description: |-
     Cknife
 url: https://github.com/Chora10/Cknife

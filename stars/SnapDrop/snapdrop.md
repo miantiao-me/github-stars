@@ -1,6 +1,6 @@
 ---
 project: snapdrop
-stars: 19713
+stars: 19712
 description: |-
     A Progressive Web App for local file sharing 
 url: https://github.com/SnapDrop/snapdrop

@@ -1,6 +1,6 @@
 ---
 project: icones
-stars: 7514
+stars: 7519
 description: |-
     ⚡️ Icon Explorer with Instant searching, powered by Iconify
 url: https://github.com/antfu-collective/icones
@@ -37,6 +37,7 @@ Icônes
 ### Features
 
 - **Instant Fuzzy Searching** _- all are done locally, no web queries!_
+  - _Supports the [fzf syntax](https://github.com/junegunn/fzf#search-syntax): `'exact`, `^prefix`, `suffix$`, `!exclude` and `a | b` (click `?` next to the search box)_
 - The **Bag** _- select your icons and pack them into a ready-to-use icon font!_
   - _[svg-packer](https://github.com/antfu/svg-packer) was born from this XD_
 - Copy the usage scripts

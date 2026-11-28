@@ -1,6 +1,6 @@
 ---
 project: defuddle
-stars: 10129
+stars: 10217
 description: |-
     Get the main content of any page as Markdown.
 url: https://github.com/kepano/defuddle

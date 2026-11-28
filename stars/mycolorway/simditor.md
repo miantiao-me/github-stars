@@ -1,6 +1,6 @@
 ---
 project: simditor
-stars: 4994
+stars: 4992
 description: |-
     An Easy and Fast WYSIWYG Editor
 url: https://github.com/mycolorway/simditor

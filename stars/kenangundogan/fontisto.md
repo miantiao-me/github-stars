@@ -1,6 +1,6 @@
 ---
 project: fontisto
-stars: 484
+stars: 483
 description: |-
     The iconic font and CSS toolkit. Fontisto gives you scalable vector icons that can instantly be customized: size, color, drop shadow and anything that can be done with the power of CSS.
 url: https://github.com/kenangundogan/fontisto

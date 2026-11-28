@@ -1,6 +1,6 @@
 ---
 project: validate.js
-stars: 2537
+stars: 2538
 description: |-
     Lightweight JavaScript form validation library inspired by CodeIgniter.
 url: https://github.com/rickharrison/validate.js

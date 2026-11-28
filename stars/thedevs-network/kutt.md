@@ -1,6 +1,6 @@
 ---
 project: kutt
-stars: 11216
+stars: 11222
 description: |-
     Free Modern URL Shortener.
 url: https://github.com/thedevs-network/kutt

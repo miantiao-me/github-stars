@@ -1,6 +1,6 @@
 ---
 project: quill
-stars: 47380
+stars: 47382
 description: |-
     Quill is a modern WYSIWYG editor built for compatibility and extensibility
 url: https://github.com/slab/quill

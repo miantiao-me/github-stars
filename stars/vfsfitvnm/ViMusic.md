@@ -1,6 +1,6 @@
 ---
 project: ViMusic
-stars: 9463
+stars: 9465
 description: |-
     An Android application for streaming music from YouTube Music
 url: https://github.com/vfsfitvnm/ViMusic

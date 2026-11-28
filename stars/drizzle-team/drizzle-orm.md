@@ -1,6 +1,6 @@
 ---
 project: drizzle-orm
-stars: 36337
+stars: 36438
 description: |-
     ORM
 url: https://github.com/drizzle-team/drizzle-orm

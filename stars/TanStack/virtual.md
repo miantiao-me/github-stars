@@ -1,6 +1,6 @@
 ---
 project: virtual
-stars: 7203
+stars: 7214
 description: |-
     🤖 Headless UI for Virtualizing Large Element Lists in JS/TS, React, Solid, Vue and Svelte
 url: https://github.com/TanStack/virtual
@@ -78,15 +78,6 @@ A headless, framework‑agnostic virtualization library for rendering massive li
 
 <table align="center">
   <tr>
-    <td>
-      <a href="https://www.coderabbit.ai/?via=tanstack&dub_id=aCcEEdAOqqutX6OS" >
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TanStack/tanstack.com/main/src/images/coderabbit-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TanStack/tanstack.com/main/src/images/coderabbit-light.svg" />
-          <img src="https://raw.githubusercontent.com/TanStack/tanstack.com/main/src/images/coderabbit-light.svg" height="40" alt="CodeRabbit" />
-        </picture>
-      </a>
-    </td>
     <td>
       <a href="https://www.cloudflare.com?utm_source=tanstack">
         <picture>

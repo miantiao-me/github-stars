@@ -1,6 +1,6 @@
 ---
 project: Second-Me
-stars: 15704
+stars: 15703
 description: |-
     Train your AI self, amplify you, bridge the world
 url: https://github.com/mindverse/Second-Me

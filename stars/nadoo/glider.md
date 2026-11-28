@@ -1,6 +1,6 @@
 ---
 project: glider
-stars: 3707
+stars: 3710
 description: |-
     glider is a forward proxy with multiple protocols support, and also a dns/dhcp server with ipset management features.
 url: https://github.com/nadoo/glider

@@ -3,7 +3,7 @@ project: case-police
 stars: 1423
 description: |-
     🚨 Make the case correct, PLEASE!
-url: https://github.com/antfu/case-police
+url: https://github.com/made-in-common/case-police
 ---
 
 # 🚨 CasePolice

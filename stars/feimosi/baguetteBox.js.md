@@ -1,6 +1,6 @@
 ---
 project: baguetteBox.js
-stars: 2505
+stars: 2504
 description: |-
     :zap: Simple and easy to use lightbox script written in pure JavaScript
 url: https://github.com/feimosi/baguetteBox.js

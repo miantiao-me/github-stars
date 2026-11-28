@@ -1,6 +1,6 @@
 ---
 project: github-cards
-stars: 2142
+stars: 2143
 description: |-
     The unofficial GitHub Cards. Card for your GitHub profile, card for your GitHub repositories.
 url: https://github.com/lepture/github-cards

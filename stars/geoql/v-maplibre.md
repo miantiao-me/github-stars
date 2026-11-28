@@ -1,6 +1,6 @@
 ---
 project: v-maplibre
-stars: 75
+stars: 79
 description: |-
     50+ Vue 3 components for MapLibre GL — deck.gl, LiDAR, COG, spatial indexing, and more
 url: https://github.com/geoql/v-maplibre
@@ -22,12 +22,13 @@ url: https://github.com/geoql/v-maplibre
 | ------------------------------------------ | --------------------------------------- |
 | [@geoql/v-maplibre](./packages/v-maplibre) | Vue 3 components for MapLibre GL        |
 | [mapcn-vue](./packages/mapcn-vue)          | shadcn-vue style map component registry |
+| [site-shell](./packages/site-shell)        | Private Nuxt layer shared by both sites |
 
 ## Apps
 
 | App                           | Description                      |
 | ----------------------------- | -------------------------------- |
-| [docs](./apps/docs)           | API documentation (Docus)        |
+| [docs](./apps/docs)           | API documentation (Nuxt Content) |
 | [mapcn-vue](./apps/mapcn-vue) | mapcn-vue showcase site (Nuxt 4) |
 
 ## For AI Coding Assistants
@@ -50,18 +51,18 @@ That's it for `VMap`, `VMarker`, `VPopup`, all controls (`VControl*`), and every
 
 Add the optional packages below **only** for the layers you actually use. Since **v2.0.0**, the optional-peer layers are imported from dedicated subpaths so the core entry never pulls deck.gl into your bundle (see [migrating to v2](#migrating-to-v200)):
 
-| Feature        | Import path                   | Components                                                                                                                                                                                                                                                                                   | Install                                                                                                             |
-| -------------- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| deck.gl base   | `@geoql/v-maplibre/deck.gl`   | `VLayerDeckgl`, `VLayerDeckglScatterplot`, `VLayerDeckglArc`, `VLayerDeckglLine`, `VLayerDeckglPath`, `VLayerDeckglPolygon`, `VLayerDeckglSolidPolygon`, `VLayerDeckglGeojson`, `VLayerDeckglIcon`, `VLayerDeckglText`, `VLayerDeckglColumn`, `VLayerDeckglBitmap`, `VLayerDeckglPointCloud` | `pnpm add @deck.gl/core @deck.gl/layers @deck.gl/mapbox`                                                            |
-| Aggregation    | `@geoql/v-maplibre/deck.gl`   | `VLayerDeckglHeatmap`, `VLayerDeckglHexagon`, `VLayerDeckglGrid`, `VLayerDeckglGridCell`, `VLayerDeckglContour`, `VLayerDeckglScreenGrid`                                                                                                                                                    | + `@deck.gl/aggregation-layers`                                                                                     |
-| Geo / tiles    | `@geoql/v-maplibre/deck.gl`   | `VLayerDeckglTrips`, `VLayerDeckglMVT`, `VLayerDeckglTile`, `VLayerDeckglTile3D`, `VLayerDeckglTerrain`, `VLayerDeckglH3Hexagon`, `VLayerDeckglH3Cluster`, `VLayerDeckglS2`, `VLayerDeckglGeohash`, `VLayerDeckglQuadkey`, `VLayerDeckglGreatCircle`, `VLayerDeckglWMS`                      | + `@deck.gl/geo-layers`                                                                                             |
-| GeoArrow       | `@geoql/v-maplibre/deck.gl`   | `VLayerDeckglGeoArrowScatterplot`, `VLayerDeckglGeoArrowPath`, `VLayerDeckglGeoArrowPolygon`, `VLayerDeckglGeoArrowSolidPolygon`, `VLayerDeckglGeoArrowText`, `VLayerDeckglGeoArrowTrips`                                                                                                    | + `apache-arrow`                                                                                                    |
-| 3D mesh        | `@geoql/v-maplibre/deck.gl`   | `VLayerDeckglSimpleMesh`, `VLayerDeckglScenegraph`                                                                                                                                                                                                                                           | + `@deck.gl/mesh-layers`                                                                                            |
-| Raster (COG)   | `@geoql/v-maplibre/geotiff`   | `VLayerCog`, `VLayerMultiCog`, `VLayerMosaic`                                                                                                                                                                                                                                                | + `@developmentseed/deck.gl-geotiff @developmentseed/deck.gl-raster @developmentseed/geotiff @developmentseed/proj` |
-| Zarr           | `@geoql/v-maplibre/geotiff`   | `VLayerZarr`                                                                                                                                                                                                                                                                                 | + `@developmentseed/deck.gl-zarr zarrita`                                                                           |
-| Wind particles | `@geoql/v-maplibre/wind`      | `VLayerWindParticle`                                                                                                                                                                                                                                                                         | + `maplibre-gl-wind`                                                                                                |
-| LiDAR          | `@geoql/v-maplibre/lidar`     | `VControlLidar`                                                                                                                                                                                                                                                                              | + `maplibre-gl-lidar`                                                                                               |
-| Starfield      | `@geoql/v-maplibre/starfield` | `VLayerStarfield`                                                                                                                                                                                                                                                                            | + `@geoql/maplibre-gl-starfield three`                                                                              |
+| Feature        | Import path                   | Components                                                                                                                                                                                                                                                                                   | Install                                                                                                                                     |
+| -------------- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| deck.gl base   | `@geoql/v-maplibre/deck.gl`   | `VLayerDeckgl`, `VLayerDeckglScatterplot`, `VLayerDeckglArc`, `VLayerDeckglLine`, `VLayerDeckglPath`, `VLayerDeckglPolygon`, `VLayerDeckglSolidPolygon`, `VLayerDeckglGeojson`, `VLayerDeckglIcon`, `VLayerDeckglText`, `VLayerDeckglColumn`, `VLayerDeckglBitmap`, `VLayerDeckglPointCloud` | `pnpm add @deck.gl/core @deck.gl/layers @deck.gl/mapbox`                                                                                    |
+| Aggregation    | `@geoql/v-maplibre/deck.gl`   | `VLayerDeckglHeatmap`, `VLayerDeckglHexagon`, `VLayerDeckglGrid`, `VLayerDeckglGridCell`, `VLayerDeckglContour`, `VLayerDeckglScreenGrid`                                                                                                                                                    | + `@deck.gl/aggregation-layers`                                                                                                             |
+| Geo / tiles    | `@geoql/v-maplibre/deck.gl`   | `VLayerDeckglTrips`, `VLayerDeckglMVT`, `VLayerDeckglTile`, `VLayerDeckglTile3D`, `VLayerDeckglTerrain`, `VLayerDeckglH3Hexagon`, `VLayerDeckglH3Cluster`, `VLayerDeckglS2`, `VLayerDeckglGeohash`, `VLayerDeckglQuadkey`, `VLayerDeckglGreatCircle`, `VLayerDeckglWMS`                      | + `@deck.gl/geo-layers`                                                                                                                     |
+| GeoArrow       | `@geoql/v-maplibre/deck.gl`   | `VLayerDeckglGeoArrowScatterplot`, `VLayerDeckglGeoArrowPath`, `VLayerDeckglGeoArrowPolygon`, `VLayerDeckglGeoArrowSolidPolygon`, `VLayerDeckglGeoArrowText`, `VLayerDeckglGeoArrowTrips`                                                                                                    | + `apache-arrow`                                                                                                                            |
+| 3D mesh        | `@geoql/v-maplibre/deck.gl`   | `VLayerDeckglSimpleMesh`, `VLayerDeckglScenegraph`                                                                                                                                                                                                                                           | + `@deck.gl/mesh-layers`                                                                                                                    |
+| Raster (COG)   | `@geoql/v-maplibre/geotiff`   | `VLayerCog`, `VLayerMultiCog`, `VLayerMosaic`                                                                                                                                                                                                                                                | + `@developmentseed/deck.gl-geotiff@^0.10 @developmentseed/deck.gl-raster@^0.10 @developmentseed/geotiff@^0.10 @developmentseed/proj@^0.10` |
+| Zarr           | `@geoql/v-maplibre/geotiff`   | `VLayerZarr`                                                                                                                                                                                                                                                                                 | + `@developmentseed/deck.gl-zarr@^0.10 @developmentseed/deck.gl-raster@^0.10 @developmentseed/proj@^0.10 zarrita`                           |
+| Wind particles | `@geoql/v-maplibre/wind`      | `VLayerWindParticle`                                                                                                                                                                                                                                                                         | + `maplibre-gl-wind`                                                                                                                        |
+| LiDAR          | `@geoql/v-maplibre/lidar`     | `VControlLidar`                                                                                                                                                                                                                                                                              | + `maplibre-gl-lidar`                                                                                                                       |
+| Starfield      | `@geoql/v-maplibre/starfield` | `VLayerStarfield`                                                                                                                                                                                                                                                                            | + `@geoql/maplibre-gl-starfield three`                                                                                                      |
 
 See the [Peer Dependencies guide](https://v-maplibre.geoql.in/guide/peer-dependencies) for the full per-component reference.
 
@@ -121,7 +122,7 @@ Associated TypeScript types (e.g. `MosaicSource`, `WindDataPoint`, `LidarControl
 
 ## Development
 
-This monorepo uses [pnpm v11](https://pnpm.io) workspaces. All four projects (`packages/v-maplibre`, `packages/mapcn-vue`, `apps/mapcn-vue`, `apps/docs`) live in a single workspace with a single `pnpm-lock.yaml`.
+This monorepo uses [pnpm v11](https://pnpm.io) workspaces. All five projects (`packages/v-maplibre`, `packages/mapcn-vue`, `packages/site-shell`, `apps/mapcn-vue`, `apps/docs`) live in a single workspace with a single `pnpm-lock.yaml`.
 
 ```bash
 # Install all dependencies in one go
@@ -129,7 +130,7 @@ pnpm install
 
 # Development
 pnpm run dev:lib      # Watch mode for library
-pnpm run dev:docs     # Docus documentation
+pnpm run dev:docs     # API documentation
 pnpm run dev:mapcn    # mapcn-vue site
 
 # Build
@@ -155,13 +156,14 @@ pnpm run release
 v-maplibre/
 ├── packages/
 │   ├── v-maplibre/        # Main library (npm: @geoql/v-maplibre)
+│   ├── site-shell/        # Private Nuxt layer: design shell for both sites
 │   └── mapcn-vue/         # shadcn-vue registry components
 │       ├── components.json           # shadcn-vue standard config
 │       ├── scripts/build-registry.ts # Custom registry builder
 │       ├── registry/new-york/        # Source components (one folder per component)
 │       └── public/r/                 # Generated registry JSONs
 ├── apps/
-│   ├── docs/              # Docus documentation (workspace member, own catalog)
+│   ├── docs/              # API documentation (Nuxt Content, own catalog)
 │   └── mapcn-vue/         # Nuxt 4 showcase site
 ├── package.json           # pnpm workspaces root
 ├── pnpm-workspace.yaml    # Workspace packages + catalogs

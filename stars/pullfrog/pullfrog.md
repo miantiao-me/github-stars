@@ -1,6 +1,6 @@
 ---
 project: pullfrog
-stars: 1469
+stars: 1478
 description: |-
     Open-source model-agnostic BYOK GitHub bot that runs in GitHub Actions
 url: https://github.com/pullfrog/pullfrog

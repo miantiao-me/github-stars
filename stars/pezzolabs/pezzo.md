@@ -1,6 +1,6 @@
 ---
 project: pezzo
-stars: 3287
+stars: 3289
 description: |-
     🕹️ Open-source, developer-first LLMOps platform designed to streamline prompt design, version management, instant delivery, collaboration, troubleshooting, observability and more.
 url: https://github.com/pezzolabs/pezzo

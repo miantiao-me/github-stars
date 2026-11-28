@@ -1,6 +1,6 @@
 ---
 project: ui
-stars: 10888
+stars: 11240
 description: |-
     coss.com/ui is the official design system of Cal.com
 url: https://github.com/cosscom/ui

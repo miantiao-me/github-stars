@@ -1,6 +1,6 @@
 ---
 project: shadcn-svelte
-stars: 9271
+stars: 9267
 description: |-
     shadcn/ui, but for Svelte. ✨
 url: https://github.com/huntabyte/shadcn-svelte

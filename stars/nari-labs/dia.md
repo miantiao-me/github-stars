@@ -1,6 +1,6 @@
 ---
 project: dia
-stars: 19417
+stars: 19432
 description: |-
     A TTS model capable of generating ultra-realistic dialogue in one pass.
 url: https://github.com/nari-labs/dia

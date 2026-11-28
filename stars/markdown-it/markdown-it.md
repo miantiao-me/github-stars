@@ -1,6 +1,6 @@
 ---
 project: markdown-it
-stars: 22056
+stars: 22070
 description: |-
     Markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed
 url: https://github.com/markdown-it/markdown-it

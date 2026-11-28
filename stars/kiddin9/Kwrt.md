@@ -1,6 +1,6 @@
 ---
 project: Kwrt
-stars: 9105
+stars: 9125
 description: |-
     openwrt 软路由固件
 url: https://github.com/kiddin9/Kwrt

@@ -1,6 +1,6 @@
 ---
 project: whatwebcando
-stars: 833
+stars: 832
 description: |-
     An overview of the device integration HTML5 APIs
 url: https://github.com/kbstt/whatwebcando

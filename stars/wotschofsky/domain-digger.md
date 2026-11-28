@@ -1,6 +1,6 @@
 ---
 project: domain-digger
-stars: 1562
+stars: 1563
 description: |-
     Full Toolkit for Next-Level Domain Analysis
 url: https://github.com/wotschofsky/domain-digger

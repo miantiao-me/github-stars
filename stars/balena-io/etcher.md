@@ -1,6 +1,6 @@
 ---
 project: etcher
-stars: 34751
+stars: 34785
 description: |-
     Flash OS images to SD cards & USB drives, safely and easily.
 url: https://github.com/balena-io/etcher

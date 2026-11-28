@@ -1,6 +1,6 @@
 ---
 project: devalue
-stars: 2814
+stars: 2816
 description: |-
     Gets the job done when JSON.stringify can't
 url: https://github.com/sveltejs/devalue

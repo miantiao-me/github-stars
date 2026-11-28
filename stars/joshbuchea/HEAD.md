@@ -1,6 +1,6 @@
 ---
 project: HEAD
-stars: 30275
+stars: 30270
 description: |-
     A simple guide to HTML <head> elements
 url: https://github.com/joshbuchea/HEAD

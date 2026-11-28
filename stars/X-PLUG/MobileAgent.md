@@ -1,6 +1,6 @@
 ---
 project: MobileAgent
-stars: 9396
+stars: 9413
 description: |-
      Mobile-Agent: The Powerful GUI Agent Family
 url: https://github.com/X-PLUG/MobileAgent

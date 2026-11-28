@@ -1,6 +1,6 @@
 ---
 project: terminal-portfolio
-stars: 831
+stars: 832
 description: |-
     Terminal style portfolio website built with React, TypeScript and Styled-Components.
 url: https://github.com/satnaing/terminal-portfolio

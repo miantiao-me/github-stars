@@ -1,6 +1,6 @@
 ---
 project: xinu
-stars: 474
+stars: 475
 description: |-
     Repository for Xinu source code
 url: https://github.com/xinu-os/xinu

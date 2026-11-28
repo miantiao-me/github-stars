@@ -1,6 +1,6 @@
 ---
 project: editor.md
-stars: 14315
+stars: 14311
 description: |-
     The open source embeddable online markdown editor (component).
 url: https://github.com/pandao/editor.md

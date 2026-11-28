@@ -1,6 +1,6 @@
 ---
 project: partykit
-stars: 1318
+stars: 1321
 description: |-
     PartyKit, for Workers
 url: https://github.com/cloudflare/partykit

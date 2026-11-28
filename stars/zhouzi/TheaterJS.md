@@ -1,6 +1,6 @@
 ---
 project: TheaterJS
-stars: 3213
+stars: 3212
 description: |-
     Typing animation mimicking human behavior.
 url: https://github.com/zhouzi/TheaterJS

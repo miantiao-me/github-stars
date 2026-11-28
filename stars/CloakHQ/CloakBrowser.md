@@ -1,6 +1,6 @@
 ---
 project: CloakBrowser
-stars: 33011
+stars: 33162
 description: |-
     Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.
 url: https://github.com/CloakHQ/CloakBrowser

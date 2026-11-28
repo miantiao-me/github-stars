@@ -1,6 +1,6 @@
 ---
 project: vue-cli-plugin-auto-routing
-stars: 288
+stars: 287
 description: |-
     Automatically resolve pages and layouts routing
 url: https://github.com/ktsn/vue-cli-plugin-auto-routing

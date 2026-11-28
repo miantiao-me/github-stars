@@ -1,6 +1,6 @@
 ---
 project: godns
-stars: 1786
+stars: 1788
 description: |-
     A dynamic DNS client tool that supports AliDNS, Cloudflare, Google Domains, DNSPod, HE.net & DuckDNS & DreamHost, etc, written in Go.
 url: https://github.com/TimothyYe/godns

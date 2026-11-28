@@ -1,6 +1,6 @@
 ---
 project: termshot
-stars: 984
+stars: 990
 description: |-
     Creates screenshots based on terminal command output
 url: https://github.com/homeport/termshot

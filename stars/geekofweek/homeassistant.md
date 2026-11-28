@@ -1,6 +1,6 @@
 ---
 project: homeassistant
-stars: 1492
+stars: 1493
 description: |-
     Example Home Assistant Configs
 url: https://github.com/geekofweek/homeassistant

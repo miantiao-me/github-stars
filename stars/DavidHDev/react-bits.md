@@ -1,6 +1,6 @@
 ---
 project: react-bits
-stars: 52439
+stars: 52886
 description: |-
     The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.
 url: https://github.com/DavidHDev/react-bits
@@ -175,6 +175,14 @@ React Bits is supported by these sponsors. [Become a sponsor](https://reactbits.
       <source media="(prefers-color-scheme: dark)" srcset="public/assets/sponsors/shadcnstudio.svg">
       <source media="(prefers-color-scheme: light)" srcset="public/assets/sponsors/shadcnstudio-lightmode.svg">
       <img src="public/assets/sponsors/shadcnstudio-lightmode.svg" alt="Shadcn Studio" height="30">
+    </picture>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://beste.co/?utm_source=reactbits&utm_medium=sponsor&utm_campaign=silver&ref=reactbits">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="public/assets/sponsors/beste.svg">
+      <source media="(prefers-color-scheme: light)" srcset="public/assets/sponsors/beste-lightmode.svg">
+      <img src="public/assets/sponsors/beste-lightmode.svg" alt="Beste" height="30">
     </picture>
   </a>
 </p>

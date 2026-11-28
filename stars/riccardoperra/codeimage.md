@@ -1,8 +1,8 @@
 ---
 project: codeimage
-stars: 2094
+stars: 2096
 description: |-
-    A tool to beautify your code screenshots. Built with SolidJS and Fastify.
+    A tool to beautify your code screenshots. Built with SolidJS 2 and Fastify.
 url: https://github.com/riccardoperra/codeimage
 ---
 

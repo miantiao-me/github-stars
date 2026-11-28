@@ -1,6 +1,6 @@
 ---
 project: vanilla-lazyload
-stars: 7848
+stars: 7849
 description: |-
     LazyLoad is a lightweight, flexible script that speeds up your website by deferring the loading of your below-the-fold images, backgrounds, videos, iframes and scripts to when they will enter the viewport. Written in plain "vanilla" JavaScript, it leverages IntersectionObserver, supports responsive images and enables native lazy loading.
 url: https://github.com/verlok/vanilla-lazyload

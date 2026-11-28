@@ -1,6 +1,6 @@
 ---
 project: unfetch
-stars: 5695
+stars: 5693
 description: |-
     🐕 Bare minimum 500b fetch polyfill.
 url: https://github.com/developit/unfetch

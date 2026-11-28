@@ -1,6 +1,6 @@
 ---
 project: vorpal
-stars: 5618
+stars: 5617
 description: |-
     Node's framework for interactive CLIs
 url: https://github.com/dthree/vorpal

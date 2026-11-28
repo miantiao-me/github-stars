@@ -1,6 +1,6 @@
 ---
 project: react-render-tracker
-stars: 2398
+stars: 2396
 description: |-
     React render tracker – a tool to discover performance issues related to unintentional re-renders and unmounts
 url: https://github.com/lahmatiy/react-render-tracker

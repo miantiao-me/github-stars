@@ -1,6 +1,6 @@
 ---
 project: Sink
-stars: 7294
+stars: 7298
 description: |-
     ⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.
 url: https://github.com/miantiao-me/Sink

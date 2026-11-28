@@ -1,6 +1,6 @@
 ---
 project: Yoopta-Editor
-stars: 3090
+stars: 3095
 description: |-
     Build Notion-like, Craft-like, Coda-like, Medium-like editors with Yoopta
 url: https://github.com/yoopta-editor/Yoopta-Editor

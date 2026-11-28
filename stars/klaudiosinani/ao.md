@@ -1,6 +1,6 @@
 ---
 project: ao
-stars: 2188
+stars: 2187
 description: |-
     Elegant Microsoft To-Do desktop app
 url: https://github.com/klaudiosinani/ao

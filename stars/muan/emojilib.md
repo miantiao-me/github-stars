@@ -1,6 +1,6 @@
 ---
 project: emojilib
-stars: 1773
+stars: 1774
 description: |-
     Emoji keyword library.
 url: https://github.com/muan/emojilib

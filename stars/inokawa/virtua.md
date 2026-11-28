@@ -1,6 +1,6 @@
 ---
 project: virtua
-stars: 3770
+stars: 3774
 description: |-
     A zero-config, fast and small virtual list, grid and masonry component for React, Vue, Solid, Svelte and Angular.
 url: https://github.com/inokawa/virtua
@@ -116,7 +116,7 @@ const data = Array.from({ length: 1000 }).map((_, i) => ({
 
 ### Solid
 
-`solid-js >= 1.0` is required.
+`solid-js >= 2.0` is required.
 
 ```tsx
 import { VList } from "virtua/solid";

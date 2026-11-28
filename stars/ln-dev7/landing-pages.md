@@ -1,6 +1,6 @@
 ---
 project: landing-pages
-stars: 320
+stars: 361
 description: |-
     Open-source landing pages with a personality of their own.
 url: https://github.com/ln-dev7/landing-pages
@@ -11,7 +11,7 @@ url: https://github.com/ln-dev7/landing-pages
 Open-source **shadcn/ui landing page templates** with a personality of their own.
 Built with Next.js, Tailwind CSS and fully customized shadcn/ui. Free to use, MIT licensed.
 
-**[Explore the collection →](https://lp.lndev.me)**
+**[Explore the collection →](https://free.shadcnpages.dev)**
 
 Shadcn Pages Free is the open-source side of **Shadcn Pages**: every template is a complete Next.js project you can
 clone, run and make your own.
@@ -26,6 +26,8 @@ clone, run and make your own.
 | [![Folio](www/showcase/folio.jpg)](https://folio-lndev.vercel.app) | **[Folio](landing-pages/folio)** · [Live](https://folio-lndev.vercel.app) | Docs and wikis with an assistant that read every page |
 | [![Hum](www/showcase/hum.jpg)](https://hum-lndev.vercel.app) | **[Hum](landing-pages/hum)** · [Live](https://hum-lndev.vercel.app) | Team chat with a catch-up that reads the backlog |
 | [![Wren](www/showcase/wren.jpg)](https://wren-lndev.vercel.app) | **[Wren](landing-pages/wren)** · [Live](https://wren-lndev.vercel.app) | An AI thinking partner that writes alongside you |
+| [![Vesper](www/showcase/vesper.jpg)](https://vesper-lndev.vercel.app) | **[Vesper](landing-pages/vesper)** · [Live](https://vesper-lndev.vercel.app) | A team digest that fills as the sun goes down |
+| [![Tenth](www/showcase/tenth.jpg)](https://tenth-lndev.vercel.app) | **[Tenth](landing-pages/tenth)** · [Live](https://tenth-lndev.vercel.app) | A freelancer card that sets tax aside |
 | [![Murmur](www/showcase/murmur.jpg)](https://murmur-lndev.vercel.app) | **[Murmur](landing-pages/murmur)** · [Live](https://murmur-lndev.vercel.app) | An AI receptionist that answers every call |
 | [![Knot](www/showcase/knot.jpg)](https://knot-lndev.vercel.app) | **[Knot](landing-pages/knot)** · [Live](https://knot-lndev.vercel.app) | Automations built from one sentence |
 | [![Nightshift](www/showcase/nightshift.jpg)](https://nightshift-lndev.vercel.app) | **[Nightshift](landing-pages/nightshift)** · [Live](https://nightshift-lndev.vercel.app) | An AI on-call engineer in a CRT terminal |
@@ -65,8 +67,13 @@ See each project's README for its configuration.
 
 ## Showcase
 
-`www/` is the collection website, built with HTML, CSS and JavaScript.
-No dependencies or build step. From the repository root:
+`www/` is the collection website, built with HTML, CSS and JavaScript: the collection on `/` (`projects.js`) and the
+community pages on `/community` (`community.js`). No dependencies or build step.
+
+Shadcn Pages Pro is prepared but hidden: `www/pro.js` holds `live: false`. Setting it to `true` adds a Pro link to the
+header (in place of "The idea") and the footer, the "Need the whole site?" section after the collection (covers in
+`www/showcase/pro/`), and a "The full site, every page" link on the free pages listed in `fullSites`. The header logic
+for Community and Pro lives in `www/site-nav.js`. From the repository root:
 
 ```bash
 cd www
@@ -83,6 +90,26 @@ On Vercel, create a separate project for each site:
 | Collection showcase | `www` | Other — no build step |
 
 Each project’s `vercel.json` skips builds when its folder is unchanged since its previous deployment. The first deployment always builds.
+
+## Contribute
+
+Made a landing page you want to share? Community pages live in `community/<slug>` and are listed on
+[free.shadcnpages.dev/community](https://free.shadcnpages.dev/community) with their author. **One landing page per pull request.**
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening one.
+
+Publishing a merged community page (maintainer):
+
+1. Deploy it on Vercel: a new project with Root Directory `community/<slug>` (the domain `<slug>-community.vercel.app`
+   is the default the site expects).
+2. Add a 1600×900 screenshot as `www/showcase/community/<slug>.jpg`.
+3. Add its entry at the top of `window.COMMUNITY` in `www/community.js` (the fields are documented at the top of the
+   file). The page sorts, numbers and counts entries by itself, and shows an empty state while the list is empty.
+
+## Need the whole site?
+
+**[Shadcn Pages Pro](https://shadcnpages.dev)** is the paid side: complete multi-page website templates built the same
+way, with pricing, blog, changelog, docs, sign-in and legal pages designed together, light and dark, plus an AI kit to
+rebrand them. Keel, Hum, Kudo, Mesa and Folio from this collection exist there as full sites.
 
 ## Support
 

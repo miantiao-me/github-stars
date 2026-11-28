@@ -1,6 +1,6 @@
 ---
 project: is.js
-stars: 9056
+stars: 9054
 description: |-
     Micro check library
 url: https://github.com/arasatasaygin/is.js

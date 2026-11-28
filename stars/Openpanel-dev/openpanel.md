@@ -1,6 +1,6 @@
 ---
 project: openpanel
-stars: 7316
+stars: 7332
 description: |-
     OpenPanel is an open-source web and product analytics platform, an open-source alternative to Mixpanel with optional self-hosting.
 url: https://github.com/Openpanel-dev/openpanel

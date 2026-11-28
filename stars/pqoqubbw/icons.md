@@ -1,6 +1,6 @@
 ---
 project: icons
-stars: 8303
+stars: 8318
 description: |-
     beautifully crafted animated icons
 url: https://github.com/pqoqubbw/icons

@@ -1,6 +1,6 @@
 ---
 project: runtipi
-stars: 9750
+stars: 9752
 description: |-
     Runtipi is a homeserver for everyone! One command setup, one click installs for your favorites self-hosted apps. ✨
 url: https://github.com/runtipi/runtipi

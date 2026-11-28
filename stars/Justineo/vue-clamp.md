@@ -1,6 +1,6 @@
 ---
 project: vue-clamp
-stars: 841
+stars: 840
 description: |-
     Clamping primitives for Vue.
 url: https://github.com/Justineo/vue-clamp

@@ -1,6 +1,6 @@
 ---
 project: dicebear
-stars: 10126
+stars: 10164
 description: |-
     DiceBear is an avatar library for designers and developers. 🌍
 url: https://github.com/dicebear/dicebear
@@ -27,11 +27,11 @@ individual features like hair or glasses.
 
 [Playground](https://www.dicebear.com/playground) |
 [Documentation](https://www.dicebear.com/start/what-is-dicebear/) |
-[Editor](https://editor.dicebear.com)
+[Editor](https://www.dicebear.com/playground/?mode=editor)
 
 ## One library, seven languages
 
-DiceBear 10 ships as native libraries for JavaScript, PHP, Python, Rust, Go,
+DiceBear 11 ships as native libraries for JavaScript, PHP, Python, Rust, Go,
 Dart, and C#. Every port passes a shared test suite that requires byte-identical
 SVG output to the JavaScript reference. Generate an avatar in the browser,
 regenerate it later in a Go or PHP backend, and you get the same bytes.
@@ -73,15 +73,15 @@ with Figma or from scratch.
 
 - The [HTTP API](https://www.dicebear.com/integrations/http-api/) returns
   avatars from a plain URL, free and without an account:
-  `https://api.dicebear.com/10.x/lorelei/svg?seed=Felix`. For full control and
+  `https://api.dicebear.com/11.x/lorelei/svg?seed=Felix`. For full control and
   privacy you can
   [host it yourself](https://www.dicebear.com/recipes/self-host-the-http-api/)
   with a single Docker container.
 - The [CLI](https://www.dicebear.com/integrations/cli/) prints an avatar to the
   terminal or generates files in bulk:
   `npx dicebear create lorelei -o ./avatars --count 10`.
-- The [editor](https://editor.dicebear.com) lets you assemble a single avatar by
-  hand and export it.
+- The [editor](https://www.dicebear.com/playground/?mode=editor) lets you
+  assemble a single avatar by hand and export it.
 
 ## This repository
 

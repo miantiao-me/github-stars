@@ -1,6 +1,6 @@
 ---
 project: parallax
-stars: 16573
+stars: 16566
 description: |-
     Parallax Engine that reacts to the orientation of a smart device
 url: https://github.com/wagerfield/parallax

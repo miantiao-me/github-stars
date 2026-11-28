@@ -1,6 +1,6 @@
 ---
 project: ondine
-stars: 453
+stars: 454
 description: |-
     Fast and simple diagrams.
 url: https://github.com/wevm/ondine

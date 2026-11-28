@@ -1,6 +1,6 @@
 ---
 project: sdk
-stars: 1729
+stars: 1731
 description: |-
     A simple framework for humans Server-first React, running on the Cloudflare platform. Simple to build. Easy to maintain.
 url: https://github.com/redwoodjs/sdk

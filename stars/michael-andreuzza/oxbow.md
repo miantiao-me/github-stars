@@ -1,6 +1,6 @@
 ---
 project: oxbow
-stars: 235
+stars: 236
 description: |-
     Open Source Tailwind CSS & Alpine JS UI Blocks
 url: https://github.com/michael-andreuzza/oxbow

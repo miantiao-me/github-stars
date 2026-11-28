@@ -1,6 +1,6 @@
 ---
 project: WebMCP
-stars: 1110
+stars: 1106
 description: |-
     Bringing the power of MCP to the web
 url: https://github.com/MiguelsPizza/WebMCP

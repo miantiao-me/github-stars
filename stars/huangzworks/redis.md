@@ -1,6 +1,6 @@
 ---
 project: redis
-stars: 1756
+stars: 1755
 description: |-
     《Redis Command Reference》全文的中文翻译版。
 url: https://github.com/huangzworks/redis

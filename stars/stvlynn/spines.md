@@ -1,6 +1,6 @@
 ---
 project: spines
-stars: 136
+stars: 144
 description: |-
     Turn apps & albums into CD jewel case spines | 把 App 与专辑做成实体 CD 盒侧脊收藏图
 url: https://github.com/stvlynn/spines

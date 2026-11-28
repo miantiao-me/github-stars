@@ -1,6 +1,6 @@
 ---
 project: leancast
-stars: 179
+stars: 194
 description: |-
     Ad-free DLNA / UPnP cast receiver for Android TV · 极简无广告投屏接收器
 url: https://github.com/addozhang/leancast
@@ -13,8 +13,8 @@ English | [简体中文](README.zh-CN.md)
 **[Download APK](https://github.com/addozhang/leancast/releases/latest) · [Website](https://solocraft.app/leancast) · [Supported devices](#supported-devices) · [Report device compatibility](https://github.com/addozhang/leancast/issues/new?template=device-compatibility.yml)**
 
 <p align="center">
-  <img src="docs/screenshots/main-en.png?v=2" width="49%" alt="LeanCast TV dashboard" />
-  <img src="docs/screenshots/player-osd-en.png?v=2" width="49%" alt="LeanCast playback OSD" />
+  <img src="docs/screenshots/main-en.png?v=4" width="49%" alt="LeanCast TV dashboard" />
+  <img src="docs/screenshots/player-osd-en.png?v=3" width="49%" alt="LeanCast playback OSD" />
 </p>
 
 A minimal, ad-free **DLNA/UPnP cast receiver** for Android TV. Open any video app
@@ -41,8 +41,10 @@ Phone app --SSDP--> discovers  Phone app --SOAP SetAVTransportURI--> LeanCast
   Back = exit; on-screen HUD with live progress bar, media title, and
   seek/speed feedback in English or Chinese.
 - **Lean & private**: lighter than the stock TV launcher (see below); zero
-  analytics, zero non-LAN network calls; pure-Kotlin APK with **no native
-  libs** — one artifact runs on `armeabi-v7a`, `arm64-v8a`, `x86`, `x86_64`.
+  analytics, zero non-LAN network calls by default (optional in-app update
+  checks are **off by default** and never poll in the background); pure-Kotlin
+  APK with **no native libs** — one artifact runs on `armeabi-v7a`,
+  `arm64-v8a`, `x86`, `x86_64`.
 - **Nothing hardcoded**: the cast name defaults to `LeanCast` and is
   user-renamable; UUID is derived from the device id, so it survives reboots
   **and reinstalls**; UI language switchable between
@@ -108,7 +110,7 @@ Enable network debugging on the receiver, then run on your computer (use the por
 ```bash
 adb connect <TV-IP>:5555
 adb install -r LeanCast-<version>.apk
-adb shell am start -n io.leancast/io.leancast.app.MainActivity
+adb shell am start -n app.solocraft.leancast/io.leancast.app.MainActivity
 ```
 
 ## Resource usage

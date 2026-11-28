@@ -1,6 +1,6 @@
 ---
 project: pagefind
-stars: 5572
+stars: 5588
 description: |-
     Static low-bandwidth search at scale
 url: https://github.com/Pagefind/pagefind

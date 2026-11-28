@@ -1,6 +1,6 @@
 ---
 project: better-notify
-stars: 320
+stars: 321
 description: |-
     All your notifications from one library. For Node.js and Bun.
 url: https://github.com/better-notify/better-notify

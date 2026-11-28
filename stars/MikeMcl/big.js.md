@@ -1,6 +1,6 @@
 ---
 project: big.js
-stars: 5201
+stars: 5204
 description: |-
     A small, fast JavaScript library for arbitrary-precision decimal arithmetic.
 url: https://github.com/MikeMcl/big.js

@@ -1,6 +1,6 @@
 ---
 project: zerossl-ip-cert
-stars: 238
+stars: 236
 description: |-
     Automation tool for issuing ZeroSSL IP certificates
 url: https://github.com/tinkernels/zerossl-ip-cert

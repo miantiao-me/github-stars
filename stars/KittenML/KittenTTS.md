@@ -1,6 +1,6 @@
 ---
 project: KittenTTS
-stars: 17034
+stars: 17134
 description: |-
     Open-source State-of-the-art TTS model which runs on a CPU 😻 
 url: https://github.com/KittenML/KittenTTS

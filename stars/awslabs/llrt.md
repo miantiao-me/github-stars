@@ -1,6 +1,6 @@
 ---
 project: llrt
-stars: 8853
+stars: 8856
 description: |-
     LLRT (Low Latency Runtime) is an experimental, lightweight JavaScript runtime designed to address the growing demand for fast and efficient Serverless applications.
 url: https://github.com/awslabs/llrt
@@ -24,6 +24,16 @@ It's built in Rust, utilizing QuickJS as JavaScript engine, ensuring efficient m
 ![DynamoDB Put Node20](./benchmarks/node20-ddb-put.png "Node20 DynamoDB Put")
 
 HTTP benchmarks measured in **round trip time** for a cold start ([why?](#benchmark-methodology))
+
+## Install locally
+
+Install the LLRT runtime from crates.io:
+
+```sh
+cargo install llrt
+```
+
+This build does not include the AWS SDK; bundle your dependencies with your application.
 
 ## Configure Lambda functions to use LLRT
 

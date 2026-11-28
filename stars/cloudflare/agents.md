@@ -1,6 +1,6 @@
 ---
 project: agents
-stars: 6022
+stars: 6175
 description: |-
     Build and deploy AI Agents on Cloudflare 
 url: https://github.com/cloudflare/agents
@@ -159,7 +159,7 @@ The [`examples/`](examples) directory has 30+ self-contained demos. A non-exhaus
 - **Auth, payments, comms** — [`auth-agent/`](examples/auth-agent), [`cross-domain/`](examples/cross-domain), [`x402/`](examples/x402), [`x402-mcp/`](examples/x402-mcp), [`email-agent/`](examples/email-agent), [`github-webhook/`](examples/github-webhook), [`push-notifications/`](examples/push-notifications)
 - **Game & misc** — [`tictactoe/`](examples/tictactoe), [`ai-chat/`](examples/ai-chat)
 
-Examples using the [OpenAI Agents SDK](https://openai.github.io/openai-agents-js/) live in [`openai-sdk/`](openai-sdk). Work-in-progress experiments live in [`experimental/`](experimental) (no stability guarantees).
+Examples using the [OpenAI Agents SDK](https://openai.github.io/openai-agents-js/) live in [`openai-sdk/`](openai-sdk).
 
 Run any example locally:
 
@@ -189,7 +189,6 @@ npm start
 | [`packages/worker-bundler/`](packages/worker-bundler) | Runtime Workers bundler                                  |
 | [`packages/hono-agents/`](packages/hono-agents)       | Hono integration                                         |
 | [`examples/`](examples)                               | Self-contained demo apps                                 |
-| [`experimental/`](experimental)                       | Work-in-progress experiments (not published)             |
 | [`openai-sdk/`](openai-sdk)                           | Examples using the OpenAI Agents SDK                     |
 | [`guides/`](guides)                                   | In-depth pattern tutorials                               |
 | [`docs/`](docs)                                       | Markdown docs synced to developers.cloudflare.com        |
@@ -205,7 +204,7 @@ Node 24+ required. pnpm workspaces with [Nx](https://nx.dev) for task orchestrat
 pnpm install                 # install all workspaces
 pnpm run build               # build all packages (Nx, cached, dependency-ordered)
 pnpm run check               # sherif + export checks + oxfmt + oxlint + typecheck
-pnpm run test                # vitest + vitest-pool-workers (Workers runtime)
+pnpm run test                # vitest + @cloudflare/vitest-plugin (Workers runtime)
 pnpm run test:react          # Playwright-based React hook tests
 pnpm exec nx affected -t build # build only what changed
 pnpm exec nx affected -t test  # test only what changed

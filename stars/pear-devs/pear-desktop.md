@@ -1,6 +1,6 @@
 ---
 project: pear-desktop
-stars: 34106
+stars: 34144
 description: |-
     Pear 🍐 is extension for music player
 url: https://github.com/pear-devs/pear-desktop

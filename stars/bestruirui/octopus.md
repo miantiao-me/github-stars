@@ -1,6 +1,6 @@
 ---
 project: octopus
-stars: 2750
+stars: 2762
 description: |-
     One Hub All LLMs For You | 为个人打造的 LLM API 聚合网关
 url: https://github.com/bestruirui/octopus
@@ -17,6 +17,17 @@ url: https://github.com/bestruirui/octopus
  English | [简体中文](README_zh.md)
 
 </div>
+
+## ❤️ Sponsors
+
+<table>
+
+<tr>
+<td width="180"><a href="https://mozhenzhen.com/go/octopus"><img src="assets/partners/logos/mozhenzhen_zh.png" alt="Mozhenzhen" width="150"></a></td>
+<td>Thanks to Mozhenzhen for sponsoring this project! Don't overpay for AI: compare prices, verify authenticity, and check for degraded performance for free at <a href="https://mozhenzhen.com/go/octopus">mozhenzhen.com</a>.</td>
+</tr>
+
+</table>
 
 
 ## ✨ Features

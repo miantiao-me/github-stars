@@ -1,6 +1,6 @@
 ---
 project: deepwiki-mcp
-stars: 1393
+stars: 1395
 description: |-
     📖 MCP server for fetch deepwiki.com and get latest knowledge in Cursor and other Code Editors
 url: https://github.com/regenrek/deepwiki-mcp
@@ -8,7 +8,12 @@ url: https://github.com/regenrek/deepwiki-mcp
 
 # Deepwiki MCP Server
 
-> ⚠️ **IMPORTANT NOTICE**: This server is currently not working since DeepWiki has cut off the possibility to scrape it. We recommend using the official DeepWiki MCP server at https://docs.devin.ai/work-with-devin/deepwiki-mcp for the time being.
+**Security fix released in 0.0.12.** In version 0.0.10, the optional HTTP and SSE modes could accept unauthenticated network connections. Version 0.0.12 fixes this by rejecting `--http` and `--sse` before opening a network port. Local stdio remains available.
+
+Maintenance has ended. If you run an older version with either network flag, stop the running process and remove its startup entry from your MCP client. To migrate, follow the [official DeepWiki MCP setup guide](https://docs.devin.ai/work-with-devin/deepwiki-mcp).
+
+<details>
+<summary>Historical documentation for the discontinued server</summary>
 
 This is an **unofficial Deepwiki MCP Server**
 
@@ -205,23 +210,6 @@ npm install
 npm run build
 ```
 
-#### Direct API Calls
-
-For HTTP transport, you can make direct API calls:
-
-```bash
-curl -X POST http://localhost:3000/mcp \
-  -H "Content-Type: application/json" \
-  -d '{
-    "id": "req-1",
-    "action": "deepwiki_fetch",
-    "params": {
-      "url": "https://deepwiki.com/user/repo",
-      "mode": "aggregate"
-    }
-  }'
-```
-
 ## Configuration
 
 ### Environment Variables
@@ -248,17 +236,14 @@ Build and run the Docker image:
 # Build the image
 docker build -t mcp-deepwiki .
 
-# Run with stdio transport (for development)
-docker run -it --rm mcp-deepwiki
-
-# Run with HTTP transport (for production)
-docker run -d -p 3000:3000 mcp-deepwiki --http --port 3000
+# Run with stdio transport
+docker run -i --rm mcp-deepwiki
 
 # Run with environment variables
-docker run -d -p 3000:3000 \
+docker run -i --rm \
   -e DEEPWIKI_MAX_CONCURRENCY=10 \
   -e DEEPWIKI_REQUEST_TIMEOUT=60000 \
-  mcp-deepwiki --http --port 3000
+  mcp-deepwiki
 ```
 
 ## Development
@@ -289,13 +274,7 @@ pnpm run build
    chmod +x ./node_modules/.bin/mcp-deepwiki
    ```
 
-2. **Connection Refused**: Make sure the port is available and not blocked by a firewall:
-   ```bash
-   # Check if port is in use
-   lsof -i :3000
-   ```
-
-3. **Timeout Errors**: For large repositories, consider increasing the timeout and concurrency:
+2. **Timeout Errors**: For large repositories, consider increasing the timeout and concurrency:
    ```
    DEEPWIKI_REQUEST_TIMEOUT=60000 DEEPWIKI_MAX_CONCURRENCY=10 npx mcp-deepwiki
    ```
@@ -304,22 +283,9 @@ pnpm run build
 
 We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
+</details>
+
 ## License
 
 MIT
-
-## Links
-
-- X/Twitter: [@kregenrek](https://x.com/kregenrek)
-- Bluesky: [@kevinkern.dev](https://bsky.app/profile/kevinkern.dev)
-
-## Courses
-- Learn Cursor AI: [Ultimate Cursor Course](https://www.instructa.ai/en/cursor-ai)
-- Learn to build software with AI: [instructa.ai](https://www.instructa.ai)
-
-## See my other projects:
-
-* [AI Prompts](https://github.com/instructa/ai-prompts/blob/main/README.md) - Curated AI Prompts for Cursor AI, Cline, Windsurf and Github Copilot
-* [codefetch](https://github.com/regenrek/codefetch) - Turn code into Markdown for LLMs with one simple terminal command
-* [aidex](https://github.com/regenrek/aidex) A CLI tool that provides detailed information about AI language models, helping developers choose the right model for their needs.# tool-starter
 

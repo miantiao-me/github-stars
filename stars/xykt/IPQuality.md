@@ -1,6 +1,6 @@
 ---
 project: IPQuality
-stars: 11302
+stars: 11477
 description: |-
     IP质量检测脚本 - IP Quality Check Script
 url: https://github.com/xykt/IPQuality
@@ -21,7 +21,7 @@ url: https://github.com/xykt/IPQuality
 - 精美排版，直观显示，多终端单屏优化展示，便于截图分享
 - 基础信息、IP类型、风险评分、风险因子、流媒体解锁、邮局检测六大模块
 - 基础数据源自*Maxmind*数据库
-- 风险信息 *IPinfo / ipregistry / ipapi / AbuseIPDB / IP2Location / IPQS / DB-IP / Scamalytics* 多数据库整合
+- 风险信息 *AbuseIPDB / DB-IP / IP2Location / ipapi / IPinfo / ipregistry / IPWHOIS / Scamalytics* 多数据库整合
 - 流媒体及AI多个服务商 *TikTok / Disney+ / Netflix / Youtube / AmazonPrimeVideo / Reddit / ChatGPT* 解锁及解锁类型检测
 - 多邮局服务商 *Gmail / Outlook / Yahoo / Apple / QQ / Mail.ru / AOL / GMX / Mail.com / 163 / Sohu / Sina* 连通性检测
 - IP地址黑名单400+数据库检测
@@ -196,7 +196,7 @@ docker run --rm --net=host -it xykt/ipquality & docker rmi xykt/ipquality > NUL 
 | Scamalytics | ![scamalytics_logo](https://raw.githubusercontent.com/xykt/IPQuality/main/res/sponsor/logo_scamalytics.png) | [https://scamalytics.com](https://scamalytics.com) | 
 | ipapi | ![ipapi_logo](https://raw.githubusercontent.com/xykt/IPQuality/main/res/sponsor/logo_ipapi.png) | [https://ipapi.is](https://ipapi.is/?ref=ipquality) | 
 
-- 衷心感谢主流IP风险数据库[AbuseIPDB](https://www.abuseipdb.com/)/[Cloudflare](https://cloudflare.com/)/[DB-IP](https://db-ip.com/)/[IP2Location](https://www.ip2location.io/)/[ipapi](https://ipapi.is/)/[IPinfo](https://ipinfo.io/)/[IPQS](https://www.ipqualityscore.com/)/[ipregistry](https://ipregistry.co/)/[Scamalytics](https://scamalytics.com/)提供的风险数据（排名不分先后）
+- 衷心感谢主流IP风险数据库[AbuseIPDB](https://www.abuseipdb.com/)/[Cloudflare](https://cloudflare.com/)/[DB-IP](https://db-ip.com/)/[IP2Location](https://www.ip2location.io/)/[ipapi](https://ipapi.is/)/[IPinfo](https://ipinfo.io/)/[IPWHOIS](https://ipwhois.io/)/[ipregistry](https://ipregistry.co/)/[Scamalytics](https://scamalytics.com/)提供的风险数据（排名不分先后）
 
 - 感谢[lmc999](https://github.com/lmc999/RegionRestrictionCheck)，本脚本局部代码参考原版流媒体解锁检测脚本
 
@@ -215,7 +215,8 @@ docker run --rm --net=host -it xykt/ipquality & docker rmi xykt/ipquality > NUL 
 | VMRack | ![vmrack_logo](https://raw.githubusercontent.com/xykt/IPQuality/main/res/sponsor/logo_vmrack.png) | [https://vmrack.com](https://www.vmrack.net?affid=ipeck)| 
 | KFCHost | ![kfchost_logo](https://raw.githubusercontent.com/xykt/IPQuality/main/res/sponsor/logo_kfchost.png) | [https://kfchost.com](https://kfchost.com)| 
 | RFCHost | ![rfchost_logo](https://raw.githubusercontent.com/xykt/IPQuality/main/res/sponsor/logo_rfchost.png) | [https://rfchost.com](https://rfchost.com)| 
-| PO0 | ![po0_logo](https://raw.githubusercontent.com/xykt/IPQuality/main/res/sponsor/logo_po0.png) | [https://po0.io](https://po0.io)| 
+| PO0 | ![po0_logo](https://raw.githubusercontent.com/xykt/IPQuality/main/res/sponsor/logo_po0.png) | [https://po0.io](https://po0.io)|  
+| Proxy-Seller</br>`原生IP` | ![proxyseller_logo](https://raw.githubusercontent.com/xykt/IPQuality/main/res/sponsor/logo_proxyseller.png) | [https://proxy-seller.com](https://proxy-seller.com)|   
 
 ##### *E-Mail: sponsor@check.place Telegram Bot: https://t.me/xythebot*
 **仅接受长期稳定运营，信誉良好的商家*

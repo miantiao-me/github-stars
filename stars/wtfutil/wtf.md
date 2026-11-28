@@ -1,6 +1,6 @@
 ---
 project: wtf
-stars: 17153
+stars: 17157
 description: |-
     The personal information dashboard for your terminal
 url: https://github.com/wtfutil/wtf

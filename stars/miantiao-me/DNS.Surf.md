@@ -1,6 +1,6 @@
 ---
 project: DNS.Surf
-stars: 406
+stars: 405
 description: |-
     Querying DNS Resolution Results in Different Regions Worldwide.
 url: https://github.com/miantiao-me/DNS.Surf

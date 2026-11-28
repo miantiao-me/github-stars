@@ -1,6 +1,6 @@
 ---
 project: popline
-stars: 1053
+stars: 1052
 description: |-
     Popline is an HTML5 Rich-Text-Editor Toolbar
 url: https://github.com/kenshin54/popline

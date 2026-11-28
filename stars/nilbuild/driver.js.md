@@ -1,6 +1,6 @@
 ---
 project: driver.js
-stars: 27203
+stars: 27312
 description: |-
     A lightweight, dependency-free JavaScript library for guiding user focus across the page.
 url: https://github.com/nilbuild/driver.js

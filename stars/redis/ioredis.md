@@ -1,6 +1,6 @@
 ---
 project: ioredis
-stars: 15359
+stars: 15367
 description: |-
     🚀 A robust, performance-focused, and full-featured Redis client for Node.js.
 url: https://github.com/redis/ioredis
@@ -1432,7 +1432,9 @@ For sharded Pub/Sub, use the `spublish` and `ssubscribe` commands instead of the
 The following basic example shows you how to use sharded Pub/Sub:
 
 ```javascript
-const cluster: Cluster = new Cluster([{ host: host, port: port }], {
+const Redis = require("ioredis");
+
+const cluster = new Redis.Cluster([{ host: "127.0.0.1", port: 6380 }], {
   shardedSubscribers: true,
 });
 
@@ -1444,7 +1446,7 @@ cluster.on("smessage", (channel, message) => {
 //Subscribe to the channels on the same slot
 cluster
   .ssubscribe("channel{my}:1", "channel{my}:2")
-  .then((count: number) => {
+  .then((count) => {
     console.log(count);
   })
   .catch((err) => {
@@ -1454,7 +1456,7 @@ cluster
 //Publish a message
 cluster
   .spublish("channel{my}:1", "This is a test message to my first channel.")
-  .then((value: number) => {
+  .then(() => {
     console.log("Published a message to channel{my}:1");
   });
 ```
@@ -1543,7 +1545,7 @@ In auto pipelining mode, all commands issued during an event loop are enqueued i
 
 This feature can dramatically improve throughput and avoids HOL blocking. In our benchmarks, the improvement was between 35% and 50%.
 
-While an automatic pipeline is executing, all new commands will be enqueued in a new pipeline which will be executed as soon as the previous finishes.
+While an automatic pipeline is executing, other commands that use the same automatic queue wait for the next pipeline. Explicit `pipeline()` and `multi()` batches are sent separately when you call `exec()`. A transaction created with `multi()` keeps its own `MULTI`/`EXEC` boundary.
 
 When using Redis Cluster, one pipeline per node is created. Commands are assigned to pipelines according to which node serves the slot.
 

@@ -1,6 +1,6 @@
 ---
 project: eul
-stars: 9954
+stars: 9958
 description: |-
     🖥️ macOS status monitoring app written in SwiftUI.
 url: https://github.com/gao-sun/eul

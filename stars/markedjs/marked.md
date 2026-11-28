@@ -1,6 +1,6 @@
 ---
 project: marked
-stars: 37321
+stars: 37330
 description: |-
     A markdown parser and compiler. Built for speed.
 url: https://github.com/markedjs/marked

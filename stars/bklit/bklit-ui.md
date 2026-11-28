@@ -1,6 +1,6 @@
 ---
 project: bklit-ui
-stars: 1999
+stars: 2051
 description: |-
     Open-source UI & Charts library
 url: https://github.com/bklit/bklit-ui

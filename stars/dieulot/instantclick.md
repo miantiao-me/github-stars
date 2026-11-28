@@ -1,6 +1,6 @@
 ---
 project: instantclick
-stars: 5479
+stars: 5480
 description: |-
     InstantClick makes following links in your website instant.
 url: https://github.com/dieulot/instantclick

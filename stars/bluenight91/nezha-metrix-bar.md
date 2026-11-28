@@ -16,38 +16,47 @@ url: https://github.com/bluenight91/nezha-metrix-bar
 
 **English:** A read-only Metrix.Bar menu-bar and desktop-widget dashboard for Nezha Monitoring V2 — multi-server status, bandwidth, service probes, and an attention stream.
 
-| Servers（2 列网格 + 汇总） | 单机详情（指标曲线） |
+| Servers（深色 · 2 列网格 + 汇总） | Light（浅色主题） |
 | --- | --- |
-| ![Servers](assets/servers-dark.png) | ![Detail](assets/detail.png) |
+| ![Servers Dark](assets/servers-dark.png) | ![Servers Light](assets/servers-light.png) |
 
-| Services（服务探测） | Alerts（关注事项） |
+| 单机详情 · 概览（资源与网络曲线） | 单机详情 · 网络（多线路延迟对比） |
 | --- | --- |
-| ![Services](assets/services.png) | ![Alerts](assets/alerts.png) |
+| ![Detail Overview](assets/detail.png) | ![Detail Network](assets/detail-network.png) |
 
-| Traffic（周期流量与剩余配额） | Light（浅色主题） |
+| Services（服务探测 · 支持目标打码） | Traffic（双进度条对比 · 消耗速率预测） |
 | --- | --- |
-| ![Traffic](assets/traffic.png) | ![Light](assets/servers-light.png) |
+| ![Services](assets/services.png) | ![Traffic](assets/traffic.png) |
 
-面板高度会随分组内实例数自适应收缩，实例较多时可滚动。
+| Alerts（关注事项 + Plus Inbox 告警） | Servers（紧凑可排序表格视图） |
+| --- | --- |
+| ![Alerts](assets/alerts.png) | ![Servers Table](assets/servers-table.png) |
+
+| Notch（Plus · 刘海屏展开卡片） | Desktop Widget（大尺寸全局总览） |
+| --- | --- |
+| ![Notch Expanded](assets/notch.png) | ![Desktop Widget](assets/widget.png) |
+
+面板宽度支持 400px / 460px / 520px 三档统一调节，高度会随条目数自适应收缩，内容较多时可滚动。
 
 ## 功能
 
-- **托盘** — `21/21 · 1.2M/s` 在线数 + 总带宽（另有 3 种格式可配）；错误时保留最后数值；菜单：刷新 / 打开哪吒 / 清空关注
+- **托盘** — 默认 `21/21 · 1.2M/s` 在线数 + 总带宽，共 7 种格式可配，含 3 种 macOS 富渲染模式（双行紧凑速率、速率 + 迷你面积图、CPU + 迷你趋势图），不支持平台自动回退文本；支持通过 `showTrayIcon` 自由开关菜单栏 Logo 显示并优化图标与数值间距；错误时保留最后数值；菜单：刷新 / 打开哪吒 / 清空关注
+- **刘海屏 Notch（Plus）** — 左右侧翼显示健康着色图标 + 紧凑数值（支持聚合网速 / 双行上下行速率 / 下行 / 上行 / 平均 CPU / 在线数共 6 种模式），悬停/点击展开 OLED 暗色三格 KPI 趋势磁贴与分组热点节点/告警卡片；节点离线、探针异常、流量超限或收到 Inbox 告警时自动弹出限时动态岛，在 Metrix.Bar 0.3.3+ 中开启「Allow automatic notch expansion」后严重告警还可自动短时展开详情卡片
+- **精致视觉与自适应布局** — `material="solid"` 通透纯色基底 + `match-media` 极细发丝边框 + 全宽等分顶部标签栏 + 自适应内容高度；支持 `panelWidth` 小（400px）/ 中（460px）/ 大（520px）三档统一面板宽度；独立策划的克制色板（常规数字保持主字色，状态/趋势采用哪吒蓝、天青、翡翠绿与靛蓝点缀）、顶部 4 格微渐变 KPI 趋势磁贴与无边框 SVG 图标按钮
 - **服务器 Tab** — 哪吒原生分组 + 星标 Watchlist（`全部 / 已选` 切换，托盘与汇总跟随关注范围；空关注 = 全部）
-  - 顶部汇总卡：在线 x/y、↓/↑ 实时带宽、平均 CPU；第二行累计 ↓↑ 流量；异常数（离线 + 探测失败）；离线机器的旧速率不会计入实时汇总
-  - 2 列紧凑卡片：CPU / MEM / DISK 连续进度条、↓↑ 实时速率、累计 ↓↑ 流量、load1；离线旧数据降低突出程度并显示最后活跃时间
-  - 超过 6 台时支持名称 / 备注搜索；分组较多时自动切换为完整下拉选择；支持一台机器属于多个分组
-  - 点击单机 → 详情：规格、当前状态、实时与累计流量、1 天 / 7 天指标历史曲线（CPU·内存 与 网络两张图，需 Dashboard 启用 TSDB）
-  - 详情页「网络延迟」：前 8 条监控点延迟曲线 + 全量监控点网格（当前延迟、丢包率）
-  - 详情页「在线情况」：在线率 / 累计在线 / 累计离线 / 最后活跃 + 每日在线时长条（`/api/v1/server/{id}/online-history`）
-  - 面板按实际行数精确收缩，默认完整显示最多四排卡片；超过四排保持高度并滚动，分组/搜索切换不留下多余空白；面板内显示更新通道、时间与刷新错误
-- **桌面小组件** — small / medium / large 三种尺寸，四种可配置内容：全局总览、单服务器、周期流量、关注事项；单机支持 ID、唯一完整名称或跟随面板选中项，large 复用详情历史曲线
-  - 总览以紧凑数值和状态文本显示在线、↓↑ 带宽、平均 CPU 与累计流量；单机包含资源、速率、load1 与并排历史图；流量/关注列表按尺寸显示 1 / 2 / 6 条，避免溢出
-  - 点击卡片打开或聚焦看板；同一看板实例的所有卡片共用一种 Widget 模式。修改模式或服务器时立即通知系统重绘；系统决定数据刷新时机，仅 Widget 保持活跃时自动轮询最低为 1 分钟，不承诺秒级实时
-- **流量 Tab** — 周期流量提醒（来自 `/api/v1/service` 的 `cycle_transfer_stats`）：每条周期一张卡，显示已用/配额、剩余量、占比条、周期起止、下次更新；≥80% 变橙、≥95% 变红
-- **服务 Tab** — HTTP / Ping / TCP 探测列表：存活率、最新延迟、失败标红；类型过滤
-- **关注 Tab** — 离线主机 + 失败探测 + 周期流量阈值；相对时间、类型标记；点击离线/流量项进入对应服务器详情，探测项进入服务列表；PAT 带 `nezha:alertrule:read` 时附完整告警规则摘要
-- **通知** — 服务器离线 / 探测失败 / 流量跨越 80% 或 95% 时发桌面通知，仅在状态翻转或阈值上升时触发一次（可在 Inputs 分别关闭）
+  - 顶部 4 格趋势 KPI 磁贴：在线比、↓/↑ 实时带宽迷你图、平均 CPU 迷你图；下方轻排累计 ↓↑ 流量与异常提示；离线机器的旧速率不会计入实时汇总
+  - 双视图切换：Flyout 默认 3 层精炼卡片网格，亦可一键切至**可排序紧凑表格**（支持按节点 / CPU / 内存 / 磁盘 / 下行 / 上行 / 负载点击升降序）；在宽窗口或独立 App（宽度 ≥ 860 DIP）自动展开**左侧列表 + 右侧实时详情**双栏布局
+  - 超过 6 台时支持名称 / 备注搜索；自适应分组导航栏在 2–8 个分组时自动在全宽胶囊条与横向滚动条间切换，超过 8 个分组切换为完整下拉选择；支持一台机器属于多个分组
+  - 点击单机 → 详情：顶部固定 **`概览 | 网络 | 在线`** 三分段与 **`1天 / 7天 / 30天`**（PAT 模式）周期切换
+  - 详情「概览」：规格、当前状态、实时与累计流量、一键复制摘要、CPU·内存面积图、自适应 `B/s`–`GB/s` 单位的实时网络折线图（配单位胶囊与悬停读数，需 Dashboard 启用 TSDB）以及紧凑延迟速览入口
+  - 详情「网络」：全量监控线路统一时间轴折线图 + 等宽对齐明细表（`线路 | 延迟 | 最低–最高 | 丢包`），支持**点击多条线路叠加对比**并自动缩放 Y 轴，顶部一键恢复全部线路
+  - 详情「在线」：在线率 / 累计在线 / 累计离线 / 最后活跃 + 每日在线时长条（`/api/v1/server/{id}/online-history`）
+- **桌面小组件** — small / medium / large 三种尺寸、完整中英本地化、四种可配置内容：全局总览（小尺寸居中大号在线比与对称网速、中尺寸精简 2×2 指标与累计流量、大尺寸含聚合带宽趋势图与 CPU Top 3）、单服务器、周期流量、关注事项；单机支持 ID、唯一完整名称或跟随面板选中项，large 复用详情历史曲线
+  - Metrix.Bar 0.3+ 支持安装多个 Nezha 实例以同时放置不同模式的小组件或监控多套哪吒集群
+- **流量 Tab** — 周期流量提醒（来自 `/api/v1/service` 的 `cycle_transfer_stats`）：每条周期一张卡，显示已用/配额、剩余量、已用流量占比与周期时间占比双进度条对比、精简周期起止与剩余时间；按当前速率预计期末超额时高亮提示预计百分比，≥80% 变橙、≥95% 变红
+- **服务 Tab** — HTTP / Ping / TCP 探测列表：存活率、最新延迟、失败标红；类型过滤；支持通过设置项 `maskServiceTargets` 或筛选栏右侧快捷按钮一键对探测目标 URL / 域名 / IP 脱敏打码
+- **关注 Tab + Plus Inbox 告警** — 实时关注事项（离线主机 + 失败探测 + 周期流量阈值）+ **Metrix.Bar Plus 收件箱 Webhook / 邮件告警流**（接收哪吒后端完整规则告警，支持展开详情、一键复制对勾反馈、标记已读/未读与删除）+ PAT `nezha:alertrule:read` 告警规则列表
+- **通知与省流** — 离线 / 探测失败 / 周期流量 / Inbox 告警均支持点击通知直达对应节点或告警；在 Metrix.Bar 0.3.3+ 支持副标题、macOS 通知分组、单次多条告警自动合并以及低优先级静音推送；在 Metrix.Bar 0.3.4+ 启用 `keep-alive="true"`，即使不固定任何可见入口也可按 ≥ 1 分钟间隔在后台持续推送告警；同时基于 `$metrix.outputs()` 按需裁剪渲染与详情请求，并监听 `network.change` 在唤醒/切网后即时重连刷新
 - **认证** — 游客模式（站点需允许未登录读取）或 PAT；强制登录站点会显示明确的「请填写 API Token」提示
 - **数据通道** — `liveUpdates` 开启时，游客站点使用 `/api/v1/ws/server` WebSocket + 每 30 秒 REST 对账；关闭后完全使用 REST。PAT 始终按配置间隔（2–60s）进行 REST 轮询（Worker 的 WebSocket 无法携带 `Authorization` 头，把 PAT 放进 URL 会泄漏）
 - **分级刷新** — 服务数据至少 15 秒、设置与分组 5 分钟、告警规则 60 秒更新一次；手动刷新立即拉取全量。详情请求并行、去重，缓存最多保留 8 个服务器/周期条目
@@ -63,9 +72,17 @@ url: https://github.com/bluenight91/nezha-metrix-bar
 https://awesome.metrix.bar/dashboards/index.json
 ```
 
-然后从目录中安装 **Nezha**。
+然后从目录中安装 **Nezha**（支持在看板菜单中一键检查更新）。
 
-### 方式 B：手动导入
+### 方式 B：一键直装链接
+
+在浏览器地址栏打开（或在终端运行 `open "..."`），Metrix.Bar 会拉取最新 `nezha.bar`、展示权限摘要，并保留更新来源以便在看板菜单中检查更新：
+
+```text
+metrixbar://install?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbluenight91%2Fnezha-metrix-bar%2Fmain%2Fnezha.bar
+```
+
+### 方式 C：手动导入
 
 1. 下载 [nezha.bar](nezha.bar)
 2. 在 Metrix.Bar 中导入该文件并确认权限（仅申请你填写的 Dashboard 域名网络访问）
@@ -78,22 +95,28 @@ https://awesome.metrix.bar/dashboards/index.json
 | `apiToken` | secret（可选） | PAT（`nzp_…`）。推荐 scope：`nezha:inventory:read`、`nezha:server:read`、`nezha:service:read`，可选 `nezha:alertrule:read`。站点开启 `force_auth` 时必填 |
 | `refreshInterval` | select | 轮询间隔：2s / 5s（默认）/ 10s / 30s / 60s |
 | `liveUpdates` | bool | 游客模式使用 WebSocket + 30 秒 REST 对账（默认开）；关闭则完全 REST；PAT 始终 REST |
-| `trayFormat` | select | 托盘显示：`21/21 · 1.1M/s` / `1.1M/s` / `21/21 · ↑Up ↓Down` / `21/21` |
+| `trayFormat` | select | 托盘显示：4 种文本格式 + 3 种 macOS 富渲染格式（`stacked_rate` / `rate_spark` / `cpu_spark`） |
+| `showTrayIcon` | bool | 在菜单栏中显示或隐藏哪吒 Logo（默认开，同时适用于文本与 macOS 富渲染模式） |
+| `notchMetric` | select | 刘海屏右侧翼紧凑指标：`rate` 聚合网速（默认）/ `stacked_rate` 双行上下行 / `down` 下行 / `up` 上行 / `cpu` 平均 CPU / `online` 在线数 |
+| `notchActivity` | bool | 离线 / 探针异常 / 流量超限 / Inbox 告警时弹出刘海屏动态岛（默认开）；在 Metrix.Bar 0.3.3+ 看板显示设置中开启「Allow automatic notch expansion」后严重告警可自动短时展开 |
+| `serverView` | select | 服务器布局：`auto` 自动（默认，弹窗卡片 / 宽窗表格）/ `cards` 卡片 / `table` 表格 |
+| `panelWidth` | select | 菜单栏面板宽度：`small` 小（400px · 紧凑）/ `medium` 中（460px · 均衡，默认）/ `large` 大（520px · 宽松）；宽窗口与独立 App 自动展开 |
 | `widgetMode` | select | 桌面小组件：`overview` 总览（默认）/ `server` 单机 / `traffic` 周期流量 / `attention` 关注 |
 | `widgetServer` | string（可选） | 单机 Widget 留空时跟随面板选中的服务器；也可输入 ID 或不区分大小写的唯一完整名称，重名时须使用 ID |
 | `offlineNotify` | bool | 服务器离线桌面通知（默认开） |
 | `probeNotify` | bool | 探测失败桌面通知（默认开） |
-| `trafficNotify` | bool | 周期流量跨越 80% / 95% 时通知（默认开） |
+| `trafficNotify` | bool | 周期流量跨越 80% / 95% 或按当前消耗速率预计提前耗尽时通知（默认开） |
+| `maskServiceTargets` | bool | 在「服务」Tab 中对探测目标 URL、域名与 IP 地址脱敏打码（默认关，亦可在面板内一键切换） |
 
 PAT 在管理前端 **设置 → API Tokens** 创建；Token 只会保存在系统凭据库（secret input），不会出现在源码或日志中。
 
-在系统小组件选择器中添加 **Metrix.Bar** 并选择 **Nezha**，即可放置桌面卡片。macOS 需要 14+ 与 Metrix.Bar 0.2.0+；Windows 11 22H2+ 和 KDE Plasma 6 的支持范围以 Metrix.Bar 文档为准。**同一实例的多张 Nezha 卡片只能显示相同内容，不能逐卡选择模式**；系统控制刷新时机，仅 Widget 保持活跃时最快每分钟更新一次。设置标签、选项和帮助文本通过 `<locale lang="zh-Hans">` 跟随 App 的简体中文界面，默认英文。静态 `<docs>` 配置说明不支持按 App 语言切换，因此采用中文在前、英文在后的完整双语说明。
+在系统小组件选择器中添加 **Metrix.Bar** 并选择 **Nezha**，即可放置桌面卡片。macOS 需要 14+ 与 Metrix.Bar 0.2.0+；Windows 11 22H2+ 和 KDE Plasma 6 的支持范围以 Metrix.Bar 文档为准。Metrix.Bar 0.3+ 支持安装多个 Nezha 实例以同时放置不同模式的小组件；系统控制刷新时机，仅 Widget 保持活跃时最快每分钟更新一次。看板标题、简介、配置说明（`<docs>`）以及全部设置标签、选项和帮助文本均已通过 `<locale lang="zh-Hans">` 与 `<locale lang="zh-Hant">` 适配 Metrix.Bar 简体中文、繁体中文与英文界面（0.3.3+ 自动切换，旧版平滑回退）。
 
 ## 开发
 
 ```sh
 git clone https://github.com/bluenight91/nezha-metrix-bar
-node --test helpers.test.mjs runtime.test.mjs   # 纯函数 + 真实 .bar 脚本运行时报测（64 个）
+node --test helpers.test.mjs runtime.test.mjs   # 纯函数 + 真实 .bar 脚本运行时测试（110 个）
 ```
 
 - `nezha.bar` — 看板本体（单文件，协议 v0）
@@ -107,7 +130,7 @@ node --test helpers.test.mjs runtime.test.mjs   # 纯函数 + 真实 .bar 脚本
 ## 兼容性
 
 - Nezha Monitoring **V2**（REST 路径为 `/api/v1` —— 路径版本与产品代际独立，勿改为 `/api/v2`）
-- Metrix.Bar protocol v0；桌面 Widget 需要 Metrix.Bar 0.2.0+，macOS 桌面卡片需要 macOS 14+
+- Metrix.Bar protocol v0，最低应用版本 `0.3.0+`；Notch 与 Inbox 告警需 Metrix.Bar Plus，macOS 桌面卡片需要 macOS 14+
 
 ## 更新日志
 

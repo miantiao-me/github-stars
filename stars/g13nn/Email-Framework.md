@@ -1,6 +1,6 @@
 ---
 project: Email-Framework
-stars: 1666
+stars: 1664
 description: |-
     Responsive HTML Email Framework
 url: https://github.com/g13nn/Email-Framework

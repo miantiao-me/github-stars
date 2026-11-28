@@ -1,6 +1,6 @@
 ---
 project: progressbar.js
-stars: 7846
+stars: 7844
 description: |-
     Responsive and slick progress bars 
 url: https://github.com/kimmobrunfeldt/progressbar.js

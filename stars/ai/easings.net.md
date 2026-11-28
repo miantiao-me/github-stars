@@ -1,6 +1,6 @@
 ---
 project: easings.net
-stars: 8728
+stars: 8731
 description: |-
     Easing Functions Cheat Sheet
 url: https://github.com/ai/easings.net

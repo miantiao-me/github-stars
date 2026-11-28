@@ -1,6 +1,6 @@
 ---
 project: editor
-stars: 3726
+stars: 3728
 description: |-
     A rich text editor React component for markdown
 url: https://github.com/mdx-editor/editor

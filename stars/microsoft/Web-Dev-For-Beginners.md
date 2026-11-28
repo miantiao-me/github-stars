@@ -1,6 +1,6 @@
 ---
 project: Web-Dev-For-Beginners
-stars: 97147
+stars: 97184
 description: |-
     24 Lessons, 12 Weeks, Get Started as a Web Developer
 url: https://github.com/microsoft/Web-Dev-For-Beginners

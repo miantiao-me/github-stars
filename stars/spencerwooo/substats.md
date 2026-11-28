@@ -1,6 +1,6 @@
 ---
 project: substats
-stars: 905
+stars: 904
 description: |-
     ( ｀д′) how many followers do i have? how many!
 url: https://github.com/spencerwooo/substats

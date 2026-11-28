@@ -1,6 +1,6 @@
 ---
 project: trianglify
-stars: 10090
+stars: 10087
 description: |-
     Algorithmically generated triangle art
 url: https://github.com/qrohlf/trianglify

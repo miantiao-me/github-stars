@@ -1,6 +1,6 @@
 ---
 project: NOIR
-stars: 3674
+stars: 3757
 description: |-
     手机隐私审计：用 adb 扫出 Android 应用的权限、上报端点与数据流向，并给出可回滚的处置。Desktop Android leak audit: permissions, endpoints, data flows, reversible fixes.
 url: https://github.com/Verlintas/NOIR

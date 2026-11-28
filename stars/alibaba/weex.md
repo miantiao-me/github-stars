@@ -1,6 +1,6 @@
 ---
 project: weex
-stars: 18499
+stars: 18497
 description: |-
     A framework for building Mobile cross-platform UI
 url: https://github.com/alibaba/weex

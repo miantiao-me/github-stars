@@ -1,6 +1,6 @@
 ---
 project: milkdown
-stars: 12079
+stars: 12100
 description: |-
     🍼 Plugin driven WYSIWYG  markdown editor framework.
 url: https://github.com/Milkdown/milkdown

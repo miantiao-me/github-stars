@@ -1,6 +1,6 @@
 ---
 project: leonsansfont
-stars: 173
+stars: 177
 description: |-
     null
 url: https://github.com/cmiscm/leonsansfont

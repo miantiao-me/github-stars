@@ -1,6 +1,6 @@
 ---
 project: console-table-printer
-stars: 227
+stars: 226
 description: |-
     🖥️  🍭 Printing Pretty Tables on your console
 url: https://github.com/console-table-printer/console-table-printer

@@ -1,6 +1,6 @@
 ---
 project: skel
-stars: 2193
+stars: 2192
 description: |-
     A lightweight responsive framework for the www
 url: https://github.com/ajlkn/skel

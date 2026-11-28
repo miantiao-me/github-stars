@@ -1,6 +1,6 @@
 ---
 project: styled-components
-stars: 41061
+stars: 41038
 description: |-
     Fast, expressive styling for React. Server components, client components, streaming SSR, React Native—one API.
 url: https://github.com/styled-components/styled-components
@@ -8,7 +8,7 @@ url: https://github.com/styled-components/styled-components
 
 <div align="center">
   <a href="https://styled-components.com">
-    <img alt="styled-components" src="https://raw.githubusercontent.com/styled-components/brand/master/styled-components.png" height="150px" />
+    <img alt="styled-components" src="https://avatars.githubusercontent.com/u/20658825?s=400&u=e386117d62848eae15917bd2d0b85685953356c3&v=4" height="150px" />
   </a>
 </div>
 
@@ -21,7 +21,7 @@ url: https://github.com/styled-components/styled-components
   <br />
   <br />
   <a href="https://www.npmjs.com/package/styled-components"><img src="https://img.shields.io/npm/dm/styled-components.svg" alt="npm downloads"></a>
-  <a href="https://bundlephobia.com/result?p=styled-components" title="styled-components latest minified+gzip size"><img src="https://badgen.net/bundlephobia/minzip/styled-components" alt="gzip size"></a>
+  <a href="https://bundlephobia.com/result?p=styled-components" title="styled-components latest minified+gzip size"><img src="https://img.shields.io/bundlejs/size/styled-components" alt="gzip size"></a>
 </div>
 
 ---
@@ -169,9 +169,9 @@ In server components, a `StyleSheetManager` applies to exactly the components re
 ```tsx
 // app/layout.tsx
 import { configureServerStyles } from 'styled-components';
-import { rscPlugin } from 'styled-components/plugins';
+import { rtlPlugin } from 'styled-components/plugins';
 
-configureServerStyles({ plugins: [rscPlugin] });
+configureServerStyles({ plugins: [rtlPlugin] });
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   // ...
@@ -373,21 +373,13 @@ This project exists thanks to all the people who contribute.
 
 <a href="https://github.com/styled-components/styled-components/graphs/contributors"><img src="https://opencollective.com/styled-components/contributors.svg?width=890" /></a>
 
-## Backers
+## Fundraising
 
-Thank you to all our backers! [[Become a backer](https://opencollective.com/styled-components#backer)]
-
-<a href="https://opencollective.com/styled-components#backers" target="_blank"><img src="https://opencollective.com/styled-components/backers.svg?width=890"></a>
-
-## Sponsors
-
-Support this project by becoming a sponsor. [[Become a sponsor](https://opencollective.com/styled-components#sponsor)]
-
-<a href="https://opencollective.com/styled-components#sponsors" target="_blank"><img src="https://opencollective.com/styled-components/sponsors.svg?width=890"></a>
+Thank you to all past sponsors of the library. At this time our fundraising has largely collapsed and we are [seeking new backers](https://opencollective.com/styled-component) to help support the continued development of styled-components. If you love what we're doing and want to help, please chip in whatever you can and ideally ask your employer to sponsor.
 
 ## Acknowledgements
 
-This project builds on earlier work by Charlie Somerville, Nik Graf, Sunil Pai, Michael Chan, Andrey Popp, Jed Watson, and Andrey Sitnik. Special thanks to [@okonet](https://github.com/okonet) for the logo.
+This project builds on earlier work by Charlie Somerville, Nik Graf, Sunil Pai, Michael Chan, Andrey Popp, Jed Watson, and Andrey Sitnik. Special thanks to [@okonet](https://github.com/okonet) for the original logo.
 
 ## License
 

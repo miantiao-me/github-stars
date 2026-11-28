@@ -1,6 +1,6 @@
 ---
 project: claude-agent-server
-stars: 592
+stars: 593
 description: |-
     Run Claude Agent (Claude Code) in a sandbox, control it via websocket
 url: https://github.com/dzhng/claude-agent-server

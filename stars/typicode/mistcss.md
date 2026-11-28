@@ -1,6 +1,6 @@
 ---
 project: mistcss
-stars: 1645
+stars: 1647
 description: |-
     Create visual components for React without JavaScript or TypeScript.  Leverage native HTML and CSS. It's an alternative to CSS-in-JS and CSS modules.
 url: https://github.com/typicode/mistcss

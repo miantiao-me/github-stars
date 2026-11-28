@@ -1,6 +1,6 @@
 ---
 project: psd
-stars: 1351
+stars: 1352
 description: |-
     Fast zero-dependency PSD parser for the web and Node.js
 url: https://github.com/webtoon/psd

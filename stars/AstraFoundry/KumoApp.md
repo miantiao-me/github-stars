@@ -1,6 +1,6 @@
 ---
 project: KumoApp
-stars: 300
+stars: 302
 description: |-
     A calm, native macOS client for the Mihomo proxy core, built with SwiftUI and a shared agent-friendly CLI.
 url: https://github.com/AstraFoundry/KumoApp

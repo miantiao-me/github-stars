@@ -1,6 +1,6 @@
 ---
 project: node-lessons
-stars: 16403
+stars: 16398
 description: |-
     :closed_book:《Node.js 包教不包会》 by alsotang
 url: https://github.com/alsotang/node-lessons

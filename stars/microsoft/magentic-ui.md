@@ -1,6 +1,6 @@
 ---
 project: magentic-ui
-stars: 10119
+stars: 10128
 description: |-
     MagenticLite is an experimental agent that works across the browser and local file system
 url: https://github.com/microsoft/magentic-ui

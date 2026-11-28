@@ -1,6 +1,6 @@
 ---
 project: bottom
-stars: 14229
+stars: 14336
 description: |-
     Yet another cross-platform graphical process/system monitor.
 url: https://github.com/ClementTsang/bottom
@@ -25,7 +25,7 @@ url: https://github.com/ClementTsang/bottom
   <img src="demos/demo.gif" alt="Quick demo recording showing off bottom's searching, expanding, and process killing."/>
   <p>
     <sub>
-      Demo using the <a href="https://github.com/morhetz/gruvbox">Gruvbox</a> theme (<code>--theme gruvbox</code>), along with <a href="https://www.ibm.com/plex/">IBM Plex Mono</a> and <a href="https://sw.kovidgoyal.net/kitty/">Kitty</a>
+      Demo using the <a href="https://github.com/morhetz/gruvbox">Gruvbox</a> theme (<code>--theme gruvbox</code>), along with <a href="https://www.ibm.com/plex/">IBM Plex Mono</a>
     </sub>
   </p>
 </div>
@@ -623,6 +623,9 @@ Thanks to all contributors:
       <td align="center" valign="top" width="14.28%"><a href="http://freedomincluded.com"><img src="https://avatars.githubusercontent.com/u/131936?v=4&size=100" width="100px" height="100px" alt="Daniel JB Clark"/><br /><sub><b>Daniel JB Clark</b></sub></a><br /><a href="https://github.com/ClementTsang/bottom/commits?author=djbclark" title="Code">💻</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/meop"><img src="https://avatars.githubusercontent.com/u/2015670?v=4&size=100" width="100px" height="100px" alt="Marshall Porter"/><br /><sub><b>Marshall Porter</b></sub></a><br /><a href="https://github.com/ClementTsang/bottom/commits?author=meop" title="Code">💻</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://www.linkedin.com/in/max-coplan-136a9a6b/"><img src="https://avatars.githubusercontent.com/u/5297725?v=4&size=100" width="100px" height="100px" alt="Max Coplan"/><br /><sub><b>Max Coplan</b></sub></a><br /><a href="https://github.com/ClementTsang/bottom/commits?author=vegerot" title="Code">💻</a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="http://rashil2000.me"><img src="https://avatars.githubusercontent.com/u/46838874?v=4&size=100" width="100px" height="100px" alt="Rashil Gandhi"/><br /><sub><b>Rashil Gandhi</b></sub></a><br /><a href="https://github.com/ClementTsang/bottom/commits?author=rashil2000" title="Code">💻</a></td>
     </tr>
   </tbody>
 </table>

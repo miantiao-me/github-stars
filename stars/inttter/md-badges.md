@@ -1,6 +1,6 @@
 ---
 project: md-badges
-stars: 2227
+stars: 2233
 description: |-
     An extensive list of Shields.io badges.
 url: https://github.com/inttter/md-badges

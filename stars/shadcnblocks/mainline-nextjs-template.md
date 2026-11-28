@@ -1,6 +1,6 @@
 ---
 project: mainline-nextjs-template
-stars: 376
+stars: 375
 description: |-
     Mainline Next.js template built with shadcn/ui, Tailwind 4 & Next.js
 url: https://github.com/shadcnblocks/mainline-nextjs-template

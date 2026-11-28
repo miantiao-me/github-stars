@@ -1,6 +1,6 @@
 ---
 project: socialify
-stars: 2224
+stars: 2225
 description: |-
     💞 Socialify your project. 🌐 Share with the world!
 url: https://github.com/wei/socialify

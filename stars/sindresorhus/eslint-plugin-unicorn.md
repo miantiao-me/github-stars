@@ -1,6 +1,6 @@
 ---
 project: eslint-plugin-unicorn
-stars: 5296
+stars: 5300
 description: |-
     More than 300 powerful ESLint rules
 url: https://github.com/sindresorhus/eslint-plugin-unicorn
@@ -271,7 +271,7 @@ export default defineConfig([
 | [no-unnecessary-array-splice-count](docs/rules/no-unnecessary-array-splice-count.md)                       | Disallow using `.length` or `Infinity` as the `deleteCount` or `skipCount` argument of `Array#{splice,toSpliced}()`.           | ✅ ☑️                       | 🔧 |    |    |
 | [no-unnecessary-await](docs/rules/no-unnecessary-await.md)                                                 | Disallow awaiting non-promise values.                                                                                          | ✅ ☑️                       | 🔧 |    |    |
 | [no-unnecessary-boolean-comparison](docs/rules/no-unnecessary-boolean-comparison.md)                       | Disallow unnecessary comparisons against boolean literals.                                                                     | ✅                          | 🔧 |    |    |
-| [no-unnecessary-default-arguments](docs/rules/no-unnecessary-default-arguments.md)                         | Disallow arguments that match their parameter defaults.                                                                        |                            | 🔧 | 💡 |    |
+| [no-unnecessary-default-arguments](docs/rules/no-unnecessary-default-arguments.md)                         | Disallow arguments and JSX props that match their defaults.                                                                    |                            | 🔧 | 💡 |    |
 | [no-unnecessary-fetch-options](docs/rules/no-unnecessary-fetch-options.md)                                 | Disallow unnecessary options in `fetch()` and `new Request()`.                                                                 | ✅ ☑️                       | 🔧 |    |    |
 | [no-unnecessary-global-this](docs/rules/no-unnecessary-global-this.md)                                     | Disallow unnecessary `globalThis` references.                                                                                  | ✅ ☑️                       | 🔧 |    |    |
 | [no-unnecessary-nested-ternary](docs/rules/no-unnecessary-nested-ternary.md)                               | Disallow unnecessary nested ternary expressions.                                                                               | ✅ ☑️                       | 🔧 | 💡 |    |
@@ -296,7 +296,7 @@ export default defineConfig([
 | [no-unused-iterator-helper](docs/rules/no-unused-iterator-helper.md)                                       | Disallow discarding lazy iterator helpers.                                                                                     | ✅ ☑️                       |    | 💡 |    |
 | [no-unused-properties](docs/rules/no-unused-properties.md)                                                 | Disallow unused object properties.                                                                                             |                            |    |    |    |
 | [no-url-in-search-params](docs/rules/no-url-in-search-params.md)                                           | Disallow passing full URLs to `URLSearchParams`.                                                                               | ✅ ☑️                       |    | 💡 |    |
-| [no-useless-boolean-cast](docs/rules/no-useless-boolean-cast.md)                                           | Disallow unnecessary `Boolean()` casts in array predicate callbacks.                                                           | ✅ ☑️                       | 🔧 |    |    |
+| [no-useless-boolean-cast](docs/rules/no-useless-boolean-cast.md)                                           | Disallow unnecessary `Boolean()` and `!!` casts in array predicate callbacks.                                                  | ✅ ☑️                       | 🔧 | 💡 |    |
 | [no-useless-coercion](docs/rules/no-useless-coercion.md)                                                   | Disallow useless type coercions of values that are already of the target type.                                                 | ✅ ☑️                       | 🔧 | 💡 |    |
 | [no-useless-collection-argument](docs/rules/no-useless-collection-argument.md)                             | Disallow useless values or fallbacks in `Set`, `Map`, `WeakSet`, or `WeakMap`.                                                 | ✅ ☑️                       | 🔧 | 💡 |    |
 | [no-useless-compound-assignment](docs/rules/no-useless-compound-assignment.md)                             | Disallow useless compound assignments such as `x += 0`.                                                                        | ✅ ☑️                       |    | 💡 |    |
@@ -390,6 +390,7 @@ export default defineConfig([
 | [prefer-location-assign](docs/rules/prefer-location-assign.md)                                             | Prefer `location.assign()` over assigning to `location.href`.                                                                  | ✅                          | 🔧 |    |    |
 | [prefer-logical-operator-over-ternary](docs/rules/prefer-logical-operator-over-ternary.md)                 | Prefer using a logical operator over a ternary.                                                                                | ✅ ☑️                       | 🔧 | 💡 |    |
 | [prefer-map-from-entries](docs/rules/prefer-map-from-entries.md)                                           | Prefer `new Map()` over `Object.fromEntries()` when using the result as a map.                                                 | ✅ ☑️                       | 🔧 |    |    |
+| [prefer-map-get](docs/rules/prefer-map-get.md)                                                             | Prefer reusing the result of `Map#get()` when checking and reading an entry.                                                   | ✅                          |    | 💡 | 💭 |
 | [prefer-math-abs](docs/rules/prefer-math-abs.md)                                                           | Prefer `Math.abs()` over manual absolute value expressions and symmetric range checks.                                         | ✅ ☑️                       |    | 💡 |    |
 | [prefer-math-constants](docs/rules/prefer-math-constants.md)                                               | Prefer `Math` constants over their approximate numeric values.                                                                 | ✅ ☑️                       |    | 💡 |    |
 | [prefer-math-min-max](docs/rules/prefer-math-min-max.md)                                                   | Prefer `Math.min()` and `Math.max()` over ternaries for simple comparisons.                                                    | ✅ ☑️                       |    | 💡 |    |
@@ -801,6 +802,8 @@ See the [ESLint docs](https://eslint.org/docs/latest/use/configure/configuration
 ### Recommended config
 
 This plugin exports a `recommended` config that enforces good practices.
+
+Rules generally assume dense arrays. Holes are hard to detect reliably, so supporting them would complicate rules and limit autofixes. For example, `unicorn/prefer-spread` can replace `array.slice()`, which preserves holes, with `[...array]`, which fills them with `undefined`.
 
 ```js
 import unicorn from 'eslint-plugin-unicorn';

@@ -1,6 +1,6 @@
 ---
 project: wfd-vue
-stars: 1063
+stars: 1064
 description: |-
     flowable workflow designer for Vue base on @antv/g6
 url: https://github.com/guozhaolong/wfd-vue

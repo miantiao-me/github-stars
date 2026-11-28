@@ -1,6 +1,6 @@
 ---
 project: node
-stars: 123818
+stars: 123929
 description: |-
     Node.js JavaScript runtime ✨🐢🚀✨
 url: https://github.com/nodejs/node

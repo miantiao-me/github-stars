@@ -1,6 +1,6 @@
 ---
 project: MiracastReceiver
-stars: 364
+stars: 395
 description: |-
     安卓TV投屏工具，支持bilibili、优酷、爱奇艺、emby的投屏
 url: https://github.com/weekdayjast/MiracastReceiver

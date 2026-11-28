@@ -1,6 +1,6 @@
 ---
 project: satteri
-stars: 1309
+stars: 1313
 description: |-
     High-performance Markdown and MDX processing for the JavaScript ecosystem
 url: https://github.com/bruits/satteri

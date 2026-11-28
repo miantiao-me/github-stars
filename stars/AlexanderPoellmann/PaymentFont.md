@@ -1,6 +1,6 @@
 ---
 project: PaymentFont
-stars: 1588
+stars: 1589
 description: |-
     A sleek webfont featuring your favourite payment methods
 url: https://github.com/AlexanderPoellmann/PaymentFont

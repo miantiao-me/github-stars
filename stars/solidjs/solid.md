@@ -1,6 +1,6 @@
 ---
 project: solid
-stars: 36898
+stars: 37005
 description: |-
     A declarative, efficient, and flexible JavaScript library for building user interfaces.
 url: https://github.com/solidjs/solid

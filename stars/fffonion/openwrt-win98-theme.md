@@ -1,6 +1,6 @@
 ---
 project: openwrt-win98-theme
-stars: 84
+stars: 83
 description: |-
     OpenWRT Windows 98 Theme
 url: https://github.com/fffonion/openwrt-win98-theme

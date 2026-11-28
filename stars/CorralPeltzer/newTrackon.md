@@ -1,6 +1,6 @@
 ---
 project: newTrackon
-stars: 711
+stars: 713
 description: |-
     newTrackon, a public open BitTorrent trackers monitoring tool
 url: https://github.com/CorralPeltzer/newTrackon

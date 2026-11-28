@@ -1,6 +1,6 @@
 ---
 project: screenshot-as-a-service
-stars: 1096
+stars: 1095
 description: |-
     Website screenshot service powered by node.js and phantomjs
 url: https://github.com/fzaninotto/screenshot-as-a-service

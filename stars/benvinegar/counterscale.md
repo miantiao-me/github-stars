@@ -1,6 +1,6 @@
 ---
 project: counterscale
-stars: 2211
+stars: 2215
 description: |-
     Scalable web analytics you run yourself on Cloudflare
 url: https://github.com/benvinegar/counterscale

@@ -1,6 +1,6 @@
 ---
 project: hazel
-stars: 740
+stars: 744
 description: |-
     null
 url: https://github.com/MapleTechLabs/hazel

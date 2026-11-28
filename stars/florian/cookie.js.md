@@ -1,6 +1,6 @@
 ---
 project: cookie.js
-stars: 1125
+stars: 1123
 description: |-
     A tiny JavaScript library that simplifies cookies.
 url: https://github.com/florian/cookie.js

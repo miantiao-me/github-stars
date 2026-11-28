@@ -1,6 +1,6 @@
 ---
 project: firecrawl
-stars: 206119
+stars: 212252
 description: |-
     Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
 url: https://github.com/firecrawl/firecrawl

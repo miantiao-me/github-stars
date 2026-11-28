@@ -1,6 +1,6 @@
 ---
 project: onevra
-stars: 295
+stars: 299
 description: |-
      Native desktop UI components for Go, built on MyGo. Themed controls, window shells, Lucide icons, plus chat, Markdown, code highlighting, charts and a command palette. Also includes a standalone packager for macOS, Windows and Linux.
 url: https://github.com/oneo-me/onevra
@@ -38,10 +38,10 @@ url: https://github.com/oneo-me/onevra
 
 ## Install
 
-Onevra requires Go 1.27.3 or later. Install **0.2026.18** in your application module:
+Onevra requires Go 1.27.3 or later. Install **0.2026.19** in your application module:
 
 ```sh
-go get github.com/oneo-me/onevra/source@v0.2026.18
+go get github.com/oneo-me/onevra/source@v0.2026.19
 ```
 
 ## Usage

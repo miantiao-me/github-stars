@@ -1,6 +1,6 @@
 ---
 project: nitter
-stars: 14456
+stars: 14458
 description: |-
     Alternative Twitter front-end
 url: https://github.com/zedeus/nitter

@@ -1,6 +1,6 @@
 ---
 project: markdoc
-stars: 8530
+stars: 8534
 description: |-
     A powerful, flexible, Markdown-based authoring framework.
 url: https://github.com/markdoc/markdoc
@@ -53,6 +53,18 @@ return Markdoc.renderers.react(content, React);
 ```
 
 Check out [our docs](https://markdoc.dev/docs) for more guidance on how to use Markdoc.
+
+### Agent skills
+
+The [Markdoc agent plugin](https://github.com/markdoc/markdoc/tree/main/plugins/markdoc)
+provides `setup-markdoc`, `write-markdoc`, and `create-markdoc-tag` skills for
+Codex and Claude Code. Install them through [skills.sh](https://skills.sh/docs/cli):
+
+```sh
+pnpm dlx skills add https://markdoc.dev
+```
+
+See the plugin README for marketplace installation and local testing.
 
 ### TypeScript
 
@@ -114,7 +126,7 @@ Run these commands from the repository root:
 Add release notes with `pnpm changeset`. See the [Changesets guide](.changeset/README.md)
 for versioning and the release process.
 
-Run `pnpm run check` for all CI checks. Turborepo builds workspace dependencies
+Run `pnpm run check` for the workspace checks. Turborepo builds workspace dependencies
 first and caches build outputs in each package's `dist` directory.
 
 To work on Markdoc alone, use `pnpm --filter @markdoc/markdoc test` or
@@ -132,6 +144,10 @@ to build both packages and check the integration's runtime and published types.
 Run `pnpm dev --filter=@markdoc/docs` to develop the documentation site using the
 local packages. See the [app README](apps/docs/README.md) for environment and
 deployment setup.
+
+The projects in `apps/docs/examples/` have independent pnpm workspaces and
+lockfiles. From an example's directory, run `pnpm install --frozen-lockfile`,
+then follow its README to start the app. CI builds each example separately.
 
 ## Code of conduct
 

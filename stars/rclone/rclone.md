@@ -1,6 +1,6 @@
 ---
 project: rclone
-stars: 61153
+stars: 61348
 description: |-
     "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files
 url: https://github.com/rclone/rclone
@@ -89,6 +89,7 @@ directories to and from different cloud storage providers.
 - IONOS Cloud [:page_facing_up:](https://rclone.org/s3/#ionos)
 - kDrive [:page_facing_up:](https://rclone.org/kdrive/)
 - Koofr [:page_facing_up:](https://rclone.org/koofr/)
+- Leviia Next [:page_facing_up:](https://rclone.org/webdav/#leviia-next-and-siimply)
 - Leviia Object Storage [:page_facing_up:](https://rclone.org/s3/#leviia)
 - Liara Object Storage [:page_facing_up:](https://rclone.org/s3/#liara-object-storage)
 - Linkbox [:page_facing_up:](https://rclone.org/linkbox)
@@ -138,6 +139,7 @@ directories to and from different cloud storage providers.
 - Servercore Object Storage [:page_facing_up:](https://rclone.org/s3/#servercore)
 - SFTP [:page_facing_up:](https://rclone.org/sftp/)
 - Shade [:page_facing_up:](https://rclone.org/shade/)
+- Siimply by Leviia [:page_facing_up:](https://rclone.org/webdav/#leviia-next-and-siimply)
 - SMB / CIFS [:page_facing_up:](https://rclone.org/smb/)
 - Spectra Logic [:page_facing_up:](https://rclone.org/s3/#spectralogic)
 - Storj [:page_facing_up:](https://rclone.org/storj/)

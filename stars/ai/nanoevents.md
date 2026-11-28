@@ -1,6 +1,6 @@
 ---
 project: nanoevents
-stars: 1636
+stars: 1638
 description: |-
     Simple and tiny (107 bytes) event emitter library for JavaScript
 url: https://github.com/ai/nanoevents

@@ -1,6 +1,6 @@
 ---
 project: tinykeys
-stars: 4108
+stars: 4106
 description: |-
     A tiny (~650 B) & modern library for keybindings.
 url: https://github.com/jamiebuilds/tinykeys

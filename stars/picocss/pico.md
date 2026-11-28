@@ -1,6 +1,6 @@
 ---
 project: pico
-stars: 16810
+stars: 16803
 description: |-
     Minimal CSS Framework for semantic HTML
 url: https://github.com/picocss/pico

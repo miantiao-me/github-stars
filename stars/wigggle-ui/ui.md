@@ -1,6 +1,6 @@
 ---
 project: ui
-stars: 902
+stars: 903
 description: |-
     A beautiful collection of copy-and-paste widgets for your next project.
 url: https://github.com/wigggle-ui/ui

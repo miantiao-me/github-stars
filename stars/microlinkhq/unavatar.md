@@ -1,6 +1,6 @@
 ---
 project: unavatar
-stars: 1481
+stars: 1483
 description: |-
     Get unified user avatar from social networks, including Instagram, SoundCloud, Telegram, Twitter, YouTube & more.
 url: https://github.com/microlinkhq/unavatar
@@ -136,7 +136,7 @@ url: https://github.com/microlinkhq/unavatar
 
 ---
 
-Last updated on November 12, 2026
+Last updated on November 5, 2026
 
 ![logo](https://unavatar.io/api/og ":id=banner")
 

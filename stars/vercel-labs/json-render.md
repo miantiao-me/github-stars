@@ -1,6 +1,6 @@
 ---
 project: json-render
-stars: 19801
+stars: 19904
 description: |-
     The Generative UI framework
 url: https://github.com/vercel-labs/json-render

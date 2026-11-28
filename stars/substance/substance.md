@@ -1,6 +1,6 @@
 ---
 project: substance
-stars: 2735
+stars: 2734
 description: |-
     A JavaScript library for web-based content editing.
 url: https://github.com/substance/substance

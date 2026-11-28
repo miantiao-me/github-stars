@@ -1,6 +1,6 @@
 ---
 project: imessage-kit
-stars: 1478
+stars: 1476
 description: |-
     A type-safe, elegant iMessage SDK for macOS with zero dependencies
 url: https://github.com/photon-hq/imessage-kit

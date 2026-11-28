@@ -1,6 +1,6 @@
 ---
 project: cheerio
-stars: 30552
+stars: 30558
 description: |-
     The fast, flexible, and elegant library for parsing and manipulating HTML and XML.
 url: https://github.com/cheeriojs/cheerio
