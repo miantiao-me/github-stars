@@ -1,6 +1,6 @@
 ---
 project: zip.js
-stars: 3915
+stars: 3919
 description: |-
     JavaScript library to zip and unzip files supporting parallel compression, web streams, pluggable compression engines, zip64, split files, data encryption, and deflate64 decompression.
 url: https://github.com/gildas-lormeau/zip.js

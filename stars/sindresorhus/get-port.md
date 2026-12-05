@@ -1,6 +1,6 @@
 ---
 project: get-port
-stars: 929
+stars: 930
 description: |-
     Get an available TCP port
 url: https://github.com/sindresorhus/get-port

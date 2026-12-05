@@ -1,6 +1,6 @@
 ---
 project: scrolly-video
-stars: 1100
+stars: 1101
 description: |-
     Components for scroll-based (or other externally controlled) playback.
 url: https://github.com/dkaoster/scrolly-video

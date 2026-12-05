@@ -1,6 +1,6 @@
 ---
 project: mind-elixir-core
-stars: 3211
+stars: 3218
 description: |-
     ⚗ Mind Elixir is a JavaScript, framework-agnostic mind map core.
 url: https://github.com/SSShooter/mind-elixir-core

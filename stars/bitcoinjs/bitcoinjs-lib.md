@@ -1,6 +1,6 @@
 ---
 project: bitcoinjs-lib
-stars: 6003
+stars: 6004
 description: |-
     A javascript Bitcoin library for node.js and browsers.
 url: https://github.com/bitcoinjs/bitcoinjs-lib

@@ -1,6 +1,6 @@
 ---
 project: conventionalcommits.org
-stars: 9398
+stars: 9406
 description: |-
     The conventional commits specification
 url: https://github.com/conventional-commits/conventionalcommits.org

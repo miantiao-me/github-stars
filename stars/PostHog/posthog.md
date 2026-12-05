@@ -1,6 +1,6 @@
 ---
 project: posthog
-stars: 41221
+stars: 41387
 description: |-
     :hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.
 url: https://github.com/PostHog/posthog
@@ -73,7 +73,7 @@ url: https://github.com/PostHog/posthog
 **AI and agents**
 
 - [AI observability](https://posthog.com/ai-observability): Capture traces, generations, latency, and cost for your LLM-powered app. Run LLM-as-a-judge evaluations to catch regressions.
-- [MCP analytics](https://posthog.com/docs/mcp-analytics) (beta): See how agents actually use your MCP server.
+- [MCP analytics](https://posthog.com/docs/mcp-analytics): See how agents actually use your MCP server.
 - [PostHog AI](https://posthog.com/ai): Ask your product data anything. PostHog AI builds insights, writes SQL, and finds replays for you.
 - [Self-driving](https://posthog.com/self-driving): Turn signals in your product data (errors, rage clicks, failed queries, and more) into researched reports and pull requests, delivered to your Inbox for you to review and merge.
 
@@ -141,7 +141,7 @@ Once you've got a PostHog instance, the fastest way to set it up is the setup wi
 npx -y @posthog/wizard@latest
 ```
 
-You can also install our [JavaScript web snippet](https://posthog.com/docs/getting-started/install?tab=snippet), one of [our SDKs](https://posthog.com/docs/getting-started/install?tab=sdks), or use [our API](https://posthog.com/docs/getting-started/install?tab=api). You can also connect [the MCP](https://posthog.com/mcp) to bring PostHog into Claude Code, Cursor, or any MCP-compatible agent.
+You can also install our [JavaScript web snippet](https://posthog.com/docs/getting-started/install?tab=snippet), one of [our SDKs](https://posthog.com/docs/getting-started/install?tab=sdks), or use [our API](https://posthog.com/docs/getting-started/install?tab=api). You can also connect [the MCP](https://posthog.com/mcp) to bring PostHog into Claude Code, Grok Build, or any MCP-compatible agent.
 
 We have SDKs and libraries for popular languages and frameworks like:
 

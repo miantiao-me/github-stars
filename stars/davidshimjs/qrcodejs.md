@@ -1,6 +1,6 @@
 ---
 project: qrcodejs
-stars: 14316
+stars: 14310
 description: |-
     Cross-browser QRCode generator for javascript
 url: https://github.com/davidshimjs/qrcodejs

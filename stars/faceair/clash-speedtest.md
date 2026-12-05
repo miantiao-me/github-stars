@@ -1,6 +1,6 @@
 ---
 project: clash-speedtest
-stars: 1000
+stars: 1007
 description: |-
     clash speedtest
 url: https://github.com/faceair/clash-speedtest

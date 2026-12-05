@@ -1,6 +1,6 @@
 ---
 project: snapdom
-stars: 8253
+stars: 8262
 description: |-
     High-performance engine for capturing, modifying, and converting DOM elements into any format.
 url: https://github.com/zumerlab/snapdom
@@ -139,7 +139,7 @@ npm i @zumer/snapdom@latest @zumer/snapdom-plugins@latest
 npm i @zumer/snapdom-pdf@latest   # or @zumer/snapdom-vector, @zumer/snapdom-stream
 ```
 
-Every plugin package requires SnapDOM 3.4.0 or newer within 3.x. `@zumer/snapdom-plugins` 5.x is the toolbox of twelve smaller plugins; PDF, Vector and Stream are their own packages. All MIT, with sources under `packages/`.
+The toolbox requires SnapDOM 3.9.0 or newer within 3.x, Stream 3.4.0, PDF and Vector 3.8.3. `@zumer/snapdom-plugins` 5.x is the toolbox of twelve smaller plugins; PDF, Vector and Stream are their own packages. All MIT, with sources under `packages/`.
 
 Or load it in a browser:
 
@@ -454,6 +454,7 @@ Every test script runs `npm run check` (lint, types, release checks, bundle) and
 <!-- CONTRIBUTORS:START -->
 <p>
 <a href="https://github.com/tinchox5" title="tinchox5"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F11557901%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="tinchox5"/></a>
+<a href="https://github.com/WeersProductions" title="WeersProductions"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F22612711%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="WeersProductions"/></a>
 <a href="https://github.com/Hema2-official" title="Hema2-official"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F49586027%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="Hema2-official"/></a>
 <a href="https://github.com/jackskip22" title="jackskip22"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F319870535%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="jackskip22"/></a>
 <a href="https://github.com/pdufour" title="pdufour"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F1239145%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="pdufour"/></a>
@@ -534,12 +535,9 @@ Projects using SnapDOM include:
 - [Hugging Face Chat UI](https://github.com/huggingface/chat-ui): HuggingChat interface with artifact preview captures
 - [Sealos](https://github.com/labring/sealos): AI-native cloud operating system
 - [Tencent tmagic-editor](https://github.com/Tencent/tmagic-editor): low-code page editor
-- [Playroom](https://github.com/seek-oss/playroom): JSX design tool by SEEK
 - [GPT-Vis](https://github.com/antvis/GPT-Vis): AI-friendly data viz by Ant Group's AntV
 - [Rabby Wallet](https://github.com/RabbyHub/Rabby): browser wallet for EVM chains
-- [uMap](https://github.com/umap-project/umap): OpenStreetMap map builder
 - [ListenBrainz](https://github.com/metabrainz/listenbrainz-server): music tracker by MetaBrainz
-- [Mind Elixir](https://github.com/SSShooter/mind-elixir-core): mind-map core; recommends SnapDOM for image export
 - [Kong UI Components](https://github.com/Kong/public-ui-components): Kong's dashboard renderer exports PDFs with SnapDOM
 - [SnapDiff](https://zumerlab.com/snapdiff/): in-browser visual regression testing *(by Zumerlab)*
 

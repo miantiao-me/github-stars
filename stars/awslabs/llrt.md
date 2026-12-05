@@ -1,6 +1,6 @@
 ---
 project: llrt
-stars: 8856
+stars: 8865
 description: |-
     LLRT (Low Latency Runtime) is an experimental, lightweight JavaScript runtime designed to address the growing demand for fast and efficient Serverless applications.
 url: https://github.com/awslabs/llrt

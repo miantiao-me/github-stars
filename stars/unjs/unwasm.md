@@ -1,6 +1,6 @@
 ---
 project: unwasm
-stars: 310
+stars: 311
 description: |-
     🇼 WebAssembly tools for JavaScript
 url: https://github.com/unjs/unwasm

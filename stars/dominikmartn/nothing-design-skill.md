@@ -1,6 +1,6 @@
 ---
 project: nothing-design-skill
-stars: 2906
+stars: 2918
 description: |-
     A Claude Code skill for generating UI in the Nothing design language. Monochrome, typographic, industrial.
 url: https://github.com/dominikmartn/nothing-design-skill

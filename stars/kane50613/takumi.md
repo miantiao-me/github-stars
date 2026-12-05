@@ -1,6 +1,6 @@
 ---
 project: takumi
-stars: 3229
+stars: 3243
 description: |-
     Render JSX, HTML, and CSS to images, SVG, PDFs, or a paint tree without a headless browser.
 url: https://github.com/kane50613/takumi

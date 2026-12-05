@@ -1,6 +1,6 @@
 ---
 project: stats
-stars: 43720
+stars: 43852
 description: |-
     macOS system monitor in your menu bar
 url: https://github.com/exelban/stats

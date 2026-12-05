@@ -1,6 +1,6 @@
 ---
 project: flexoki
-stars: 3874
+stars: 3896
 description: |-
     An inky color scheme for prose and code.
 url: https://github.com/kepano/flexoki

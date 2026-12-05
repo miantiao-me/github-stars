@@ -1,6 +1,6 @@
 ---
 project: eldoraui
-stars: 1976
+stars: 1979
 description: |-
     Eldora UI is a collection of re-usable components that you can copy and paste into your web apps. It primarily features components, blocks, and templates.
 url: https://github.com/karthikmudunuri/eldoraui

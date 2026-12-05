@@ -1,6 +1,6 @@
 ---
 project: leva
-stars: 6281
+stars: 6283
 description: |-
     🌋 React-first components GUI
 url: https://github.com/pmndrs/leva

@@ -1,6 +1,6 @@
 ---
 project: plax
-stars: 2241
+stars: 2240
 description: |-
     JQuery powered parallaxing
 url: https://github.com/cameronmcefee/plax

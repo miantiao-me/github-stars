@@ -1,6 +1,6 @@
 ---
 project: rss.style
-stars: 33
+stars: 34
 description: |-
     Better-looking RSS & Atom feeds when viewed in a browser
 url: https://github.com/fileformat/rss.style

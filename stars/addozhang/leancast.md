@@ -1,6 +1,6 @@
 ---
 project: leancast
-stars: 194
+stars: 198
 description: |-
     Ad-free DLNA / UPnP cast receiver for Android TV · 极简无广告投屏接收器
 url: https://github.com/addozhang/leancast
@@ -18,7 +18,7 @@ English | [简体中文](README.zh-CN.md)
 </p>
 
 A minimal, ad-free **DLNA/UPnP cast receiver** for Android TV. Open any video app
-with a cast button (Bilibili, iQiyi, Tencent Video, Youku, Quark, …), pick this
+with a cast button (Bilibili, iQiyi, Tencent Video, Youku, Douyu, Huya, Quark, …), pick this
 receiver, and the video plays fullscreen with hardware decoding — no ads, no
 accounts, no cloud.
 
@@ -80,6 +80,8 @@ These are specific developer or community test reports, not guarantees for every
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Amazon Fire TV (exact model not recorded) | Fire OS 7.7 | 9 | Version not recorded | Developer playback / resource-usage testing | [@addozhang](https://github.com/addozhang) |
 | Sony KD-55X9000H | Android TV; firmware not reported | Not reported | 0.2.5 / 0.2.6; speed branch `11ff197` | iQiyi / Youku casting reported; speed build tested successfully | [Issue #1](https://github.com/addozhang/leancast/issues/1), [@LabiKyo](https://github.com/LabiKyo) |
+| FFALCON Peng 6 SE | CN Android TV OS; firmware not reported | 9 or 11 (unconfirmed) | 0.3.4 | Youku, Bilibili, and local-proxy sender app casting verified | [Issue #5](https://github.com/addozhang/leancast/issues/5), [@domicircle](https://github.com/domicircle) |
+| E900V22C (OEM box) | Android TV; firmware not reported | 9 | 0.3.3 / 0.3.5 | Huya Live (0.3.3) and Douyu Live (0.3.5) casting verified | [Issue #6](https://github.com/addozhang/leancast/issues/6), [@323jianke](https://github.com/323jianke) |
 
 **Does LeanCast work on your TV, box or projector?** [Submit a device compatibility report](https://github.com/addozhang/leancast/issues/new?template=device-compatibility.yml). The bilingual form includes major brands and OS families; unknown firmware / Android versions are optional, and unsuccessful results are welcome too. If you use an external box, report the box running LeanCast. Reviewed reports will be added here with contributor credit.
 

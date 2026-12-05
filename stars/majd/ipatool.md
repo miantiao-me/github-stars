@@ -1,6 +1,6 @@
 ---
 project: ipatool
-stars: 12514
+stars: 12595
 description: |-
     Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the App Store, and download .ipa or macOS .pkg app packages.
 url: https://github.com/majd/ipatool

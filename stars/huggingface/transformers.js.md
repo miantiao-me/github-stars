@@ -1,6 +1,6 @@
 ---
 project: transformers.js
-stars: 16461
+stars: 16479
 description: |-
     State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with no need for a server!
 url: https://github.com/huggingface/transformers.js
@@ -55,7 +55,7 @@ npm i @huggingface/transformers
 Alternatively, you can use it in vanilla JS, without any bundler, by using a CDN or static hosting. For example, using [ES Modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules), you can import the library with:
 ```html
 <script type="module">
-    import { pipeline } from 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2';
+    import { pipeline } from 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.4.0-next.1';
 </script>
 ```
 
@@ -142,7 +142,7 @@ Ready to dive in? Explore our wide variety of demo applications and templates [h
 
 
 
-By default, Transformers.js uses [hosted pretrained models](https://huggingface.co/models?library=transformers.js) and [precompiled WASM binaries](https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/dist/), which should work out-of-the-box. You can customize this as follows:
+By default, Transformers.js uses [hosted pretrained models](https://huggingface.co/models?library=transformers.js) and [precompiled WASM binaries](https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.4.0-next.1/dist/), which should work out-of-the-box. You can customize this as follows:
 
 ### Settings
 

@@ -1,6 +1,6 @@
 ---
 project: extension.js
-stars: 5228
+stars: 5229
 description: |-
     The cross-browser extension framework.
 url: https://github.com/extension-js/extension.js
@@ -30,6 +30,8 @@ npm run dev
 ```
 
 Works with `npm`, `pnpm`, `yarn`, `bun`, and `deno`.
+
+Using an AI coding agent? [Point it at the docs](https://extension.js.org/docs/ai-access) so it reads the current commands and options.
 
 The CLI itself runs on Node.js 22.12+, Deno 2.5+, and Bun 1.2+.
 
@@ -109,6 +111,8 @@ npx extension@latest dev --gecko-binary "/Applications/Firefox.app/Contents/MacO
 
 </div>
 
+The full guide to browsers, binaries and flags is in the [browsers docs](https://extension.js.org/docs/browsers).
+
 ## Ship to the store
 
 Build a production-ready bundle and zip it for submission to the Chrome Web Store, Edge Add-ons, or Firefox AMO. A Safari build produces a macOS app through Xcode instead of a ZIP file:
@@ -130,12 +134,15 @@ npx extension@latest build --browser=safari
 Useful flags:
 
 - `--zip` packages the build into a ZIP ready for store upload
-- `--zip-source` includes source files for store source-code review
-- `--zip-filename <name>` controls the output filename, written as `dist/<name>-<browser>.zip`
+- `--zip-source` writes a second ZIP file of the source for store source-code review. When the build uses a workspace package, a `file:` dependency or a file outside the project folder, that ZIP file starts at the workspace root and carries them with the root `package.json` and lockfile, so a reviewer can install and build from it
+- `--zip-source-include <globs>` and `--zip-source-exclude <globs>` add files to the source ZIP file or keep files out of it, as comma-separated globs read from the project folder
+- `--zip-filename <name>` controls the output filename, written as `dist/<name>-<browser>.zip`. The tokens `{name}`, `{version}`, `{versionName}` and `{browser}` are filled from the manifest and the build
 - `--zip-dir <path>` writes the ZIP files to that folder instead of `dist`, relative to the project root or absolute
 - `--source-maps` writes a source map beside each script and stylesheet of a production build. The maps stay out of the ZIP file, and the build total counts them apart
 - `--out-dir <path>` writes the build to `<path>/<browser>` instead of `dist/<browser>`. A build into the folder a live dev session serves is refused, so this is how a build runs beside a dev session
 - `--polyfill` bundles the cross-browser webextension polyfill, off by default in every command. It is for a Chromium older than 148, or older than 152 when the manifest declares a `devtools_page`
+
+The full guide, with store credentials and review notes, is in the [publishing docs](https://extension.js.org/docs/publishing).
 
 ## Manage browser binaries
 
@@ -151,6 +158,8 @@ npx extension@latest install --browser=all
 # Print where managed browsers live
 npx extension@latest install --where
 ```
+
+Every option is in the [`install` command docs](https://extension.js.org/docs/commands/install).
 
 ## Add to an existing extension
 
@@ -194,7 +203,7 @@ Add Extension.js to a project, or run it once without installing, with the packa
 | :-: | :-- | :-- | :-- |
 | <img alt="npm" src="https://media.extension.land/logos/package-managers/npm.svg" width="64"> | npm | `npm install extension@latest --save-dev` | `npx extension@latest create my-extension` |
 | <img alt="pnpm" src="https://media.extension.land/logos/package-managers/pnpm.svg" width="64"> | pnpm | `pnpm add extension@latest --save-dev` | `pnpm dlx extension@latest create my-extension` |
-| <img alt="Yarn" src="https://media.extension.land/logos/package-managers/yarn.svg" width="64"> | Yarn | `yarn add extension@latest --dev` | `yarn dlx extension@latest create my-extension` |
+| <img alt="Yarn" src="https://media.extension.land/logos/package-managers/yarn.svg" width="64"> | Yarn | `yarn add extension@latest --dev` | `yarn dlx extension@latest create my-extension` (Yarn 2 or later. On Yarn 1, use `npx`) |
 | <img alt="Bun" src="https://media.extension.land/logos/package-managers/bun.svg" width="64"> | Bun | `bun add --dev extension@latest` | `bunx extension@latest create my-extension` |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://media.extension.land/logos/package-managers/deno-dark.svg"><img alt="Deno" src="https://media.extension.land/logos/package-managers/deno.svg" width="64"></picture> | Deno | `deno add npm:extension@latest` | `deno run -A npm:extension@latest create my-extension` |
 

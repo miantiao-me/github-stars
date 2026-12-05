@@ -1,6 +1,6 @@
 ---
 project: agentcn
-stars: 508
+stars: 509
 description: |-
     shadcn/ui, but for building agents. 🤖
 url: https://github.com/shadcn-labs/agentcn

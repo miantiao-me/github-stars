@@ -1,6 +1,6 @@
 ---
 project: YOURLS
-stars: 12327
+stars: 12322
 description: |-
     🔗 The 𝘥𝘦 𝘧𝘢𝘤𝘵𝘰 standard, self hosted, powerful and customizable, URL shortener in PHP
 url: https://github.com/YOURLS/YOURLS

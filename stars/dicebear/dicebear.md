@@ -1,6 +1,6 @@
 ---
 project: dicebear
-stars: 10164
+stars: 10215
 description: |-
     DiceBear is an avatar library for designers and developers. 🌍
 url: https://github.com/dicebear/dicebear
@@ -9,15 +9,15 @@ url: https://github.com/dicebear/dicebear
 <h1><img src="https://www.dicebear.com/logo-readme.svg" width="28" /> DiceBear Avatar Library</h1>
 
 <p>
-  <img src="https://www.dicebear.com/readme-hero.svg" alt="A grid of DiceBear avatars in twenty-four different styles" width="100%" />
+  <a href="https://www.dicebear.com"><img src="https://www.dicebear.com/readme-hero.svg?v=1" alt="A name in a text field and the DiceBear avatars it turns into, in nine styles" width="100%" /></a>
 </p>
 
-[![npm](https://www.dicebear.com/badges/npm.svg)](https://www.npmjs.com/package/@dicebear/core)
-[![stars](https://www.dicebear.com/badges/stars.svg)](https://github.com/dicebear/dicebear/stargazers)
-[![license](https://www.dicebear.com/badges/license.svg)](./LICENSE)
+[![npm](https://www.dicebear.com/badges/npm.svg?v=1)](https://www.npmjs.com/package/@dicebear/core)
+[![stars](https://www.dicebear.com/badges/stars.svg?v=1)](https://github.com/dicebear/dicebear/stargazers)
+[![license](https://www.dicebear.com/badges/license.svg?v=1)](./LICENSE)
 
 DiceBear is an open source avatar library. It turns any seed string (a username
-or an email address, for example) into an SVG avatar in one of 63 styles, from
+or an email address, for example) into an SVG avatar in one of 69 styles, from
 hand-drawn characters to abstract patterns. The same seed always produces the
 same avatar, so you store a string instead of an image and never ask users to
 upload a profile picture.
@@ -63,7 +63,7 @@ avatar.toString(); // SVG string
 avatar.toDataUri(); // data:image/svg+xml;charset=utf-8,...
 ```
 
-The 63 avatar styles are plain JSON definitions from the
+The 69 avatar styles are plain JSON definitions from the
 [`dicebear/styles`](https://github.com/dicebear/styles) repository, available as
 a package for each language. You can also
 [create your own style](https://www.dicebear.com/create-styles/with-figma/),
@@ -87,15 +87,14 @@ with Figma or from scratch.
 
 This monorepo contains the seven core libraries, the CLI, the SVG-to-raster
 converter, the documentation site ([dicebear.com](https://www.dicebear.com)),
-and the editor. Related projects live in their own repositories:
+and [DiceBear Studio](./apps/studio), the plugin for Figma. Related projects
+live in their own repositories:
 
 - [`dicebear/styles`](https://github.com/dicebear/styles): the official avatar
   style definitions
 - [`dicebear/schema`](https://github.com/dicebear/schema): the JSON Schema
   behind definitions and options
 - [`dicebear/api`](https://github.com/dicebear/api): the self-hostable HTTP API
-- [`dicebear/studio`](https://github.com/dicebear/studio): DiceBear Studio, the
-  plugin for Figma for style authors
 
 Contributions are welcome; [CONTRIBUTING.md](./CONTRIBUTING.md) explains the
 setup and where each kind of change belongs.

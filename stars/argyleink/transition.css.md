@@ -1,6 +1,6 @@
 ---
 project: transition.css
-stars: 2020
+stars: 2021
 description: |-
     :octocat: Drop-in CSS transitions
 url: https://github.com/argyleink/transition.css

@@ -1,6 +1,6 @@
 ---
 project: handsontable
-stars: 22082
+stars: 22084
 description: |-
     JavaScript Data Grid / Data Table with a Spreadsheet Look & Feel. Works with React, Angular, and Vue. Supported by the Handsontable team ⚡
 url: https://github.com/handsontable/handsontable
@@ -56,7 +56,7 @@ url: https://github.com/handsontable/handsontable
 &nbsp;&nbsp;✅&nbsp; [Keyboard shortcuts](https://handsontable.com/docs/keyboard-shortcuts/) <br>
 &nbsp;&nbsp;✅&nbsp; [Sorting data](https://handsontable.com/docs/rows-sorting/) <br>
 &nbsp;&nbsp;✅&nbsp; [Filtering data](https://handsontable.com/docs/column-filter/) <br>
-&nbsp;&nbsp;✅&nbsp; [400 built-in formulas](https://handsontable.com/docs/formula-calculation/) <br>
+&nbsp;&nbsp;✅&nbsp; [400+ built-in formulas](https://handsontable.com/docs/formula-calculation/) <br>
 &nbsp;&nbsp;✅&nbsp; [Formula bar and builder](https://handsontable.com/docs/javascript-data-grid/formula-builder/) <br>
 &nbsp;&nbsp;✅&nbsp; [Multiple sheets](https://handsontable.com/docs/javascript-data-grid/sheets-bar/) <br>
 &nbsp;&nbsp;✅&nbsp; [Configurable selection](https://handsontable.com/docs/selection/) <br>
@@ -134,6 +134,8 @@ You can also use [Yarn](https://yarnpkg.com/package/handsontable), [NuGet](https
 
   ```
 
+The `licenseKey` line is commented out. Without a license key, the grid shows a blocking screen, so uncomment the line and add your key. The same applies to the CDN example below. See [License Key](#-license-key).
+
 [![Static Badge](https://img.shields.io/badge/View%20live%20demo-1a42e8?style=for-the-badge)](https://demos.handsontable.com/?example=javascript)
 
 ### CDN-based setup
@@ -197,7 +199,7 @@ You get three built-in themes out of the box:
 - classic – traditional spreadsheet look
 
 Each theme supports:
-- ️Light mode
+- Light mode
 - Dark mode
 
 <picture>
@@ -234,7 +236,7 @@ Handsontable DataGrid is a data grid component written in JavaScript, not a spre
 ### Spreadsheet-like features in Handsontable:
 
 - Keyboard shortcuts compliant with either Google Sheets or Excel
-- 400 spreadsheet formulas via native integration with [HyperFormula](https://github.com/handsontable/hyperformula)
+- 400+ spreadsheet formulas via native integration with [HyperFormula](https://github.com/handsontable/hyperformula)
 - Keyboard navigation across headers that can be disabled, making only cells navigable
 - TAB navigation across cells that can be disabled
 - Built-in undo-redo functionality

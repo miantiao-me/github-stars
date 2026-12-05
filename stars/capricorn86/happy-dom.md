@@ -1,6 +1,6 @@
 ---
 project: happy-dom
-stars: 4765
+stars: 4787
 description: |-
     A JavaScript implementation of a web browser without its graphical user interface
 url: https://github.com/capricorn86/happy-dom

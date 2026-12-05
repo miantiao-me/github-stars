@@ -1,6 +1,6 @@
 ---
 project: hucre
-stars: 2277
+stars: 2283
 description: |-
     Zero-dependency spreadsheet engine. Read & write XLSX, CSV, ODS. Pure TypeScript, works everywhere.
 url: https://github.com/productdevbook/hucre
@@ -20,6 +20,8 @@ url: https://github.com/productdevbook/hucre
   <a href="https://npmjs.com/package/hucre"><img src="https://img.shields.io/npm/dm/hucre?style=flat&colorA=18181B&colorB=34d399" alt="npm downloads"></a>
   <a href="https://bundlephobia.com/result?p=hucre"><img src="https://img.shields.io/bundlephobia/minzip/hucre?style=flat&colorA=18181B&colorB=34d399" alt="bundle size"></a>
   <a href="https://github.com/productdevbook/hucre/blob/main/LICENSE"><img src="https://img.shields.io/github/license/productdevbook/hucre?style=flat&colorA=18181B&colorB=34d399" alt="license"></a>
+  <br><br>
+  <a href="https://namespace.so/github-actions/?utm_source=oss&utm_campaign=productdevbook_hucre"><img alt="CI powered by Namespace" src="https://namespace.so/oss/badge.svg" height="28" /></a>
 </p>
 
 > [!NOTE]
@@ -150,6 +152,7 @@ const wb = await readXlsx(uint8Array, {
   readStyles: true, // Parse cell styles
   dateSystem: "auto", // Auto-detect 1900/1904
   dates: "date", // Or "serial" to keep date-formatted numbers as numbers
+  columnRanges: true, // One Sheet.columnRanges entry per <col min max>, not one ColumnDef per column
 })
 
 for (const sheet of wb.sheets) {
@@ -372,6 +375,12 @@ for await (const row of streamXlsxRows(res.body!)) {
   console.log(row.index, row.values)
 }
 
+// Ask for each cell's type too — the same `Cell.type` readXlsx reports, so an
+// error cell and the text "#N/A" can be told apart.
+for await (const row of streamXlsxRows(buffer, { cellTypes: true })) {
+  console.log(row.values[0], row.types![0], row.formulaResultTypes![0])
+}
+
 // Cap the number of rows yielded (preview / sampling). The underlying
 // ZIP/SAX stream is cancelled once the cap is reached, so very large
 // sheets stay cheap.
@@ -439,7 +448,10 @@ writeXlsxStream(
 // Stream write, several sheets — same guarantee across a workbook that
 // holds more than one sheet. Each sheet brings its own name, columns and
 // rows (and its own styles, heights and merges); the row sources are
-// pulled one sheet at a time, in order.
+// pulled one sheet at a time, in order. The list can also be an
+// AsyncIterable or Iterable of sheets, for a workbook whose sheets are only
+// known while exporting; names are then validated as each sheet arrives, so
+// a bad or duplicate name errors the stream instead of throwing up front.
 return new Response(
   writeXlsxStreamSheets([
     { name: "Accepted", rows: accepted(), columns },
@@ -756,9 +768,9 @@ merged cells. Read-only.
 For a sheet too large to hold as a workbook, `streamXlsRows` yields the
 same values a row at a time — see [Streaming](#streaming).
 
-Both legacy readers surface sheet names, cell values, and merges — and
-nothing else. Formulas arrive as their **cached value**, never as formula
-text; styles, column widths, row heights, sheet visibility, named ranges
+Both legacy readers surface sheet names, sheet visibility, cell values,
+and merges — and nothing else. Formulas arrive as their **cached value**,
+never as formula text; styles, column widths, row heights, named ranges
 and workbook properties are not read. Converting `.xls` / `.xlsb` to
 `.xlsx` through hucre is therefore a values-and-sheet-names conversion,
 not a faithful copy.
@@ -930,6 +942,18 @@ const images = assembleCellImages(refs, mediaMap)
 Synthesizing a `cellimages.xml` from a model on a fresh `writeXlsx`
 call (without an existing source file) is a follow-up — for now the
 read + roundtrip-preserve side is in place.
+
+Pictures placed in a cell through Excel's Insert > Picture > Place in
+Cell are read into the same `workbook.cellImages` array. The cell comes
+back empty, not as the `#VALUE!` Excel caches in it, and
+`cell.cellImage` holds the `id` of its entry (the path of the media part).
+They are not written: `writeXlsx` and `saveXlsx` drop them. See
+`docs/PARITY.md`.
+
+```ts
+const cell = wb.sheets[0].cells?.get("2,6") // G3
+const picture = wb.cellImages?.find((img) => img.id === cell?.cellImage)
+```
 
 ### Slicers & Timeline Filters
 
@@ -1398,6 +1422,10 @@ Two limits worth knowing:
   and pivot caches cannot be updated from here.
 - **`sortRows` does not rewrite formulas.** Sorting has no correct answer
   for a relative reference, which is why Excel warns about it too.
+- **Inserts stop at the grid edge.** An insert that would push nonblank
+  cells off the sheet throws; formatting pushed off the edge is clipped
+  to the last row or column instead — ranges shrink, and entries pushed
+  wholly off are dropped.
 
 ### HTML & Markdown Export
 
@@ -1426,6 +1454,17 @@ Cell text is escaped so it renders as itself: a cell reading
 `escapeInline: false` when the cells hold Markdown you want rendered — a
 column of `**bold**` labels, say. Pipes and newlines are escaped either
 way, because losing those loses the table.
+
+For compact output — fewer tokens when the table feeds an LLM — pass
+`padding: false` to drop the spaces around cells and `alignDelimiters: false`
+to stop padding cells and the separator row to the column width:
+
+```ts
+toMarkdown(sheet, { padding: false, alignDelimiters: false })
+// |name|supplier|
+// |-|-|
+// |Apples|Orchard, Ltd.|
+```
 
 ### Reading HTML tables
 
@@ -2289,7 +2328,7 @@ See the [issue tracker](https://github.com/productdevbook/hucre/issues) for the 
 - Streaming XML reader (`readXml` takes a whole string today)
 - Conditional formatting: `timePeriod` rules, and the `rank` / `percent` / `bottom` / `aboveAverage` / `equalAverage` / `stdDev` knobs on `top10` and `aboveAverage`
 - Auto-filter colour and icon criteria
-- Cell-embedded ("Place in Cell") pictures — not read; see `docs/PARITY.md`
+- Cell-embedded ("Place in Cell") pictures — read, but neither written nor kept by `saveXlsx`; see `docs/PARITY.md`
 - Pre-computed pivot value cells (the writer emits the structure; Excel computes on open)
 - Threaded comments (Excel 365+) — synthesize from a fresh write (read + roundtrip already supported). `WriteSheet` has no `threadedComments` field; it is not silently accepted
 - Slicers & timeline filters — synthesize from a fresh write (read + roundtrip already supported)

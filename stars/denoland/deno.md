@@ -1,6 +1,6 @@
 ---
 project: deno
-stars: 108958
+stars: 109128
 description: |-
     A modern runtime for JavaScript and TypeScript.
 url: https://github.com/denoland/deno

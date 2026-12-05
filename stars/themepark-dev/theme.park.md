@@ -1,6 +1,6 @@
 ---
 project: theme.park
-stars: 3115
+stars: 3116
 description: |-
     A collection of themes/skins for 50 selfhosted apps!
 url: https://github.com/themepark-dev/theme.park

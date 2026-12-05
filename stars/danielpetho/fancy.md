@@ -1,6 +1,6 @@
 ---
 project: fancy
-stars: 3324
+stars: 3332
 description: |-
     null
 url: https://github.com/danielpetho/fancy

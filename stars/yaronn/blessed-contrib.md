@@ -1,6 +1,6 @@
 ---
 project: blessed-contrib
-stars: 15777
+stars: 15780
 description: |-
     Build terminal dashboards using ascii/ansi art and javascript
 url: https://github.com/yaronn/blessed-contrib

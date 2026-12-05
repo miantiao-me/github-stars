@@ -1,6 +1,6 @@
 ---
 project: roosterjs
-stars: 1310
+stars: 1309
 description: |-
     roosterjs is a framework-independent javascript rich text editor.
 url: https://github.com/microsoft/roosterjs

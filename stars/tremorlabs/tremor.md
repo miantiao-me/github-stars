@@ -1,6 +1,6 @@
 ---
 project: tremor
-stars: 3744
+stars: 3763
 description: |-
     Copy & Paste React components to build modern web applications. 
 url: https://github.com/tremorlabs/tremor

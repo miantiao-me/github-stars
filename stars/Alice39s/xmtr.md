@@ -1,8 +1,8 @@
 ---
 project: xmtr
-stars: 52
+stars: 54
 description: |-
-    Meet xmtr, a better alternative to mtr. Run probes against multiple targets in parallel and export clean, easy-to-read MTR visualizations in one-click.
+    Better than the mtr. Run probes against multiple targets in parallel and export clean, easy-to-read traceroute/mtr visualizations in one-click.
 url: https://github.com/Alice39s/xmtr
 ---
 

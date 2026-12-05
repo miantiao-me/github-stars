@@ -1,6 +1,6 @@
 ---
 project: mixpost
-stars: 3970
+stars: 3986
 description: |-
     📅 Schedule, 📢 publish, and ⚡ manage your social media content on your server. No subscriptions, no limits. (Buffer alternative)
 url: https://github.com/inovector/mixpost

@@ -1,6 +1,6 @@
 ---
 project: vue
-stars: 212490
+stars: 211889
 description: |-
     This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core
 url: https://github.com/vuejs/vue

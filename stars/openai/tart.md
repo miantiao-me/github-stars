@@ -1,6 +1,6 @@
 ---
 project: tart
-stars: 8068
+stars: 8174
 description: |-
     macOS and Linux VMs on Apple Silicon to use in CI and other automations
 url: https://github.com/openai/tart

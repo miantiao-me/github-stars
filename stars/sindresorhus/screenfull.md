@@ -1,6 +1,6 @@
 ---
 project: screenfull
-stars: 7134
+stars: 7136
 description: |-
     Simple wrapper for cross-browser usage of the JavaScript Fullscreen API
 url: https://github.com/sindresorhus/screenfull

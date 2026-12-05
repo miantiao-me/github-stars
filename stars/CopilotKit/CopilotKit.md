@@ -1,6 +1,6 @@
 ---
 project: CopilotKit
-stars: 39032
+stars: 39145
 description: |-
     The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol
 url: https://github.com/CopilotKit/CopilotKit

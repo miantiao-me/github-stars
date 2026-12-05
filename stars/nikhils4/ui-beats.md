@@ -1,6 +1,6 @@
 ---
 project: ui-beats
-stars: 235
+stars: 236
 description: |-
     Animated React components you own. 55 components built with TypeScript, Tailwind CSS and Motion. Copy, paste, or install with the shadcn CLI.
 url: https://github.com/nikhils4/ui-beats

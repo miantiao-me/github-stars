@@ -1,6 +1,6 @@
 ---
 project: itshover
-stars: 2738
+stars: 2744
 description: |-
     Icons that move with intent
 url: https://github.com/itshover/itshover

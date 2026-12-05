@@ -1,6 +1,6 @@
 ---
 project: medium-zoom
-stars: 3944
+stars: 3945
 description: |-
     🔎🖼️ Lightweight image zoom for the web. Zero dependencies, any framework, React via shadcn.
 url: https://github.com/francoischalifour/medium-zoom

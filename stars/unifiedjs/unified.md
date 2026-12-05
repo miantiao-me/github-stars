@@ -1,6 +1,6 @@
 ---
 project: unified
-stars: 5054
+stars: 5055
 description: |-
     Parse, inspect, transform, and serialize content with syntax trees
 url: https://github.com/unifiedjs/unified

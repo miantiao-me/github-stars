@@ -1,6 +1,6 @@
 ---
 project: neko-master
-stars: 4452
+stars: 4493
 description: |-
     A modern and elegant dashboard for network traffic visualization and analysis.
 url: https://github.com/foru17/neko-master
@@ -18,7 +18,7 @@ url: https://github.com/foru17/neko-master
 </p>
 
 <p align="center">
-  <b>English</b> | <a href="./README.zh.md">中文</a>
+  <b>English</b> | <a href="./README.zh.md">中文</a> | <a href="./README.ja.md">日本語</a>
 </p>
 
 <p align="center">

@@ -1,6 +1,6 @@
 ---
 project: whoami
-stars: 533
+stars: 534
 description: |-
     your personal encyclopedia, written by agents
 url: https://github.com/whoami-wiki/whoami

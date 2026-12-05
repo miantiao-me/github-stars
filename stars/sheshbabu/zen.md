@@ -1,6 +1,6 @@
 ---
 project: zen
-stars: 1200
+stars: 1202
 description: |-
     Selfhosted notes app. Single golang binary, notes stored as markdown within SQLite, full-text search, very low resource usage
 url: https://github.com/sheshbabu/zen

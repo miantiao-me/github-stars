@@ -1,6 +1,6 @@
 ---
 project: nocodb
-stars: 65636
+stars: 65691
 description: |-
     🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative
 url: https://github.com/nocodb/nocodb

@@ -1,30 +1,38 @@
 ---
 project: omarchy-a
-stars: 235
+stars: 324
 description: |-
-    Experimental Omarchy desktop for Apple A-series devices.
+    The full Omarchy desktop for the whole Apple A-series platform: iPads, iPhones and iPods from A5 to A13.
 url: https://github.com/OrchardLinux/omarchy-a
 ---
 
 # Omarchy A
 
-An experimental, [Omarchy](https://omarchy.org/)-inspired desktop for Apple A-series devices. Built on Arch Linux ARM, with Omarchy's look and feel reworked for touch.
+The full [Omarchy](https://omarchy.org/) desktop for Apple A-series iPads, iPhones and iPods. Built on Arch Linux ARM, with Omarchy's look and feel reworked for touch.
+
+<!-- supported:start -->
+
+**For the whole Apple A-series platform, A5 to A13.** Installs confirmed on A7, A8, A8X, A9, A10, A10X, A11 and A12.
+
+**Installed and running on** the iPad Air, iPad mini 2, iPad mini 3, iPad mini 4, iPhone 6 Plus, iPod touch 6, iPad Air 2, iPad 5, iPhone 6s, iPhone 6s Plus, iPad 6, iPad 7, iPhone 7, iPad Pro (10.5-inch), iPad Pro 2 (12.9-inch), iPhone 8, iPhone 8 Plus, iPhone X and iPhone XR.
+
+**Fully GPU-accelerated desktop on** the iPad mini 4, iPod touch 6, iPad 5, iPhone 6s, iPhone 6s Plus, iPad 6, iPad 7 and iPhone 7.
+
+<!-- supported:end -->
+
+Every device and feature: [Does my device work?](https://github.com/OrchardLinux/orchard/blob/main/docs/compatibility.md#does-my-device-work)
 
 ## Install
 
-You need a Mac or Linux computer, a USB cable, and a [compatible device](https://github.com/OrchardLinux/orchard/blob/main/docs/compatibility.md) (iPad Air 2, iPad 5–7, iPhone 7–X) on iOS or iPadOS 15 or later.
+As with installing any system, back up anything on the device you want to keep. Then, on a Mac or Linux computer, run:
 
-1. **Back up your device.**
-2. **Make room for Linux (at least 9 GB):**
-   - Install [palera1n 3.0 beta 3](https://github.com/palera1n/palera1n/releases/tag/v3.0.0-beta.3). On a Mac, run `export RA1N_CLI=1 PALERA1N=/Applications/palera1n.app/Contents/MacOS/palera1n` before the next step.
-   - Download and unzip [Resize APFS](https://github.com/OrchardLinux/resize-apfs/releases/latest), then run `./resize-apfs boot` in its folder and follow the prompts.
-   - When the device has started, open the **Resize APFS** app, choose **Adjust size**, and wait for **Completed and verified**.
-3. **Put the device in [DFU mode](https://support.apple.com/en-us/108900)**; the screen stays black.
-4. **Install:**
-   ```sh
-   curl -fsSL https://github.com/OrchardLinux/omarchy-a/releases/latest/download/install.sh | sh
-   ```
-5. **After a restart**, start it again from your computer: DFU mode, then `orchard launch`.
+```sh
+curl -fsSL https://github.com/OrchardLinux/omarchy-a/releases/latest/download/install.sh | sh
+```
+
+**Install Omarchy A** opens and guides you through the rest. Apple's USB-C to Lightning cable isn't supported; use any other USB-C to Lightning cable or a USB-A to Lightning cable. It works with these [devices](https://github.com/OrchardLinux/orchard/blob/main/docs/compatibility.md).
+
+For the terminal instead, add `-s -- --cli` to the command.
 
 Update from the device with **Update > Omarchy** in the menu. To get every merged change as it lands instead of waiting for a release, run `omarchy-channel nightly` in a terminal on the device; `omarchy-channel stable` goes back. The Linux storage is not encrypted. For problems, see [Troubleshooting](docs/troubleshooting.md).
 
@@ -48,7 +56,7 @@ the `orchard` command in [tools](https://github.com/OrchardLinux/tools); install
 the command once:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/OrchardLinux/tools/main/install.sh | sh
+curl -fsSL https://github.com/OrchardLinux/tools/releases/latest/download/install.sh | sh
 ```
 
 Here, `orchard` builds from orchard's newest nightly, whose kernels, m1n1, Pongo

@@ -1,6 +1,6 @@
 ---
 project: core
-stars: 1305
+stars: 1308
 description: |-
     Add database, KV, blob storage, and cache to your Nuxt application. NuxtHub works on Vercel, Cloudflare, Netlify, and more.
 url: https://github.com/nuxt-hub/core

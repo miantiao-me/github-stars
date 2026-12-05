@@ -1,6 +1,6 @@
 ---
 project: sshtron
-stars: 2495
+stars: 2494
 description: |-
     $ ssh sshtron.zachlatta.com
 url: https://github.com/zachlatta/sshtron

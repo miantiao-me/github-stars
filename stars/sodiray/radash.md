@@ -1,6 +1,6 @@
 ---
 project: radash
-stars: 4830
+stars: 4828
 description: |-
     Functional utility library - modern, simple, typed, powerful
 url: https://github.com/sodiray/radash

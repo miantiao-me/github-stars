@@ -1,6 +1,6 @@
 ---
 project: ioredis
-stars: 15367
+stars: 15371
 description: |-
     🚀 A robust, performance-focused, and full-featured Redis client for Node.js.
 url: https://github.com/redis/ioredis
@@ -12,6 +12,7 @@ url: https://github.com/redis/ioredis
 [![Coverage Status](https://coveralls.io/repos/github/luin/ioredis/badge.svg?branch=main)](https://coveralls.io/github/luin/ioredis?branch=main)
 [![Commitizen friendly](https://img.shields.io/badge/commitizen-friendly-brightgreen.svg)](http://commitizen.github.io/cz-cli/)
 [![semantic-release](https://img.shields.io/badge/%20%20%F0%9F%93%A6%F0%9F%9A%80-semantic--release-e10079.svg)](https://github.com/semantic-release/semantic-release)
+[![Protected by Tracebit Community Edition](.github/assets/tracebit-badge-compact.svg)](https://community.tracebit.com/supplychainattacks)
 
 [![Discord](https://img.shields.io/discord/697882427875393627.svg?style=social&logo=discord)](https://discord.gg/redis)
 [![Twitch](https://img.shields.io/twitch/status/redisinc?style=social)](https://www.twitch.tv/redisinc)
@@ -1227,6 +1228,14 @@ cluster.get("foo", (err, res) => {
 
     - `dnsLookup`: Alternative DNS lookup function (`dns.lookup()` is used by default). It may be useful to override this in special cases, such as when AWS ElastiCache used with TLS enabled.
     - `enableOfflineQueue`: Similar to the `enableOfflineQueue` option of `Redis` class.
+    - `commandTimeoutIncludesOfflineQueue`: When enabled, `redisOptions.commandTimeout` starts when a command enters the cluster offline
+      queue, where commands wait while the cluster is not ready. By default the timeout starts when the command is handed to a node, so
+      it already covers that node's own offline queue but not the cluster's. A command that times out in the cluster offline queue is
+      rejected with `Command timed out` and is never sent. Commands batched by a pipeline, `multi()` or `enableAutoPipelining` are
+      excluded and keep waiting. Their timeout starts when they reach a node. Subscribe and unsubscribe commands, sharded or not, are
+      excluded too, because a subscriber connection could still send one after it timed out. The option has no effect unless
+      `redisOptions.commandTimeout` is set. The default is `false`. This option is removed in the next major version, where this
+      becomes the default behavior.
     - `enableReadyCheck`: When enabled, "ready" event will only be emitted when `CLUSTER INFO` command
       reporting the cluster is ready for handling commands. Otherwise, it will be emitted immediately after "connect" is emitted.
     - `scaleReads`: Config where to send the read queries. See below for more details.

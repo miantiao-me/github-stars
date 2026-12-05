@@ -1,6 +1,6 @@
 ---
 project: jquery-fracs
-stars: 538
+stars: 537
 description: |-
     jQuery plugin to determine the visible fractions of HTML elements.
 url: https://github.com/lrsjng/jquery-fracs

@@ -1,6 +1,6 @@
 ---
 project: mapcn
-stars: 12413
+stars: 12417
 description: |-
     Beautiful map components. 100% Free, Zero config, one command setup.
 url: https://github.com/AnmolSaini16/mapcn
@@ -69,8 +69,6 @@ mapcn is free and open source, supported by sponsors.
       <img src="public/sponsors/uiable.svg" alt="UIAble" width="200" />
     </picture>
   </a>
-  <br />
-  <sub>50% off with code <code>MAP50</code> until December 5, 2026</sub>
 </td>
 </tr>
 </table>

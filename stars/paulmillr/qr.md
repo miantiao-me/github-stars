@@ -1,6 +1,6 @@
 ---
 project: qr
-stars: 392
+stars: 394
 description: |-
     Minimal 0-dep QR code generator & reader
 url: https://github.com/paulmillr/qr

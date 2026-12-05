@@ -1,6 +1,6 @@
 ---
 project: StakeVladDracula
-stars: 461
+stars: 460
 description: |-
     StakeVladDracula pierces all.
 url: https://github.com/Herm-Studio/StakeVladDracula

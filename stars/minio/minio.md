@@ -1,6 +1,6 @@
 ---
 project: minio
-stars: 61264
+stars: 61309
 description: |-
     MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license.
 url: https://github.com/minio/minio

@@ -1,6 +1,6 @@
 ---
 project: edge-runtime
-stars: 1000
+stars: 1005
 description: |-
     A server based on Deno runtime, capable of running JavaScript, TypeScript, and WASM services.
 url: https://github.com/supabase/edge-runtime

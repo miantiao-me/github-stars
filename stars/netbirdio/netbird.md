@@ -1,6 +1,6 @@
 ---
 project: netbird
-stars: 31356
+stars: 31560
 description: |-
     NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®
 url: https://github.com/netbirdio/netbird

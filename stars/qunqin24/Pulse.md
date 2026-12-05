@@ -1,6 +1,6 @@
 ---
 project: Pulse
-stars: 670
+stars: 683
 description: |-
     Know how much Claude Code, Codex, Cursor, Copilot and 70+ other AI coding tools you have left — a free, open-source macOS monitor on the edge of your screen.
 url: https://github.com/qunqin24/Pulse
@@ -40,7 +40,7 @@ url: https://github.com/qunqin24/Pulse
   <img src="Docs/images/glass.webp" height="360" alt="The same panel on Liquid Glass">
 </p>
 
-- **Seventy-eight services at a glance** — Claude Code, Codex, Cursor, GitHub Copilot, Antigravity, Kiro, Grok, DeepSeek, Kimi Code and many more, each as its own ring.
+- **Eighty-four services at a glance** — Claude Code, Codex, Cursor, GitHub Copilot, Antigravity, Kiro, Grok, DeepSeek, Kimi Code and many more, each as its own ring.
 - **No Pulse account, no Pulse server** — it uses the logins you already have, and nothing is sent back.
 - **Real numbers only** — every usage percentage is the one the service itself reported. The few estimates are marked as such, and where a service reports nothing, Pulse says so instead of guessing.
 - **Native and quiet** — Swift and SwiftUI, Liquid Glass on macOS 26. Dock it left, right, along the top or along the bottom beside the Dock, let it fold to a sliver when idle, or keep it in the menu bar.
@@ -85,7 +85,7 @@ url: https://github.com/qunqin24/Pulse
 
 ### Details when you point at a ring
 - **Every limit and its reset** on one card, in continuous or segmented bars.
-- **Card contents** — choose, per account, what its card shows: the plan, when it was read, the forecast, what each limit is worth, and recent usage from this Mac's records.
+- **Card contents** — choose, per account, what its card shows: the plan, when it was read, the forecast, what each limit is worth, Claude Code's split of the week by product, and recent usage from this Mac's records.
 - **Burn-rate forecast** — tells you when your pace will run out before the window does.
 - **In the menu bar** — the fullest ring as a figure, a small ring or split limits, with an optional dashboard.
 
@@ -99,7 +99,7 @@ url: https://github.com/qunqin24/Pulse
 
 ### Stays out of the way
 - **Any edge** — left, right, top, beside the Dock, or anywhere at all; it folds to a sliver when idle.
-- **Notifications you choose** — a limit crossing a line, spent, reset, failing checks, a low balance, a provider outage.
+- **Notifications you choose** — a limit crossing a line, spent, reset, a weekly limit about to reset unused, a reset credit about to expire, failing checks, a low balance, a provider outage.
 - **Six languages** — English, Simplified and Traditional Chinese, Japanese, Korean and Russian.
 - **Optional extras** — global shortcuts, following the active display, hiding from screenshots.
 
@@ -108,7 +108,7 @@ url: https://github.com/qunqin24/Pulse
 </p>
 
 ### Spend, status and the rest
-- **Token spend** — what 54 local clients have used, priced at public API rates, by day, model and agent, over any span you choose.
+- **Token spend** — what 54 local clients have used, priced at public API rates, by day, model and agent, over any span you choose; any model's price can be set by hand.
 - **Estimates in your currency** — dollars, yuan, Hong Kong or New Taiwan dollars, yen, won or roubles.
 - **Usage recaps** — shareable cards for a day, a week, a month or a year, built from the same records.
 - **Service status** — 44 providers' own status pages, and a notification when one reports an outage.
@@ -135,7 +135,7 @@ url: https://github.com/qunqin24/Pulse
 
 ## Supported Providers & Data Routes
 
-78 services, each read the way the product itself works — its own usage endpoint, the editor's login, a local language server, or a key you paste — and every percentage is the one the service reported. [The full list, and how each is read](Docs/supported-services.md).
+84 services, each read the way the product itself works — its own usage endpoint, the editor's login, a local language server, or a key you paste — and every percentage is the one the service reported. [The full list, and how each is read](Docs/supported-services.md).
 
 ---
 

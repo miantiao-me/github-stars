@@ -1,6 +1,6 @@
 ---
 project: pi
-stars: 124508
+stars: 125759
 description: |-
     AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 url: https://github.com/earendil-works/pi

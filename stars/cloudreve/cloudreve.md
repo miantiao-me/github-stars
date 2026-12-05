@@ -1,6 +1,6 @@
 ---
 project: cloudreve
-stars: 29019
+stars: 29036
 description: |-
     🌩 Self-hosted file management and sharing system, supports multiple storage providers
 url: https://github.com/cloudreve/cloudreve

@@ -40,9 +40,9 @@ url: https://github.com/bluenight91/nezha-metrix-bar
 
 ## 功能
 
-- **托盘** — 默认 `21/21 · 1.2M/s` 在线数 + 总带宽，共 7 种格式可配，含 3 种 macOS 富渲染模式（双行紧凑速率、速率 + 迷你面积图、CPU + 迷你趋势图），不支持平台自动回退文本；支持通过 `showTrayIcon` 自由开关菜单栏 Logo 显示并优化图标与数值间距；错误时保留最后数值；菜单：刷新 / 打开哪吒 / 清空关注
+- **托盘** — 默认 `21/21 · 1.2M/s` 在线数 + 总带宽，共 7 种格式可配，含 3 种 macOS 富渲染模式（箭头严格垂直对齐的双行紧凑速率、速率 + 迷你面积图、CPU + 迷你趋势图），不支持平台自动回退文本；支持通过 `showTrayIcon` 自由开关菜单栏 Logo，或开启 `hideTrayWhenHealthy` 在全绿时自动隐藏菜单栏项、异常时立即浮现（Metrix.Bar 0.4.1+）；右键菜单支持原地稳定刷新、去重刷新项、级联子菜单切换分组 / 直达带徽章的各标签页、一键切换 URL/IP 打码与快捷打开哪吒；支持在设置中录制全局快捷键（`quickShortcut`）一键直达告警并刷新
 - **刘海屏 Notch（Plus）** — 左右侧翼显示健康着色图标 + 紧凑数值（支持聚合网速 / 双行上下行速率 / 下行 / 上行 / 平均 CPU / 在线数共 6 种模式），悬停/点击展开 OLED 暗色三格 KPI 趋势磁贴与分组热点节点/告警卡片；节点离线、探针异常、流量超限或收到 Inbox 告警时自动弹出限时动态岛，在 Metrix.Bar 0.3.3+ 中开启「Allow automatic notch expansion」后严重告警还可自动短时展开详情卡片
-- **精致视觉与自适应布局** — `material="solid"` 通透纯色基底 + `match-media` 极细发丝边框 + 全宽等分顶部标签栏 + 自适应内容高度；支持 `panelWidth` 小（400px）/ 中（460px）/ 大（520px）三档统一面板宽度；独立策划的克制色板（常规数字保持主字色，状态/趋势采用哪吒蓝、天青、翡翠绿与靛蓝点缀）、顶部 4 格微渐变 KPI 趋势磁贴与无边框 SVG 图标按钮
+- **精致视觉与首帧自适应布局** — `material="solid"` 通透纯色基底 + `match-media` 极细发丝边框 + 全宽等分顶部标签栏 + 自适应内容高度；支持 `panelWidth` 小（400px）/ 中（460px）/ 大（520px）三档统一面板宽度；Metrix.Bar 0.4.2+ 通过 `env.openMode` 在打开前首帧确定 Flyout / Dialog / Window / Fullscreen 布局，旧版自动沿用 viewport 回退；独立策划的克制色板（常规数字保持主字色，状态/趋势采用哪吒蓝、天青、翡翠绿与靛蓝点缀）、顶部 4 格微渐变 KPI 趋势磁贴与无边框 SVG 图标按钮
 - **服务器 Tab** — 哪吒原生分组 + 星标 Watchlist（`全部 / 已选` 切换，托盘与汇总跟随关注范围；空关注 = 全部）
   - 顶部 4 格趋势 KPI 磁贴：在线比、↓/↑ 实时带宽迷你图、平均 CPU 迷你图；下方轻排累计 ↓↑ 流量与异常提示；离线机器的旧速率不会计入实时汇总
   - 双视图切换：Flyout 默认 3 层精炼卡片网格，亦可一键切至**可排序紧凑表格**（支持按节点 / CPU / 内存 / 磁盘 / 下行 / 上行 / 负载点击升降序）；在宽窗口或独立 App（宽度 ≥ 860 DIP）自动展开**左侧列表 + 右侧实时详情**双栏布局
@@ -97,6 +97,7 @@ metrixbar://install?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbluenight91%2F
 | `liveUpdates` | bool | 游客模式使用 WebSocket + 30 秒 REST 对账（默认开）；关闭则完全 REST；PAT 始终 REST |
 | `trayFormat` | select | 托盘显示：4 种文本格式 + 3 种 macOS 富渲染格式（`stacked_rate` / `rate_spark` / `cpu_spark`） |
 | `showTrayIcon` | bool | 在菜单栏中显示或隐藏哪吒 Logo（默认开，同时适用于文本与 macOS 富渲染模式） |
+| `hideTrayWhenHealthy` | bool | 全部节点在线、探针正常且无流量/未读告警时自动隐藏菜单栏项，出现异常时立即浮现（默认关，需 Metrix.Bar 0.4.1+，不影响侧边栏） |
 | `notchMetric` | select | 刘海屏右侧翼紧凑指标：`rate` 聚合网速（默认）/ `stacked_rate` 双行上下行 / `down` 下行 / `up` 上行 / `cpu` 平均 CPU / `online` 在线数 |
 | `notchActivity` | bool | 离线 / 探针异常 / 流量超限 / Inbox 告警时弹出刘海屏动态岛（默认开）；在 Metrix.Bar 0.3.3+ 看板显示设置中开启「Allow automatic notch expansion」后严重告警可自动短时展开 |
 | `serverView` | select | 服务器布局：`auto` 自动（默认，弹窗卡片 / 宽窗表格）/ `cards` 卡片 / `table` 表格 |
@@ -106,23 +107,28 @@ metrixbar://install?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbluenight91%2F
 | `offlineNotify` | bool | 服务器离线桌面通知（默认开） |
 | `probeNotify` | bool | 探测失败桌面通知（默认开） |
 | `trafficNotify` | bool | 周期流量跨越 80% / 95% 或按当前消耗速率预计提前耗尽时通知（默认开） |
-| `maskServiceTargets` | bool | 在「服务」Tab 中对探测目标 URL、域名与 IP 地址脱敏打码（默认关，亦可在面板内一键切换） |
+| `maskServiceTargets` | bool | 在「服务」Tab 中对探测目标 URL、域名与 IP 地址脱敏打码（默认关，亦可在面板或右键菜单一键切换） |
+| `quickShortcut` | shortcut（可选） | 全局快捷键（Metrix.Bar 0.4.1+ 原生录制）：存在告警时直达「关注」页，否则打开「服务器」页并立即刷新 |
 
 PAT 在管理前端 **设置 → API Tokens** 创建；Token 只会保存在系统凭据库（secret input），不会出现在源码或日志中。
 
-在系统小组件选择器中添加 **Metrix.Bar** 并选择 **Nezha**，即可放置桌面卡片。macOS 需要 14+ 与 Metrix.Bar 0.2.0+；Windows 11 22H2+ 和 KDE Plasma 6 的支持范围以 Metrix.Bar 文档为准。Metrix.Bar 0.3+ 支持安装多个 Nezha 实例以同时放置不同模式的小组件；系统控制刷新时机，仅 Widget 保持活跃时最快每分钟更新一次。看板标题、简介、配置说明（`<docs>`）以及全部设置标签、选项和帮助文本均已通过 `<locale lang="zh-Hans">` 与 `<locale lang="zh-Hant">` 适配 Metrix.Bar 简体中文、繁体中文与英文界面（0.3.3+ 自动切换，旧版平滑回退）。
+在系统小组件选择器中添加 **Metrix.Bar** 并选择 **Nezha**，即可放置桌面卡片（macOS 14+ 使用随包小组件扩展）。Metrix.Bar 0.3+ 支持安装多个 Nezha 实例以同时放置不同模式的小组件；系统控制刷新时机，仅 Widget 保持活跃时最快每分钟更新一次。看板标题、简介、配置说明（`<docs>`）以及全部设置标签、选项和帮助文本均已通过 `<locale lang="zh-Hans">` 与 `<locale lang="zh-Hant">` 适配 Metrix.Bar 简体中文、繁体中文与英文界面（0.3.3+ 自动切换，旧版平滑回退）。
+
+### 桌面小组件异常排查
+
+若 Metrix.Bar 更新后桌面卡片空白或系统扩展状态异常，在 Metrix.Bar 0.4.2+ 中，macOS、Windows 与 Linux 均可先打开 **设置 → 附属工具（Companion Tools）** 执行 **Check**；若提示未注册或需要设置，先执行 **Set Up**，再使用 **Refresh** 尝试恢复集成。Windows 也可使用一键 Widget 修复。仅在该流程后仍异常时再移除并重新添加卡片，无需优先重启应用或手动终止系统进程。
 
 ## 开发
 
 ```sh
 git clone https://github.com/bluenight91/nezha-metrix-bar
-node --test helpers.test.mjs runtime.test.mjs   # 纯函数 + 真实 .bar 脚本运行时测试（110 个）
+node --test helpers.test.mjs runtime.test.mjs   # 纯函数 + 真实 .bar 脚本运行时测试（134 个）
 ```
 
 - `nezha.bar` — 看板本体（单文件，协议 v0）
 - `helpers.mjs` — 纯函数（数据合并 / 汇总 / 格式化），同步内联进 `nezha.bar`
 - `helpers.test.mjs` — Node 内置 test runner 的纯函数单元测试
-- `runtime.test.mjs` — 使用 mock fetch / WebSocket 执行真实 `.bar` 脚本，覆盖连接切换、WS 开关、分级轮询、超时、详情并发去重、面板高度和 Widget 主要交互
+- `runtime.test.mjs` — 使用 mock fetch / WebSocket 执行真实 `.bar` 脚本，覆盖连接切换、WS 开关、分级轮询、超时、详情并发去重、`openMode` 首帧布局与旧版回退、面板高度和 Widget 主要交互
 - `assets/` — 截图（由 Metrix.Bar Local API `/v0/check` 的 fixture + screenshot 功能渲染，只使用虚构数据）
 
 质量门：Metrix.Bar Local API `/v0/validate` + 带 fixture 的 `/v0/check`（Tab、星标、关注过滤、搜索、详情进出、告警跳转、四种 Widget 模式与三种尺寸）。

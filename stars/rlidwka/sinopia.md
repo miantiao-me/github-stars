@@ -1,6 +1,6 @@
 ---
 project: sinopia
-stars: 5467
+stars: 5466
 description: |-
     Private npm repository server
 url: https://github.com/rlidwka/sinopia

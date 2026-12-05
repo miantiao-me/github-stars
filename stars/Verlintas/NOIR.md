@@ -1,6 +1,6 @@
 ---
 project: NOIR
-stars: 3757
+stars: 3821
 description: |-
     手机隐私审计：用 adb 扫出 Android 应用的权限、上报端点与数据流向，并给出可回滚的处置。Desktop Android leak audit: permissions, endpoints, data flows, reversible fixes.
 url: https://github.com/Verlintas/NOIR
@@ -309,6 +309,8 @@ noir apk app.apk          # 不连手机，直接审计 APK 文件
 noir report noir-out      # 从已有 report.json 重新生成 MD / HTML / CSV
 noir explain com.example.app  # 从报告解释某个应用为什么被标记
 noir diff old/report.json new/report.json   # 对比两次扫描
+noir diff old.apk new.apk                   # 对比同一应用的两个版本（离线）
+noir history                              # 扫描历史与变化趋势
 noir ui                   # 扫描并渲染仪表盘
 noir auto                 # 扫描 + 分类 + 生成处置计划（dry-run）
 noir auto --apply         # 执行安全的 appops 动作（可回滚）
@@ -330,7 +332,8 @@ noir block com.example.app --apply
 | `--only <regex>` | 只扫描匹配的包名，例如 `--only 'com\.miui\.'` |
 | `--ignore <file>` | 忽略文件中的包名和上报域名 |
 | `--user-only` | 只保留用户安装的应用，跳过系统应用 |
-| `--format <md,html,csv>` | `report` 命令的输出格式 |
+| `--format <list>` | 报告格式：`md,html,csv,sarif,junit`（默认 `md,html,csv`） |
+| `--fail-on-score <n>` | 有应用分数 ≥ N 时退出码为 1，适合 CI |
 | `--adb <path>` / `--jadx <path>` | 手动指定工具路径 |
 | `--yes` | 自动化场景下跳过确认 |
 
@@ -382,9 +385,11 @@ noir scan --ignore noir.ignore
 noir report noir-out
 noir report noir-out --format md,html,csv
 noir report old/report.json --out shared-report --format html
+noir report noir-out --format sarif,junit --fail-on-score 20
 ```
 
 默认重写输入目录里的 `report.md` / `report.html` / `report.csv`。适合升级 NOIR 后重新渲染，或把 JSON 分享给别人后再生成 HTML。
+`sarif` 生成 `report.sarif`（GitHub Code Scanning 等），`junit` 生成 `report.junit.xml`（Jenkins / GitLab / Buildkite）。
 
 ### 解释单个应用
 
@@ -412,6 +417,69 @@ noir diff old/report.json new/report.json --fail-on-regression
 输出会分成 `added` / `removed` / `changed`，并标出新增权限和新增端点。
 `--fail-on-regression` 会在出现新应用、分数上升、新增权限或新增端点时返回退出码 1，
 适合放进 CI 或定期审计脚本。
+
+### 对比 APK 版本
+
+不需要手机，也不需要先安装，直接比较同一个应用的两个安装包：
+
+```bash
+noir diff app-1.2.0.apk app-1.3.0.apk
+noir diff ./apk-old ./apk-new --json
+noir diff old.apk new.apk --fail-on-regression
+```
+
+会列出更新后新增/移除的敏感权限、上报端点和分数变化。例如：
+
+```
+old: /downloads/app-1.2.0.apk · com.example.app 1.2.0
+new: /downloads/app-1.3.0.apk · com.example.app 1.3.0
+regression: yes
+
+[~] changed (1)
+  ~ com.example.app  18 -> 26 (+8)  遥测/统计
+      + permission READ_SMS
+      + endpoint https://track.example.com/v2/collect
+```
+
+适合在系统更新应用前先看一遍，或对下载站提供的 APK 做版本对照。
+
+## 扫描历史与趋势
+
+每次真机扫描都会在 `~/.noir/history/` 保存一份压缩快照（按设备区分，默认保留最近 50 次）。
+`noir history` 用来回答「这台手机最近有没有变差」：
+
+```bash
+noir history                 # 最近 20 次
+noir history --limit 50
+noir history --serial PLK110
+noir history --json          # 机器可读，包含与上一次的差异
+noir history --clear         # 清空历史
+```
+
+输出包含应用数、高分应用数、端点数、上报端点数、总分和相对上次的变化，并列出新增应用、
+分数上升、新增权限和新增上报域名。历史只写在本机，不会上传。
+
+## CI：SARIF / JUnit / 分数门槛
+
+```bash
+# GitHub Code Scanning / 其他 SARIF 查看器
+noir apk app.apk --format sarif
+
+# Jenkins / GitLab / Buildkite 的测试报告
+noir apk app.apk --format junit
+
+# 任何应用分数 ≥ 60 就让流水线失败
+noir apk app.apk --fail-on-score 60
+
+# 真机扫描也可以
+noir scan --format sarif,junit --fail-on-score 40
+```
+
+- `report.sarif`：每个应用一条结果，分数 ≥ 24 为 `error`，≥ 12 为 `warning`，其余为 `note`
+- `report.junit.xml`：每个应用一个 testcase；配合 `--fail-on-score` 时，达到门槛的应用标记为 failure
+- `--fail-on-score` 在报告写完后才退出，退出码 1，并列出触发门槛的应用
+
+`report.json` 始终会写，其他格式由 `--format` 控制。
 
 ## DeepScan：一条命令反编译 + 处置
 
@@ -444,6 +512,8 @@ noir-out/
 ├── report.md                 # 人类可读报告
 ├── report.html               # 离线单文件报告，可直接用浏览器打开
 ├── report.csv                # 表格导出（每行一个应用，适合 Excel）
+├── report.sarif              # --format sarif 时生成
+├── report.junit.xml          # --format junit 时生成
 ├── ignore.txt                # 本次使用的忽略规则（使用 --ignore 时生成）
 ├── domains-trackers.txt      # 统计/广告/崩溃上报，可整份导入
 ├── domains-other.txt         # 用途不明，导入前逐条判断
@@ -535,8 +605,11 @@ IP、`localhost` 和带 `test`/`staging` 的域名会被自动剔除。
 - [ ] 图形界面（Compose Multiplatform）
 - [ ] 规则文件可配置（YAML），支持社区规则包
 - [ ] 与 `apktool` / `jadx` 的批量流水线
-- [ ] 设备端 DNS/VPN 拦截方案导出
+- [x] 设备端 DNS/VPN 拦截方案导出
 - [x] 扫描结果版本对比（`noir diff`）
+- [x] APK 版本对比（离线）
+- [x] 扫描历史与趋势（`noir history`）
+- [x] CI 输出（SARIF / JUnit / `--fail-on-score`）
 - [ ] 扫描结果签名
 
 ## 免责声明

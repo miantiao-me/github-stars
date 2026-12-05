@@ -1,6 +1,6 @@
 ---
 project: nextra
-stars: 13952
+stars: 13955
 description: |-
     Simple, powerful and flexible site generation framework with everything you love from Next.js.
 url: https://github.com/shuding/nextra

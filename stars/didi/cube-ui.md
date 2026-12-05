@@ -1,6 +1,6 @@
 ---
 project: cube-ui
-stars: 9089
+stars: 9088
 description: |-
     :large_orange_diamond: A fantastic mobile ui lib implement by Vue
 url: https://github.com/didi/cube-ui

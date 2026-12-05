@@ -1,6 +1,6 @@
 ---
 project: react-content-loader
-stars: 13994
+stars: 13998
 description: |-
     ⚪ SVG-Powered component to easily create skeleton loadings.
 url: https://github.com/danilowoz/react-content-loader

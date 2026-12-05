@@ -1,6 +1,6 @@
 ---
 project: jquery-backstretch
-stars: 3871
+stars: 3870
 description: |-
     Backstretch is a simple jQuery plugin that allows you to add a dynamically-resized, slideshow-capable background image to any page or element. The image will stretch to fit the page/element, and will automatically resize as the window/element size changes.
 url: https://github.com/jquery-backstretch/jquery-backstretch

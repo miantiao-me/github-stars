@@ -1,6 +1,6 @@
 ---
 project: xeet
-stars: 154
+stars: 160
 description: |-
     X posts rendered to PNG without a browser, in safe Rust and WebAssembly.
 url: https://github.com/rauchg/xeet

@@ -1,6 +1,6 @@
 ---
 project: case-police
-stars: 1423
+stars: 1424
 description: |-
     🚨 Make the case correct, PLEASE!
 url: https://github.com/made-in-common/case-police

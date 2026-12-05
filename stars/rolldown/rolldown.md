@@ -1,6 +1,6 @@
 ---
 project: rolldown
-stars: 14086
+stars: 14184
 description: |-
     Fast Rust bundler for JavaScript/TypeScript with Rollup-compatible API.
 url: https://github.com/rolldown/rolldown

@@ -1,6 +1,6 @@
 ---
 project: llm-gateway
-stars: 7660
+stars: 7677
 description: |-
     Open Source LLM Gateway 🦚
 url: https://github.com/mnfst/llm-gateway
@@ -14,7 +14,7 @@ url: https://github.com/mnfst/llm-gateway
   </picture>
 </p>
 <p align="center">
-AI Agents that don't break
+Take control of your AI infrastructure.
 </p>
 
 ![manifest-gh](https://github.com/user-attachments/assets/7dd74fc2-f7d6-4558-a95a-014ed754a125)

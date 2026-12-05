@@ -1,6 +1,6 @@
 ---
 project: Checkmate
-stars: 11135
+stars: 11155
 description: |-
     Checkmate is an open-source, self-hosted tool designed to track and monitor server hardware, uptime, response times, and incidents in real-time with beautiful visualizations. Don't be shy, join here: https://discord.com/invite/NAb6H3UTjK :)
 url: https://github.com/bluewave-labs/Checkmate
@@ -50,6 +50,8 @@ url: https://github.com/bluewave-labs/Checkmate
 This repository contains both the frontend and the backend of Checkmate, an open-source, self-hosted monitoring tool for tracking server hardware, uptime, response times, and incidents in real-time with beautiful visualizations. Checkmate regularly checks whether a server/website is accessible and performs optimally, providing real-time alerts and reports on the monitored services' availability, downtime, and response time.
 
 Checkmate also has an agent, called [Capture](https://github.com/bluewave-labs/capture), to retrieve data from remote servers. While Capture is not required to run Checkmate, it provides additional insights about your servers' CPU, RAM, disk, and temperature status. Capture can run on Linux, Windows, Mac, Raspberry Pi, or any device that can run Go.
+
+Using Home Assistant? The [Checkmate integration for Home Assistant](https://github.com/bluewave-labs/ha-checkmate) brings your monitors into Home Assistant, so you can show them on dashboards and use them in automations.
 
 **Missing a feature?** Vote on ideas or suggest a new one on the [feature requests board](https://checkmate.so/requests). No GitHub account needed.
 
@@ -146,6 +148,11 @@ You can also run Checkmate on any of these platforms:
     <td align="center" width="120"><a href="https://railway.com/deploy/checkmate-production"><img src="https://railway.com/apple-touch-icon.png" height="28" alt="Railway"></a><br><sub><b>Railway</b></sub></td>
     <td align="center" width="120"><a href="https://zeabur.com/templates/RX55P3"><img src="https://zeabur.com/apple-touch-icon.png" height="28" alt="Zeabur"></a><br><sub><b>Zeabur</b></sub></td>
     <td align="center" width="120"><a href="https://levelrail.glinr.com/templates/checkmate/"><img src="https://levelrail.glinr.com/apple-touch-icon.png" height="28" alt="Levelrail"></a><br><sub><b>Levelrail</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="120"><a href="https://noderings.com/product/compute-instance/checkmate"><img src="https://checkmate.so/img/brands/hosts/noderings.png" height="28" alt="NodeRings"></a><br><sub><b>NodeRings</b></sub></td>
+    <td align="center" width="120"><a href="https://appdonia.com/self-host/checkmate"><img src="https://appdonia.com/apple-touch-icon.png" height="28" alt="Appdonia"></a><br><sub><b>Appdonia</b></sub></td>
+    <td align="center" width="120"><a href="https://weeny.cloud/recipes/checkmate"><img src="https://weeny.cloud/favicon.svg" height="28" alt="Weeny Cloud"></a><br><sub><b>Weeny Cloud</b></sub></td>
   </tr>
 </table>
 
@@ -436,7 +443,7 @@ Feel free to ask questions or share your ideas - we'd love to hear from you!
 - Incidents at a glance
 - Dashboard with monitor status, uptime, currently down monitors, job queue and server health cards that you can rearrange and hide
 - Status pages with 5 beautiful themes
-- E-mail, Webhooks, Discord, Slack, PagerDuty, Matrix, Rocket.Chat, Microsoft Teams, Telegram, Pushover, ntfy, SignalGrid, Twilio (SMS) notifications
+- E-mail, Webhooks, Discord, Slack, PagerDuty, Matrix, Rocket.Chat, Mattermost, Microsoft Teams, Telegram, Pushover, ntfy, SignalGrid, Twilio (SMS) notifications
 - Scheduled maintenance
 - JSON query monitoring
 - [Checkmate Connect](https://checkmate.so/docs/connect) (optional): remote access without opening inbound ports, encrypted cloud backups with scheduled runs and restore, and a watchdog that emails you when your server stops reporting

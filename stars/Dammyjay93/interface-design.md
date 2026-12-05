@@ -1,6 +1,6 @@
 ---
 project: interface-design
-stars: 6050
+stars: 6089
 description: |-
     Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.
 url: https://github.com/Dammyjay93/interface-design

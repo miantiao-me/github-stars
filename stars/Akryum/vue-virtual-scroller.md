@@ -1,6 +1,6 @@
 ---
 project: vue-virtual-scroller
-stars: 10794
+stars: 10790
 description: |-
     ⚡️ Blazing fast scrolling for any amount of data
 url: https://github.com/Akryum/vue-virtual-scroller

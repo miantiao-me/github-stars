@@ -1,6 +1,6 @@
 ---
 project: glances
-stars: 34017
+stars: 34054
 description: |-
     Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems.
 url: https://github.com/nicolargo/glances
@@ -16,7 +16,7 @@ url: https://github.com/nicolargo/glances
 
 .. image:: ./docs/_static/Glances\ Logo.svg
    :height: 256
-   :width: 233    
+   :width: 233
    :align: center
 An Eye on your System
 
@@ -70,39 +70,6 @@ An Eye on your System
 .. raw:: html
 
    </div>
-
-.. important::
-
-    **The current stable release is Glances 4.5.9**: see the `v4.5.9 <https://github.com/nicolargo/glances/tree/v4.5.9>`__ tag for its
-    source code and documentation. ``pip install glances`` installs it.
-
-    **This branch (develop) contains Glances 5.0.0, currently in beta.**
-    For a quick comparaison between Glances 4 and Glances 5, have a look to `this page <https://github.com/nicolargo/glances/blob/develop/glances-v4-vs-v5.md>`__.
-    The rest of this page describes Glances 5.
-
-.. warning::
-
-    **Try Glances 5 (beta)** — for testing only:
-
-    - it is a **beta**: expect bugs, and **do not use it in production**;
-    - the **API is broken compared to Glances 4**: the REST API moves from ``/api/4``
-      to ``/api/5``, the Python API is new, and a Glances 5 client only talks to a
-      Glances 5 server (no XML-RPC anymore);
-    - configuration files from Glances 4 are read, but some options changed.
-
-    Install the beta from TestPyPI in a dedicated virtual environment
-    (dependencies still come from PyPI):
-
-    .. code-block:: console
-
-        python3 -m venv ~/.venv-glances5
-        source ~/.venv-glances5/bin/activate
-        pip install --pre --index-url https://test.pypi.org/simple/ \
-            --extra-index-url https://pypi.org/simple/ 'glances[web]>=5.0.0b1'
-        glances --version
-
-    Or run the ``nicolargo/glances:dev`` Docker image (built from this branch).
-    Please report what you find in the GitHub `issues <https://github.com/nicolargo/glances/issues>`__.
 
 Summary 🌟
 ==========
@@ -737,7 +704,7 @@ Authors and Contributors 🔥
 
 Glances has been created by Nicolas Hennion (@nicolargo) <nicolas@nicolargo.com>
 
-and developed by a wonderfull contributors_ community.
+and developed by a wonderful contributors_ community.
 
 License 📜
 ==========

@@ -1,6 +1,6 @@
 ---
 project: bingo
-stars: 2807
+stars: 2806
 description: |-
     Bingo，一个让你呼吸顺畅 New Bing。
 url: https://github.com/weaigc/bingo

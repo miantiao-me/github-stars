@@ -1,6 +1,6 @@
 ---
 project: landing-pages
-stars: 361
+stars: 363
 description: |-
     Open-source landing pages with a personality of their own.
 url: https://github.com/ln-dev7/landing-pages

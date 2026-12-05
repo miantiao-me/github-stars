@@ -1,6 +1,6 @@
 ---
 project: PubSubJS
-stars: 4852
+stars: 4853
 description: |-
     Dependency free publish/subscribe for JavaScript
 url: https://github.com/mroderick/PubSubJS

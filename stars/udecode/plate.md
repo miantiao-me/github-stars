@@ -1,6 +1,6 @@
 ---
 project: plate
-stars: 16725
+stars: 16737
 description: |-
     Rich-text editor with AI and shadcn/ui
 url: https://github.com/udecode/plate
@@ -32,7 +32,7 @@ You can choose one of the following templates to get started:
 
 | Option | Plate | Plugins | AI | Backend |
 | --- | --- | --- | --- | --- |
-| [Notion-like template](https://pro.platejs.org/docs/templates/potion) | ✅ | ✅ | ✅ | ✅ |
+| [Notion-like template](https://platejs.org/pricing) | ✅ | ✅ | ✅ | ✅ |
 | [Plate playground template](https://github.com/udecode/plate-playground-template) | ✅ | ✅ | ✅ |  |
 | [Plate minimal template](https://github.com/udecode/plate-template) | ✅ |  |  |  |
 
@@ -48,7 +48,9 @@ New work ships in `platejs@beta`, documented at [beta.platejs.org](https://beta.
 
 ## Contributing
 
-Found a bug or want a feature? File an issue with a reproduction. The team writes every fix, as the [contributing guide](CONTRIBUTING.md) explains.
+Found a bug or want a feature? File an issue with a reproduction, or open a **Draft PR into `next`** as intake for the team's test harness, as the [contributing guide](CONTRIBUTING.md) explains.
+
+Using a coding agent? Install our public skills (`npx skills add udecode/plate`) or read [skills/plate/SKILL.md](skills/plate/SKILL.md) and [skills/plate-contribute/SKILL.md](skills/plate-contribute/SKILL.md).
 
 ### Contributors
 

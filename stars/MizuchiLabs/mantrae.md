@@ -1,6 +1,6 @@
 ---
 project: mantrae
-stars: 493
+stars: 491
 description: |-
     Web UI for managing Traefik
 url: https://github.com/MizuchiLabs/mantrae

@@ -1,6 +1,6 @@
 ---
 project: liquid-glass-react
-stars: 6818
+stars: 6877
 description: |-
     Apple's Liquid Glass effect for React
 url: https://github.com/rdev/liquid-glass-react

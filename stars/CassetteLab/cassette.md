@@ -1,6 +1,6 @@
 ---
 project: cassette
-stars: 197
+stars: 208
 description: |-
     Cassette is another Swift-native iOS, iPadOS and macOS music client for Subsonic and OpenSubsonic servers. Based on Apple Music UI. Open-source, Free forever.
 url: https://github.com/CassetteLab/cassette

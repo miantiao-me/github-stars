@@ -1,6 +1,6 @@
 ---
 project: arco-design-vue
-stars: 3124
+stars: 3126
 description: |-
     A Vue.js 3 UI Library based on Arco Design
 url: https://github.com/arco-design/arco-design-vue

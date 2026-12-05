@@ -1,6 +1,6 @@
 ---
 project: CSS-Inspiration
-stars: 10834
+stars: 10829
 description: |-
     CSS Inspiration，在这里找到写 CSS 的灵感！
 url: https://github.com/chokcoco/CSS-Inspiration

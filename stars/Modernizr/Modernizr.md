@@ -1,6 +1,6 @@
 ---
 project: Modernizr
-stars: 25677
+stars: 25671
 description: |-
     Modernizr is a JavaScript library that detects HTML5 and CSS3 features in the user’s browser.
 url: https://github.com/Modernizr/Modernizr
@@ -38,7 +38,7 @@ Modernizr tests which native CSS3 and HTML5 features are available in the curren
 
 ## Breaking changes with v4
 
-- Dropped support for node versions <= 10, please upgrade to at least version 12
+- Dropped support for node versions < 22.12, please upgrade to Node.js 22.12, 24 or 26
 
 - Following tests got renamed:
 

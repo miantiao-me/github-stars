@@ -1,6 +1,6 @@
 ---
 project: lightGallery
-stars: 7065
+stars: 7068
 description: |-
     A customizable, modular, responsive, lightbox gallery plugin. 
 url: https://github.com/sachinchoolur/lightGallery

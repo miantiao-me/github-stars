@@ -1,6 +1,6 @@
 ---
 project: haipproxy
-stars: 5517
+stars: 5519
 description: |-
     :sparkling_heart: High available distributed ip proxy pool, powerd by Scrapy and Redis
 url: https://github.com/SpiderClub/haipproxy

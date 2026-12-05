@@ -1,6 +1,6 @@
 ---
 project: webtui
-stars: 2493
+stars: 2500
 description: |-
     Modular CSS Library that brings the beauty of Terminal UIs to the browser
 url: https://github.com/webtui/webtui

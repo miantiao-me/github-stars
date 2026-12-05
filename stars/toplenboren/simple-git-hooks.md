@@ -1,6 +1,6 @@
 ---
 project: simple-git-hooks
-stars: 1692
+stars: 1693
 description: |-
     A simple git hooks manager for small projects
 url: https://github.com/toplenboren/simple-git-hooks

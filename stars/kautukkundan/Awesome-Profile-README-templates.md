@@ -1,6 +1,6 @@
 ---
 project: Awesome-Profile-README-templates
-stars: 11192
+stars: 11185
 description: |-
     A collection of awesome readme templates to display on your profile
 url: https://github.com/kautukkundan/Awesome-Profile-README-templates

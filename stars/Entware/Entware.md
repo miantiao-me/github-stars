@@ -1,6 +1,6 @@
 ---
 project: Entware
-stars: 2812
+stars: 2815
 description: |-
     Ultimate repo for embedded devices
 url: https://github.com/Entware/Entware

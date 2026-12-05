@@ -1,6 +1,6 @@
 ---
 project: clarity
-stars: 2799
+stars: 2802
 description: |-
     A behavioral analytics library that uses dom mutations and user interactions to generate aggregated insights.
 url: https://github.com/microsoft/clarity

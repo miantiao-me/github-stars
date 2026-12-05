@@ -1,6 +1,6 @@
 ---
 project: wasm-pack
-stars: 7312
+stars: 7316
 description: |-
     📦✨ your favorite rust -> wasm workflow tool!
 url: https://github.com/wasm-bindgen/wasm-pack

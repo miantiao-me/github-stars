@@ -1,6 +1,6 @@
 ---
 project: vite
-stars: 84186
+stars: 84441
 description: |-
     Next generation frontend tooling. It's fast!
 url: https://github.com/vitejs/vite

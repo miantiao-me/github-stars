@@ -1,6 +1,6 @@
 ---
 project: openchamber
-stars: 13368
+stars: 13531
 description: |-
     Agentic Development Environment based on OpenCode AI agent
 url: https://github.com/openchamber/openchamber
@@ -89,6 +89,13 @@ Run a prompt once, daily, weekly, or on a cron schedule. Scheduled tasks can use
 ### Desktop for macOS, Windows, and Linux
 
 Download the latest release from [GitHub Releases](https://github.com/openchamber/openchamber/releases/latest). Desktop bundles the matching OpenCode CLI, so no separate OpenCode installation is required.
+
+Or install it from a package manager:
+
+```bash
+brew install --cask openchamber          # macOS
+winget install OpenChamber.OpenChamber   # Windows
+```
 
 The nightly build of `main` is in the [Canary release](https://github.com/openchamber/openchamber/releases/tag/canary). Tomorrow's release, available tonight.
 

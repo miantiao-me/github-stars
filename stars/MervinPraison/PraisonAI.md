@@ -1,6 +1,6 @@
 ---
 project: PraisonAI
-stars: 9610
+stars: 9864
 description: |-
     Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
 url: https://github.com/MervinPraison/PraisonAI

@@ -1,6 +1,6 @@
 ---
 project: scandinavian-design
-stars: 448
+stars: 450
 description: |-
     null
 url: https://github.com/ericzakariasson/scandinavian-design

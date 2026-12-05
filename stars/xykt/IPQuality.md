@@ -1,6 +1,6 @@
 ---
 project: IPQuality
-stars: 11477
+stars: 11630
 description: |-
     IP质量检测脚本 - IP Quality Check Script
 url: https://github.com/xykt/IPQuality

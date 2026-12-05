@@ -1,6 +1,6 @@
 ---
 project: awesome-ui-agents
-stars: 322
+stars: 324
 description: |-
     A curated list of of awesome UI agents resources, encompassing Web, App, OS, and beyond (continually updated)
 url: https://github.com/opendilab/awesome-ui-agents

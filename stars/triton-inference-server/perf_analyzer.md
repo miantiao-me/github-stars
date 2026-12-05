@@ -1,6 +1,6 @@
 ---
 project: perf_analyzer
-stars: 166
+stars: 167
 description: |-
     null
 url: https://github.com/triton-inference-server/perf_analyzer

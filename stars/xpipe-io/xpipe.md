@@ -1,6 +1,6 @@
 ---
 project: xpipe
-stars: 14674
+stars: 14679
 description: |-
     Access your entire server infrastructure from your local desktop
 url: https://github.com/xpipe-io/xpipe

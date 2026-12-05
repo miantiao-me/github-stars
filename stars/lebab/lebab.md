@@ -1,6 +1,6 @@
 ---
 project: lebab
-stars: 5626
+stars: 5627
 description: |-
     Turn your ES5 code into readable ES6. Lebab does the opposite of what Babel does.
 url: https://github.com/lebab/lebab

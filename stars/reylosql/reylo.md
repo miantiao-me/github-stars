@@ -1,6 +1,6 @@
 ---
 project: reylo
-stars: 1766
+stars: 1890
 description: |-
     Import .sql files into TypeScript with full type inference and zero codegen.
 url: https://github.com/reylosql/reylo
@@ -66,8 +66,8 @@ Reylo is the perfect option for the agent era:
 - 🌵 **DRY** — no redundant hand-written types
 - 🎯 **Checked against your database** — a misspelled column is a type error
 - 🤖 **Agent-friendly** — DRY code is more maintainable for agents
-- 🧩 **Postgres, MySQL, SQLite and ClickHouse** — Neon, PlanetScale, Cloudflare D1, Turso and more
-- 🔌 **Bring your own driver** — `pg`, postgres.js, `mysql2`, `better-sqlite3` and [more](#supported-drivers)
+- 🧩 **Postgres, MySQL, SQLite, ClickHouse (preview), and SQL Server (preview)** — Neon, PlanetScale, Cloudflare D1, Turso, Aurora DSQL, and more
+- 🔌 **Bring your own driver** — `pg`, postgres.js, `mysql2`, `better-sqlite3`, `@clickhouse/client`, `mssql`, and [more](#supported-drivers)
 - ⚡ **No codegen** — no generated files, no watcher
 
 ## Setup
@@ -76,7 +76,7 @@ To install Reylo, you'll need:
 
 - **TypeScript 7.1 (still in beta).** The first release with content mappers. Install it with `npm install -D typescript@next`.
 - **Node 24 or later.**
-- **A running dev database.** Postgres, MySQL 8.0.38 or later, ClickHouse 25.11 or later (in preview), or a SQLite file: Reylo reads your current schema from it.
+- **A running dev database.** Postgres, MySQL 8.0.38 or later, a SQLite file, ClickHouse 25.11 or later (in preview), or SQL Server 2019 or later (in preview): Reylo reads your current schema from it.
 
 Install Reylo, which brings its engine for your machine, and TypeScript 7.1:
 
@@ -110,7 +110,7 @@ Point Reylo at your dev database with `DATABASE_URL`, in your environment or in 
 
 ```sh
 # .env
-DATABASE_URL=postgres://localhost:5432/app  # or mysql://… or sqlite:./path/to/your.db, etc
+DATABASE_URL=postgres://localhost:5432/app  # or mysql://…, sqlite:./path/to/your.db, clickhouse+http://…, or sqlserver://…
 ```
 
 To make `.sql` imports work at run time too, load Reylo where your code runs. On Node:
@@ -173,12 +173,19 @@ Reylo is bring-your-own-driver. Pass `.run()` a client from any of these, or a D
 
 - **Postgres** — `pg`, postgres.js, `Bun.sql`, PGlite, Neon, `pg-promise`, `slonik`, `@vercel/postgres`, Drizzle Postgres
 - **MySQL** — `mysql2`, `mariadb`, PlanetScale, `Bun.sql`
-- **SQLite** — `better-sqlite3`, `node:sqlite`, `Bun.sql`, libSQL, Turso, SQLite Wasm, sql.js, Cloudflare D1 and Durable Objects, `sqlite3`, `sqlite`
+- **SQLite** — `better-sqlite3`, `node:sqlite`, `bun:sqlite`, `Bun.sql`, libSQL, Turso, SQLite Wasm, sql.js, Cloudflare D1 and Durable Objects, `sqlite3`, `sqlite`
 - **ClickHouse** (preview) — `@clickhouse/client`, `@clickhouse/client-web`
+- **SQL Server** (preview) — `mssql`
+
+Inside an Effect, run queries with `effect(query, params)` from `reylo/effect` over `@effect/sql-pg`, `@effect/sql-mysql2`, `@effect/sql-sqlite-*`, `@effect/sql-d1` or `@effect/sql-libsql`.
 
 ## Documentation
 
 [reylo.dev/docs](https://reylo.dev/docs) covers the rest: every plugin and editor, configuration, errors, each database's data types and edge cases, and [Reylo Migrate](https://reylo.dev/docs/migrate) for SQL-first schema migrations. Agents can read it all as Markdown at [reylo.dev/llms.txt](https://reylo.dev/llms.txt), or fetch any page with `Accept: text/markdown`. To move a Prisma project's queries to Reylo, see [Migrating from Prisma](https://reylo.dev/docs/prisma).
+
+## Contributing
+
+[CONTRIBUTING.md](CONTRIBUTING.md) covers what Reylo takes and how to report a bug or open a pull request.
 
 ## License
 

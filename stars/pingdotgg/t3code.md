@@ -1,6 +1,6 @@
 ---
 project: t3code
-stars: 82905
+stars: 90240
 description: |-
     The best way to control Claude Code, Codex and more from any computer or phone
 url: https://github.com/pingdotgg/t3code
@@ -33,7 +33,7 @@ url: https://github.com/pingdotgg/t3code
 
 T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone.
 
-It works with Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, and any [ACP](./docs/user/providers-acp.md) agent. If an agent is set up on your computer, T3 Code can control it.
+It works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, and any [ACP](./docs/user/providers-acp.md) agent. If an agent is set up on your computer, T3 Code can control it.
 
 ## What you get
 

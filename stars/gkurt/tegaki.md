@@ -1,6 +1,6 @@
 ---
 project: tegaki
-stars: 3403
+stars: 3438
 description: |-
     Handwriting animation for the web. Supports any font or text.
 url: https://github.com/gkurt/tegaki

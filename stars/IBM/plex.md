@@ -1,6 +1,6 @@
 ---
 project: plex
-stars: 11812
+stars: 11822
 description: |-
     The package of IBM’s typeface, IBM Plex.
 url: https://github.com/IBM/plex

@@ -1,19 +1,19 @@
 ---
 project: bowel
-stars: 904
+stars: 1328
 description: |-
     Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.
 url: https://github.com/21stware/bowel
 ---
 
 <p align="center">
-  <img src="site/icon.png" width="112" alt="bowel">
+  <img src="site/icon.png" width="112" alt="Bowel">
 </p>
 
-<h1 align="center">bowel</h1>
+<h1 align="center">Bowel</h1>
 
 <p align="center">
-bowel is a <a href="https://github.com/MetaCubeX/mihomo">mihomo</a> (Clash Meta) client for macOS, Windows, Linux and Android: a native app, not Electron or a WebView.
+Bowel is a <a href="https://github.com/MetaCubeX/mihomo">mihomo</a> (Clash Meta) client for macOS, Windows, Linux and Android: a native app, not Electron or a WebView.
 </p>
 
 <p align="center">
@@ -30,10 +30,17 @@ bowel is a <a href="https://github.com/MetaCubeX/mihomo">mihomo</a> (Clash Meta)
   <a href="https://github.com/21stware/bowel/releases"><img src="https://img.shields.io/github/downloads/21stware/bowel/total?label=downloads" alt="Downloads"></a>
 </p>
 
+<!-- Sponsor: one line of text, no logo or image. Replace the open-slot line with the sponsor's line and link. -->
+<p align="center">
+  <sub>SPONSOR</sub><br>
+  <a href="#sponsors">This line is open to a sponsor: one line of text, shown here and on bowel.dev.</a><br>
+  <sub>Sponsors support Bowel's development. Bowel does not review or endorse them; judge their reliability for yourself.</sub>
+</p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="site/shots/home-en-dark.webp">
-    <img src="site/shots/home-en.webp" width="880" alt="bowel main window">
+    <img src="site/shots/home-en.webp" width="880" alt="Bowel main window">
   </picture>
 </p>
 
@@ -46,7 +53,7 @@ The desktop interface is built in Go and rendered directly via the GPU, with no 
 - **Built for developers' machines.** On macOS and Linux, Docker, the terminal and Git are set up in one click; npm, pip, Go and Cargo mirrors are measured and switched; the LAN, Tailscale and company VPNs go direct.
 - **A command line, a TUI and a daemon.** `bowel` drives the running app, with `--json` for scripts; `bowel tui` works over SSH; `bowel daemon` runs with no window.
 - **An MCP server for agents.** Claude Code and other agents read the state and troubleshoot connections, and ask you before they change anything.
-- **Gateway mode.** One Mac or Linux computer carries the TVs and consoles on the LAN.
+- **Gateway mode.** One computer carries the TVs and consoles on the LAN.
 
 ## Features
 
@@ -68,12 +75,12 @@ Import subscription links, node URLs, Clash or mihomo YAML configs, or QR codes,
 <img src="site/shots/providers-en.webp" width="880" alt="Providers">
 
 ### Menu bar
-Toggle system proxy takeover, switch proxy modes, and pick the node for traffic no rule matches from the menu bar, or from the system tray on Windows and Linux. On Omarchy, pin bowel's icon in the bar's tray, or it stays folded in the tray's drawer.
+Toggle system proxy takeover, switch proxy modes, and pick the node for traffic no rule matches from the menu bar, or from the system tray on Windows and Linux. On Omarchy, pin Bowel's icon in the bar's tray, or it stays folded in the tray's drawer.
 
 <img src="site/shots/panel-en.webp" width="300" alt="Menu bar panel">
 
 ### Skins
-Sixteen skins that change the look of the whole interface.
+Seventeen skins that change the look of the whole interface.
 
 <table>
   <tr>
@@ -109,13 +116,13 @@ Sixteen skins that change the look of the whole interface.
 ### Other
 - **Custom rules**: Route specific domains, keywords, IP ranges, or GeoSite and GeoIP lists, and test where addresses go; a rule pasted in mihomo's syntax works too; on macOS, Windows, Linux and Android 10 or later, route by application too: add an App rule to a route group and all of that app's connections go through it.
 - **Measured exit locations**: Verify true exit locations through Cloudflare trace.
-- **Gateway mode** (macOS, Linux): Turn this computer into a LAN gateway for devices like TVs and consoles. The full guide, for people and agents, is [docs/gateway.md](docs/gateway.md).
+- **Gateway mode** (macOS, Linux; Windows without automatic addresses): Turn this computer into a LAN gateway for devices like TVs and consoles. The full guide, for people and agents, is [docs/gateway.md](docs/gateway.md).
 - **TUN** (macOS, Windows, Linux): Intercept traffic from applications that ignore system proxy settings.
-- **Developer tools** (macOS, Linux): Docker, the terminal and Git ignore the system proxy. bowel lists which ones aren't connected, writes their own config in one click, and removes it cleanly when you undo.
+- **Developer tools** (macOS, Linux): Docker, the terminal and Git ignore the system proxy. Bowel lists which ones aren't connected, writes their own config in one click, and removes it cleanly when you undo.
 - **Download sources**: Measures the official source and each mirror for npm, pip, Go and Cargo, and switches in one click. When the current source stops answering, one click moves you to the fastest one that does, or sends it through a node again.
 - **Private networks**: Addresses on your LAN, Tailscale and company VPN go direct automatically, in global mode too.
-- **Exit lock**: Lock a route group, such as AI, from its page on the board: its traffic then only goes through a node, and is cut rather than sent direct when no node can carry it, in global and direct mode and with takeover off too. Once bowel quits, nothing is refused. `bowel route lock ai` does the same. What it holds with and without TUN, and on Android: [Takeover, TUN and the exit lock](https://bowel.dev/en/docs/takeover/#exit-lock).
-- **MCP**: Built-in MCP server for Claude Code and other agents to read status and troubleshoot connections. It asks you before changing settings by default, and only you can let agents change them without asking: in Settings > MCP, or with `bowel settings set mcpPolicy allow` at your own terminal, where you type `allow` to confirm. The command below is for macOS; on Windows and Linux, use the path of the bowel program.
+- **Exit lock**: Lock a route group, such as AI, from its page on the board: its traffic then only goes through a node, and is cut rather than sent direct when no node can carry it, in global and direct mode and with takeover off too. Once Bowel quits, nothing is refused. `bowel route lock ai` does the same. What it holds with and without TUN, and on Android: [Takeover, TUN and the exit lock](https://bowel.dev/en/docs/takeover/#exit-lock).
+- **MCP**: Built-in MCP server for Claude Code and other agents to read status and troubleshoot connections. It asks you before changing settings by default, and only you can let agents change them without asking: in Settings > MCP, or with `bowel settings set mcpPolicy allow` at your own terminal, where you type `allow` to confirm. The command below is for macOS; on Windows and Linux, use the path of the Bowel program.
   ```bash
   claude mcp add --scope user bowel -- /Applications/bowel.app/Contents/MacOS/bowel mcp
   ```
@@ -135,7 +142,7 @@ Windows, in PowerShell:
 irm https://github.com/21stware/bowel/releases/latest/download/install.ps1 | iex
 ```
 
-Debian, Ubuntu and Fedora. This adds a signed package repository, so `apt` or `dnf` updates bowel from then on:
+Debian, Ubuntu and Fedora. This adds a signed package repository, so `apt` or `dnf` updates Bowel from then on:
 
 ```bash
 curl -fsSL https://21stware.github.io/packages/install.sh | sh
@@ -152,12 +159,12 @@ Or download the file for your platform from [Releases](https://github.com/21stwa
 
 | Platform | File | Needs |
 | --- | --- | --- |
-| macOS | `bowel-<version>-arm64.dmg` | macOS 12 or later, Apple silicon |
+| macOS | `bowel-<version>-arm64.dmg`, or `-amd64.dmg` for Intel | macOS 12 or later, Apple silicon or Intel |
 | Windows | `bowel-setup-<version>-amd64.exe` or `-arm64.exe` | x64 or Arm64 |
 | Linux | `bowel_<version>_<arch>.deb`, `bowel-<version>-1.<rpm arch>.rpm` or `bowel-<version>-linux-<arch>.tar.gz` | amd64 or arm64 |
 | Android | `bowel-<version>-android-arm64.apk`, or `-armv7.apk` for 32-bit TV boxes | Android 8.0 or later, arm64 or armv7 |
 
-- **macOS**: Drag bowel into Applications. The app is signed with a Developer ID and notarized by Apple.
+- **macOS**: Drag Bowel into Applications. The app is signed with a Developer ID and notarized by Apple.
 - **Windows**: Run the installer. It isn't code-signed, so Windows may warn you before it runs.
 - **Linux**: Install the `.deb` or `.rpm`. For a user install in `~/.local`, download `install.sh` and the `.tar.gz` from the same release, then run `sh install.sh bowel-<version>-linux-<arch>.tar.gz` without unpacking the archive. This is separate from the package-repository script above.
 - **Android**: Install the APK, allowing your browser to install apps if asked. Android asks for VPN permission the first time you connect.
@@ -170,14 +177,14 @@ Some features depend on the platform:
 | | macOS | Windows | Linux | Android |
 | --- | --- | --- | --- | --- |
 | Takeover | System proxy or TUN | System proxy or TUN | System proxy (GNOME, KDE) or TUN | System VPN |
-| Gateway mode | Yes | No | Yes | No |
+| Gateway mode | Yes | Manual only | Yes | No |
 | Developer tools | Yes | No | Yes (zsh, bash) | No |
 | Scan QR codes on the screen | Yes | Yes | Yes | No |
 | Scan QR codes with the camera | Yes | No | No | Yes |
 | MCP server | Yes | Yes | Yes | No |
 | Command line and `bowel daemon` | Yes | Yes | Yes | No |
 | Route by app (rules) | Yes | Yes, never run on a real machine by us | Yes | Android 10 or later |
-| Apps that skip bowel (exclusion list) | None | None | None | Yes, applies after a reconnect |
+| Apps that skip Bowel (exclusion list) | None | None | None | Yes, applies after a reconnect |
 
 Routing by app is a kind of rule in a route group (App), and on Android the exclusion list is something else: an app on it skips the VPN, where no rule reaches it. Both are in [Route groups and nodes](https://bowel.dev/en/docs/routes/#routing-by-app).
 
@@ -187,17 +194,17 @@ TUN asks for an administrator once, the first time you turn it on. What it asks 
 
 More, such as why the fastest node can't open ChatGPT, are in the [docs](https://bowel.dev/en/docs/faq/).
 
-**Coming from Clash Verge Rev, Mihomo Party, FlClash, ClashX Meta or Clash for Windows?** Add the same subscription link under Providers, or import the config file. When a subscription or a file is a complete config with route groups and rules of its own, bowel asks whether to route by them or only use its nodes. Only one client should take over the system proxy or TUN at a time, so quit the old one first.
+**Coming from Clash Verge Rev, Mihomo Party, FlClash, ClashX Meta or Clash for Windows?** Add the same subscription link under Providers, or import the config file. When a subscription or a file is a complete config with route groups and rules of its own, Bowel asks whether to route by them or only use its nodes. Only one client should take over the system proxy or TUN at a time, so quit the old one first.
 
 **Which protocols does it support?** Those of the mihomo core: Shadowsocks, ShadowsocksR, VMess, VLESS (with Reality), Trojan, Hysteria and Hysteria2, TUIC, WireGuard, AnyTLS, Snell, Mieru, SOCKS5 and HTTP, from a subscription, a Clash config or node links such as `vless://`, `hy2://` and `trojan://`.
 
-**Does bowel collect any data?** No. It has no telemetry, no analytics and no account. Subscription links, nodes and settings stay in bowel's data folder on your device, and nothing about them or your traffic is sent to the project. Updates are checked against this repository's releases.
+**Does Bowel collect any data?** No. It has no telemetry, no analytics and no account. Subscription links, nodes and settings stay in Bowel's data folder on your device, and nothing about them or your traffic is sent to the project. Updates are checked against this repository's releases.
 
-**Is bowel open source?** Its source is public, and you can read it and build it. Its license, the [PolyForm Noncommercial License 1.0.0](LICENSE), is not an OSI open-source license, though: bowel is free for personal and other noncommercial use, and commercial use, such as work for a company, needs a [commercial license](#license).
+**Is Bowel open source?** Its source is public, and you can read it and build it. Its license, the [PolyForm Noncommercial License 1.0.0](LICENSE), is not an OSI open-source license, though: Bowel is free for personal and other noncommercial use, and commercial use, such as work for a company, needs a [commercial license](#license).
 
 ## Command line
 
-The same program is a command line for the running bowel. On macOS, installing with Homebrew puts `bowel` in your `PATH`; otherwise it is `/Applications/bowel.app/Contents/MacOS/bowel`: link it into your `PATH` (`ln -s /Applications/bowel.app/Contents/MacOS/bowel /usr/local/bin/bowel`) or use the full path. Run without a command, it opens the app as before.
+The same program is a command line for the running Bowel. On macOS, installing with Homebrew puts `bowel` in your `PATH`; otherwise it is `/Applications/bowel.app/Contents/MacOS/bowel`: link it into your `PATH` (`ln -s /Applications/bowel.app/Contents/MacOS/bowel /usr/local/bin/bowel`) or use the full path. Run without a command, it opens the app as before.
 
 ```bash
 bowel status                      # the light, mode, takeover, each route's node, traffic
@@ -251,14 +258,16 @@ The Flutter app's translation table and skins are written from the desktop's Go,
 
 - How it works and where the code is: [docs/architecture.md](docs/architecture.md)
 - The product's information architecture: [docs/product-ia.md](docs/product-ia.md)
-- The website is static, in `site/`; open `site/index.html` to preview it. Its docs are made from the Markdown in `docs/guide/` (and `docs/cli*.md`, `docs/gateway.md`): `pip install -r scripts/site-requirements.txt`, then `python3 scripts/build-site.py` writes the whole site to `build/site/`. Changes go live when they reach `main`. A change to how bowel is used updates its page in `docs/guide/`, in both languages, in the same pull request.
+- The website is static, in `site/`; open `site/index.html` to preview it. Its docs are made from the Markdown in `docs/guide/` (and `docs/cli*.md`, `docs/gateway.md`) by the Fumadocs app in `docs-site/`, whose `pages.ts` lists them in order: with Node.js 22, `python3 scripts/build-site.py` writes the whole site to `build/site/`. Changes go live when they reach `main`. A change to how Bowel is used updates its page in `docs/guide/`, in both languages, in the same pull request.
 - To release, set the version in `mygo.json` and push a matching tag, such as `v0.2.0`. GitHub Actions builds macOS, Windows, Linux and Android and publishes them as one release. iOS builds only when the workflow is run by hand, and isn't published.
 
-bowel was called Moho. The Go module is still `github.com/oboo/moho` and the bundle identifier `dev.moho.app`, which keeps macOS's camera and screen-recording permissions. On first launch the data in `~/Library/Application Support/Moho` moves to `…/bowel`.
+Bowel was called Moho. The Go module is still `github.com/oboo/moho` and the bundle identifier `dev.moho.app`, which keeps macOS's camera and screen-recording permissions. On first launch the data in `~/Library/Application Support/Moho` moves to `…/bowel`.
 
 ## Sponsors
 
-bowel is looking for sponsors. A sponsor's logo and a line about it go here and on [bowel.dev](https://bowel.dev/en/#sponsors), with a promo code for bowel users if it offers one.
+A sponsor gets one line of text at the top of this README and on [bowel.dev](https://bowel.dev/en/#sponsors), with a promo code for Bowel users if it offers one. It is a text ad: no logo or image.
+
+Sponsorship pays for Bowel's development and does not affect what Bowel does. Bowel does not review, test or endorse sponsors' products or services; judge their reliability for yourself before you use them.
 
 Want to appear here? Contact [@marchovis](https://t.me/marchovis) on Telegram.
 
@@ -275,9 +284,9 @@ Want to appear here? Contact [@marchovis](https://t.me/marchovis) on Telegram.
 
 ## License
 
-bowel is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE), which allows noncommercial use only. For a commercial license, [open an issue](https://github.com/21stware/bowel/issues).
+Bowel is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE), which allows noncommercial use only. For a commercial license, [open an issue](https://github.com/21stware/bowel/issues).
 
-Linux distributions, package repositories and app stores may build bowel from source and distribute it, whether or not they are a business, under the [packaging exception](PACKAGING-EXCEPTION.md). Its users still get bowel for noncommercial use only.
+Linux distributions, package repositories and app stores may build Bowel from source and distribute it, whether or not they are a business, under the [packaging exception](PACKAGING-EXCEPTION.md). Its users still get Bowel for noncommercial use only.
 
 The bundled mihomo core stays under GPL-3.0. The desktop apps carry its license among their resources (`Contents/Resources/licenses/mihomo/` on macOS), the Android app names it in Settings, and each release attaches the matching source. The flag images in `assets/flags/` and the fonts in `resources/fonts/` are third-party files and keep their own licenses.
 

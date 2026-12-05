@@ -1,6 +1,6 @@
 ---
 project: clewdr
-stars: 1313
+stars: 1319
 description: |-
     High Performance LLM Reverse Proxy
 url: https://github.com/Xerxes-2/clewdr

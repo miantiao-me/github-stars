@@ -1,6 +1,6 @@
 ---
 project: docker-postgres-backup-local
-stars: 1215
+stars: 1219
 description: |-
     Backup PostgresSQL to local filesystem with periodic backups and rotate backups.
 url: https://github.com/prodrigestivill/docker-postgres-backup-local

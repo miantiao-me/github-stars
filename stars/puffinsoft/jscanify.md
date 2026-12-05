@@ -1,6 +1,6 @@
 ---
 project: jscanify
-stars: 1795
+stars: 1796
 description: |-
     The Javascript document scanning library.
 url: https://github.com/puffinsoft/jscanify

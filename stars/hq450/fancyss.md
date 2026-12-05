@@ -1,6 +1,6 @@
 ---
 project: fancyss
-stars: 13843
+stars: 13853
 description: |-
     fancyss is a project providing tools to across the GFW on asuswrt/merlin based router.
 url: https://github.com/hq450/fancyss

@@ -1,6 +1,6 @@
 ---
 project: docz
-stars: 23552
+stars: 23551
 description: |-
     ✍ It has never been so easy to document your things!
 url: https://github.com/pedronauck/docz

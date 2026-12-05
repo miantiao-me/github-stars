@@ -1,6 +1,6 @@
 ---
 project: ink
-stars: 40338
+stars: 40359
 description: |-
     🌈 React for interactive command-line apps
 url: https://github.com/vadimdemedes/ink

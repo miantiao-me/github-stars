@@ -1,6 +1,6 @@
 ---
 project: ui-skills
-stars: 11495
+stars: 11736
 description: |-
     Skills for Design Engineers
 url: https://github.com/ibelick/ui-skills
@@ -13,6 +13,8 @@ url: https://github.com/ibelick/ui-skills
 Skills for Design Engineers.
 
 More on [ui-skills.com](https://www.ui-skills.com/)
+
+Ibelick’s skills live in [ibelick/skills](https://github.com/ibelick/skills).
 
 ## CLI
 

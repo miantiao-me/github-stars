@@ -1,6 +1,6 @@
 ---
 project: mastra
-stars: 29878
+stars: 30026
 description: |-
     Mastra is the modern TypeScript framework for AI-powered applications and agents.
 url: https://github.com/mastra-ai/mastra
@@ -52,7 +52,7 @@ npm create mastra@latest
 
 Follow the [Installation guide](https://mastra.ai/docs) for step-by-step setup with the CLI or a manual install.
 
-If you're new to AI agents, check out our [templates](https://mastra.ai/docs/getting-started/templates), [course](https://mastra.ai/course), and [YouTube videos](https://youtube.com/@mastra-ai) to start building with Mastra today.
+If you're new to AI agents, check out our [templates](https://mastra.ai/docs/getting-started/templates) and [YouTube videos](https://youtube.com/@mastra-ai) to start building with Mastra today.
 
 <details>
 

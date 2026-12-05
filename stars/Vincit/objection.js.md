@@ -1,6 +1,6 @@
 ---
 project: objection.js
-stars: 7334
+stars: 7331
 description: |-
     An SQL-friendly ORM for Node.js
 url: https://github.com/Vincit/objection.js

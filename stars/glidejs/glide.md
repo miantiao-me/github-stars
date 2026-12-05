@@ -1,6 +1,6 @@
 ---
 project: glide
-stars: 7660
+stars: 7659
 description: |-
     A dependency-free JavaScript ES6 slider and carousel. It’s lightweight, flexible and fast. Designed to slide. No less, no more
 url: https://github.com/glidejs/glide

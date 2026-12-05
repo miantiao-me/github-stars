@@ -1,6 +1,6 @@
 ---
 project: emittery
-stars: 2079
+stars: 2080
 description: |-
     Simple and modern async event emitter
 url: https://github.com/sindresorhus/emittery

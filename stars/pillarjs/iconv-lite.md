@@ -1,6 +1,6 @@
 ---
 project: iconv-lite
-stars: 3190
+stars: 3191
 description: |-
     Convert character encodings in pure javascript.
 url: https://github.com/pillarjs/iconv-lite

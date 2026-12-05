@@ -1,6 +1,6 @@
 ---
 project: clean-code-javascript
-stars: 94683
+stars: 94680
 description: |-
     Clean Code concepts adapted for JavaScript
 url: https://github.com/ryanmcdermott/clean-code-javascript

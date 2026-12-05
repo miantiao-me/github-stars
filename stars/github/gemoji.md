@@ -1,6 +1,6 @@
 ---
 project: gemoji
-stars: 4537
+stars: 4539
 description: |-
     Emoji images and names.
 url: https://github.com/github/gemoji

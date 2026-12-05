@@ -1,6 +1,6 @@
 ---
 project: laf
-stars: 7537
+stars: 7534
 description: |-
     Laf is a vibrant cloud development platform that provides essential tools like cloud functions, databases, and storage solutions. It enables developers to quickly unleash their creativity and bring innovative ideas to life with ease.
 url: https://github.com/labring/laf

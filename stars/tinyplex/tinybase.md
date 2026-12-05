@@ -1,6 +1,6 @@
 ---
 project: tinybase
-stars: 5221
+stars: 5224
 description: |-
     A reactive data store & sync engine.
 url: https://github.com/tinyplex/tinybase

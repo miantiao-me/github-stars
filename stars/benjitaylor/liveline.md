@@ -1,6 +1,6 @@
 ---
 project: liveline
-stars: 1030
+stars: 1037
 description: |-
     Real-time animated line chart for React.
 url: https://github.com/benjitaylor/liveline

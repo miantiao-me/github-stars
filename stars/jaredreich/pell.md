@@ -1,6 +1,6 @@
 ---
 project: pell
-stars: 12040
+stars: 12039
 description: |-
     📝 the simplest and smallest WYSIWYG text editor for web, with no dependencies
 url: https://github.com/jaredreich/pell

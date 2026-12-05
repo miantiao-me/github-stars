@@ -1,6 +1,6 @@
 ---
 project: nhost
-stars: 9399
+stars: 9404
 description: |-
     The Open Source Firebase Alternative with GraphQL.
 url: https://github.com/nhost/nhost

@@ -1,6 +1,6 @@
 ---
 project: tiny-slider
-stars: 5313
+stars: 5312
 description: |-
     Vanilla javascript slider for all purposes.
 url: https://github.com/ganlanyuan/tiny-slider

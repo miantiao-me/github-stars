@@ -1,6 +1,6 @@
 ---
 project: openDAW
-stars: 2489
+stars: 2516
 description: |-
     openDAW is a next-generation web-based Digital Audio Workstation (DAW)
 url: https://github.com/andremichelle/openDAW
@@ -62,6 +62,9 @@ every contributor must **understand every line of code they submit**. If you use
 in [`/plans`](https://github.com/andremichelle/openDAW/tree/main/plans). Keep pull requests small and focused. Large
 PRs will not be reviewed. Split big contributions into smaller commits that add requirements gradually and maintain
 operations of the app.
+
+Pull requests are reviewed against the code style and pull request rules in [`AGENTS.md`](AGENTS.md). Point your AI
+tools at it and check every new or touched file against it before opening a pull request.
 
 If you are interested in helping, here are areas where we need support:
 

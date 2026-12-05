@@ -112,7 +112,7 @@ Click the menu bar icon and select the outputs you want to use. Select more than
 
 Tutti Remote is free to download on iPhone; controlling your Mac requires Tutti Pro on the Mac.
 
-**Black Friday launch price: US$8.99 one-time, including tax, through November 30 (Pacific time).** The regular price is US$19.99 from December 1. Includes a 7-day Pro trial, one active Mac per license, and a 14-day refund policy. When the trial ends, free features keep working. [Compare plans and get Pro](https://tutti.barrybarrywu.com/#pricing).
+**US$19.99 for one Pro license or US$34.99 for two independent licenses. One-time purchase, tax included.** Includes a 7-day Pro trial, one active Mac per license, and a 14-day refund policy. When the trial ends, free features keep working. [Compare plans and get Pro](https://tutti.barrybarrywu.com/#pricing).
 
 ## Control from anywhere
 

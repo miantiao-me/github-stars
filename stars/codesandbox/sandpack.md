@@ -1,6 +1,6 @@
 ---
 project: sandpack
-stars: 6271
+stars: 6274
 description: |-
     A component toolkit for creating live-running code editing experiences, using the power of CodeSandbox.
 url: https://github.com/codesandbox/sandpack

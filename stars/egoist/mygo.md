@@ -1,6 +1,6 @@
 ---
 project: mygo
-stars: 7108
+stars: 7574
 description: |-
     Develop desktop apps with native UI or web frontend in Go
 url: https://github.com/egoist/mygo

@@ -1,6 +1,6 @@
 ---
 project: icons
-stars: 1005
+stars: 1010
 description: |-
     Collection of icons and logos maintained by selfh.st
 url: https://github.com/selfhst/icons

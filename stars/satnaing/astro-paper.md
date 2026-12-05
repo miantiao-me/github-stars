@@ -1,6 +1,6 @@
 ---
 project: astro-paper
-stars: 5234
+stars: 5245
 description: |-
     A minimal, accessible and SEO-friendly Astro blog theme.
 url: https://github.com/satnaing/astro-paper

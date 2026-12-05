@@ -1,6 +1,6 @@
 ---
 project: cusdis
-stars: 2772
+stars: 2773
 description: |-
     lightweight, privacy-friendly alternative to Disqus.
 url: https://github.com/djyde/cusdis

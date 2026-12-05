@@ -1,6 +1,6 @@
 ---
 project: jotai
-stars: 21366
+stars: 21429
 description: |-
     👻 Primitive and flexible state management for React
 url: https://github.com/pmndrs/jotai

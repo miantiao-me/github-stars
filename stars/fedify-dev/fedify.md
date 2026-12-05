@@ -1,6 +1,6 @@
 ---
 project: fedify
-stars: 1034
+stars: 1038
 description: |-
     ActivityPub server framework in TypeScript
 url: https://github.com/fedify-dev/fedify
@@ -249,7 +249,7 @@ financial contributors:[^2]
 
 ### Backers
 
-Encyclia, Robin Riley, box464, Evan Prodromou, taye, okin, yamanoku, malte, Rafael Goulart, Andy Piper
+Encyclia, Robin Riley, box464, Evan Prodromou, taye, malte, okin, yamanoku, Rafael Goulart, Andy Piper
 
 ### One-time donations
 

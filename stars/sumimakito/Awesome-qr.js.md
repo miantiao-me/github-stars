@@ -1,6 +1,6 @@
 ---
 project: Awesome-qr.js
-stars: 1701
+stars: 1699
 description: |-
     An awesome QR code generator written in JavaScript.
 url: https://github.com/sumimakito/Awesome-qr.js

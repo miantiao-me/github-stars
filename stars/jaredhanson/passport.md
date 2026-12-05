@@ -1,6 +1,6 @@
 ---
 project: passport
-stars: 23515
+stars: 23517
 description: |-
     Simple, unobtrusive authentication for Node.js.
 url: https://github.com/jaredhanson/passport

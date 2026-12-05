@@ -1,8 +1,8 @@
 ---
 project: LibreChat
-stars: 47625
+stars: 47864
 description: |-
-    Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active
+    The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.
 url: https://github.com/LibreChat-AI/LibreChat
 ---
 
@@ -17,7 +17,8 @@ url: https://github.com/LibreChat-AI/LibreChat
 
 <p align="center">
   <strong>English</strong> ·
-  <a href="README.zh.md">中文</a>
+  <a href="README.zh.md">中文</a> ·
+  <a href="README.ru.md">Русский</a>
 </p>
 
 <p align="center">

@@ -1,6 +1,6 @@
 ---
 project: kbar
-stars: 5264
+stars: 5268
 description: |-
     fast, portable, and extensible cmd+k interface for your site
 url: https://github.com/timc1/kbar

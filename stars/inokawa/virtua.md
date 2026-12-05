@@ -1,6 +1,6 @@
 ---
 project: virtua
-stars: 3774
+stars: 3779
 description: |-
     A zero-config, fast and small virtual list, grid and masonry component for React, Vue, Solid, Svelte and Angular.
 url: https://github.com/inokawa/virtua

@@ -1,6 +1,6 @@
 ---
 project: cap
-stars: 8578
+stars: 8628
 description: |-
     The open-source, privacy-friendly CAPTCHA you host yourself. Bots and AI agents out, people in.
 url: https://github.com/tiagozip/cap

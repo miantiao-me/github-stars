@@ -1,6 +1,6 @@
 ---
 project: jszip
-stars: 10405
+stars: 10409
 description: |-
     Create, read and edit .zip files with Javascript
 url: https://github.com/Stuk/jszip

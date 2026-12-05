@@ -1,6 +1,6 @@
 ---
 project: lede
-stars: 31621
+stars: 31627
 description: |-
     Lean's LEDE source
 url: https://github.com/coolsnowwolf/lede

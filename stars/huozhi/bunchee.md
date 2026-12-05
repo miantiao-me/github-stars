@@ -1,6 +1,6 @@
 ---
 project: bunchee
-stars: 1407
+stars: 1406
 description: |-
     Zero config bundler for npm packages
 url: https://github.com/huozhi/bunchee

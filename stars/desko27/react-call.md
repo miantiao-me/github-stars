@@ -1,6 +1,6 @@
 ---
 project: react-call
-stars: 1380
+stars: 1381
 description: |-
     Call & Await React Components
 url: https://github.com/desko27/react-call

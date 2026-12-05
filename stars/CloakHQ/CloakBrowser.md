@@ -1,6 +1,6 @@
 ---
 project: CloakBrowser
-stars: 33162
+stars: 35476
 description: |-
     Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.
 url: https://github.com/CloakHQ/CloakBrowser
@@ -44,7 +44,7 @@ Drop-in Playwright/Puppeteer replacement for Python and JavaScript.<br>
 Same API, same code — just swap the import. <strong>3 lines of code, 30 seconds to unblock.</strong>
 </p>
 
-- **87 source-level C++ patches** — canvas, WebGL, audio, fonts, GPU, screen, WebRTC, network timing, automation signals, CDP input behavior
+- **108 source-level C++ patches** — canvas, WebGL, audio, fonts, GPU, screen, WebRTC, network timing, automation signals, CDP input behavior
 - **`humanize=True`** — human-like mouse curves, keyboard timing, and scroll patterns. One flag, behavioral detection passes
 - **Pro: 0.9 reCAPTCHA v3 score** — human-level, server-verified
 - **Passes Cloudflare Turnstile**, FingerprintJS, BrowserScan — tested against 50+ detection sites
@@ -112,7 +112,7 @@ See [Troubleshooting](#troubleshooting) for site-specific issues (Kasada, Akamai
 pip install cloakbrowser
 ```
 
-**JavaScript / Node.js:**
+**JavaScript / Node.js** (Node.js 22.12+):
 
 ```bash
 # With Playwright
@@ -160,12 +160,12 @@ page.goto("https://example.com")
 
 ---
 
-## Latest: v0.7.3 — 87 source-level stealth patches (Chromium 156.0.8078.47.8)
+## Latest: v0.8.0 — 108 source-level stealth patches (Chromium 158.0.8127.36.1)
 
-- **CloakBrowser Pro Stable** — Chromium `156.0.8078.47.8` on Linux x64 and Linux ARM64, `156.0.8078.47.7` on Windows x64, and `156.0.8078.47.1` on macOS (Apple Silicon and Intel). Set a `license_key` (`licenseKey` in JS) or the `CLOAKBROWSER_LICENSE_KEY` env var and the wrapper fetches the latest Stable build for your platform automatically. See [CloakBrowser Pro](#cloakbrowser-pro)
+- **CloakBrowser Pro Stable** — Chromium `158.0.8127.36.1` on every platform: Linux x64 and Linux ARM64, Windows x64, and macOS (Apple Silicon and Intel). Set a `license_key` (`licenseKey` in JS) or the `CLOAKBROWSER_LICENSE_KEY` env var and the wrapper fetches the latest Stable build for your platform automatically. See [CloakBrowser Pro](#cloakbrowser-pro)
 - **.NET 8 / C# client** — CloakBrowser now ships as a NuGet package (`CloakBrowser`), mirroring the Python and JS wrappers.
-- **Chromium 156 upgrade** — rebased the full patch set onto Chromium 156 on every platform
-- **87 fingerprint patches** — rendering consistency improvements across Linux and Windows, corrected GPU/display/graphics parameters to match stock Chrome profiles
+- **Chromium 158 upgrade** — rebased the full patch set onto Chromium 158 on every platform
+- **108 fingerprint patches** — rendering consistency improvements across Linux and Windows, corrected GPU/display/graphics parameters to match stock Chrome profiles
 - **Windows native GPU passthrough** — real hardware values pass through directly instead of being spoofed, matching real browser behavior
 - **HTTP proxy inline credentials** — new network-layer support for proxies with inline authentication
 - **`extension_paths`** — load Chrome extensions in all launch functions
@@ -196,7 +196,7 @@ CloakBrowser doesn't solve CAPTCHAs — it prevents them from appearing. No CAPT
 
 Anti-bot systems change every week and an older binary quietly degrades. The latest build is the one that keeps passing. **Try it free, then upgrade when you're running for real.**
 
-- **Free, latest build (Chromium 156)** — the newest binary, the exact one that stays [green against live detection](#test-results). Free with your email, one concurrent session. Just launch (the first run asks), run `cloakbrowser login`, or [grab your key](https://cloakbrowser.dev/free), then throw it at your hardest target.
+- **Free, latest build (Chromium 158)** — the newest binary, the exact one that stays [green against live detection](#test-results). Free with your email, one concurrent session. Just launch (the first run asks), run `cloakbrowser login`, or [grab your key](https://cloakbrowser.dev/free), then throw it at your hardest target.
 - **Pro** — when it's part of production scraping, QA, monitoring, or automation: scale to **5, 20, 200, 2,000, or more concurrent sessions**, always first on the newest patches, with hands-on support. Linux, Windows, macOS. **[See plans and pricing →](https://cloakbrowser.dev)**
 
 ```bash
@@ -225,7 +225,7 @@ It's also the fastest way to try the browser without writing any code: download,
 
 ## Test Results
 
-All tests verified against live detection services. Results below are for the latest Pro/current build unless noted. Last tested: Nov 2026 (Chromium 156).
+All tests verified against live detection services. Results below are for the latest Pro/current build unless noted. Last tested: Dec 2026 (Chromium 158).
 
 | Detection Service | Stock Playwright | CloakBrowser | Notes |
 |---|---|---|---|
@@ -294,7 +294,7 @@ CloakBrowser is a thin wrapper (Python + JavaScript) around a custom-built Chrom
 3. **Every launch** → Playwright or Puppeteer starts with our binary + stealth args
 4. **You write code** → standard Playwright/Puppeteer API, nothing new to learn
 
-The binary includes 87 source-level patches covering canvas, WebGL, audio, fonts, GPU, screen properties, WebRTC, network timing, hardware reporting, automation signal removal, and CDP input behavior mimicking.
+The binary includes 108 source-level patches covering canvas, WebGL, audio, fonts, GPU, screen properties, WebRTC, network timing, hardware reporting, automation signal removal, and CDP input behavior mimicking.
 
 These are compiled into the Chromium binary — not injected via JavaScript, not set via flags.
 
@@ -447,7 +447,9 @@ ctx = launch_persistent_context(
 )
 ```
 
-Supports all the same options as `launch_context()`: `proxy`, `user_agent`, `viewport`, `locale`, `timezone`, `color_scheme`, `geoip`, `extension_paths`.
+Supports all the same options as `launch_context()`: `proxy`, `user_agent`, `locale`, `timezone`, `color_scheme`, `geoip`, `extension_paths`.
+
+The window opens maximized and the page follows it. For a custom size pass `args=["--window-size=1280,800"]`.
 
 Async version: `launch_persistent_context_async()`.
 
@@ -479,7 +481,7 @@ from cloakbrowser import binary_info, clear_cache, ensure_binary
 
 # Check binary installation status
 print(binary_info())
-# {'version': '156.0.8078.47.8', 'platform': 'linux-x64', 'installed': True, ...}
+# {'version': '158.0.8127.36.1', 'platform': 'linux-x64', 'installed': True, ...}
 # ('version' is None until a build has been downloaded)
 
 # Force re-download
@@ -710,7 +712,7 @@ Supported by the binary but **not set by default** — pass via `args` to custom
 | `--fingerprint-screen-height` | Screen height (seed-derived when unset) |
 | `--fingerprint-platform-version` | Client Hints platform version |
 | `--fingerprint-timezone` | Timezone (e.g. `America/New_York`) |
-| `--fingerprint-locale` | Locale (e.g. `en-US`), or a language list such as `en-US,el-GR`: English pages while the browser still shows a second language. The list needs 156.0.8078.47.5+ (Linux and Windows Stable) or 158 |
+| `--fingerprint-locale` | Locale (e.g. `en-US`), or a language list such as `en-US,el-GR`: English pages while the browser still shows a second language. |
 | `--fingerprint-storage-quota` | Storage headroom in MB, reported on top of current usage — affects `storage.estimate()`, `storageBuckets`, and legacy webkit APIs. Default 10 GiB, like a regular Chrome profile |
 | `--fingerprint-taskbar-height` | Override taskbar height (binary defaults: Win=48, Mac=95, Linux=0) |
 | `--fingerprint-webrtc-ip` | WebRTC ICE candidate IP replacement. Use `auto` to resolve from proxy exit IP (makes an HTTP call through the proxy), or pass an explicit IP. Auto-injected when `geoip=True` |
@@ -718,12 +720,12 @@ Supported by the binary but **not set by default** — pass via `args` to custom
 | `--fingerprint=off` | Pass-through debug mode — turns spoofing off and presents the machine's **real native fingerprint** (keeps only the baseline any Chrome needs). The binary strips the injected seed *and* `--fingerprint-platform`, so there's no mixed OS profile. Most useful on a genuine Windows machine to check whether an issue is our spoofing or the environment. Accepts `off`/`false`/`0`/`disable`/`disabled`. For a *pure* pass-through don't combine it with `geoip=True` / explicit timezone / locale — those stay applied. |
 | `--fingerprint-allow-3p-cookies` | Re-enable third-party cookies for embedded flows that need them (reCAPTCHA v3, SSO, some payment challenges). Off by default; turn on only where a login/payment/embedded challenge loads but never finishes. |
 | `--fingerprint-sapi-voices=false` | Opt out of the Windows speech-voice tables when spoofing Windows. On by default (the voice set matches a real Chrome install); turn off only if a target reacts badly to the Windows voice list. |
-| `--fingerprint-max-touch-points=<N>` | Report a touch screen with `N` touch points, like a Windows touch laptop. Default `0` (no touch). 156+ |
-| `--fingerprint-search-engine=google\|bing\|duckduckgo\|none` | Default search engine when you use the browser directly. Default `google`; you can also pass your own search URL. 155.0.8059.39.2+ on Linux, 156+ on all platforms |
+| `--fingerprint-max-touch-points=<N>` | Report a touch screen with `N` touch points, like a Windows touch laptop. Default `0` (no touch). |
+| `--fingerprint-search-engine=google\|bing\|duckduckgo\|none` | Default search engine when you use the browser directly. Default `google`; you can also pass your own search URL. |
 | `--license-route=auto\|direct\|proxy` | How the Pro license and session calls leave the browser. `auto` (default): direct to cloakbrowser.dev first, and one retry through your `--proxy-server` if direct can't reach it. `direct`: never through the proxy. `proxy`: only through the proxy (needs `--proxy-server`). |
 | `--license-through-proxy` | Older spelling of `--license-route=proxy`: route the Pro license/session calls through your `--proxy-server` instead of direct to cloakbrowser.dev. Still works; prefer `--license-route=proxy`. |
 | `--fingerprint-transparent-proxy` | A stronger way of connecting through your `--proxy-server`, for sites and providers that block every proxy you try. Off by default; enable it alongside `--proxy-server`. |
-| `--fingerprint-transparent-proxy-dns=<url>\|local` | **Linux and Windows.** DNS for `--fingerprint-transparent-proxy` mode. By default sites are resolved with Cloudflare's DNS over HTTPS, sent through your proxy. Pass your own DNS over HTTPS address, or `local` to resolve on your own machine as before. |
+| `--fingerprint-transparent-proxy-dns=<url>\|local` | DNS for `--fingerprint-transparent-proxy` mode. By default sites are resolved with Cloudflare's DNS over HTTPS, sent through your proxy. Pass your own DNS over HTTPS address, or `local` to resolve on your own machine as before. |
 | `--fingerprint-portable-cookies` | Encrypt cookies with a machine-independent key so a copied profile keeps its logins across machines. Turn it on from the first launch — it changes how cookies are written, so a cookie is only portable if this was set when it was saved. |
 | `--enable-blink-features=FakeShadowRoot` | Access closed shadow DOM elements |
 
@@ -860,11 +862,11 @@ browser = await launch_async(args=["--remote-debugging-port=9242"])
 
 | Platform | Binary | Status |
 |---|---|---|
-| Linux x86_64 | Chromium 156 (87 patches) | ✅ |
-| Linux arm64 (RPi, Graviton) | Chromium 156 (87 patches) | ✅ |
-| macOS arm64 (Apple Silicon) | Chromium 156 (87 patches) | ✅ |
-| macOS x86_64 (Intel) | Chromium 156 (87 patches) | ✅ |
-| Windows x86_64 | Chromium 156 (87 patches) | ✅ |
+| Linux x86_64 | Chromium 158 (108 patches) | ✅ |
+| Linux arm64 (RPi, Graviton) | Chromium 158 (108 patches) | ✅ |
+| macOS arm64 (Apple Silicon) | Chromium 158 (108 patches) | ✅ |
+| macOS x86_64 (Intel) | Chromium 158 (108 patches) | ✅ |
+| Windows x86_64 | Chromium 158 (108 patches) | ✅ |
 
 The wrapper auto-downloads the correct binary for your platform. Free and Pro keys get the same build; Pro raises the number of concurrent sessions.
 
@@ -1026,6 +1028,9 @@ b3 = pw.chromium.connect_over_cdp(
     "http://localhost:9222?fingerprint=33333"
     "&proxy=http://proxy:8080&geoip=true"
 )
+
+# No proxy: geoip=true uses the machine's own public IP
+b4 = pw.chromium.connect_over_cdp("http://localhost:9222?fingerprint=44444&geoip=true")
 ```
 
 Supported query params: `fingerprint`, `timezone`, `locale`, `platform`, `platform-version`, `gpu-vendor`, `hardware-concurrency`, `device-memory`, `screen-width`, `screen-height`, `proxy`, `geoip`. Same seed reuses the same process (first connection's params win). No seed = shared default process (backward compatible).
@@ -1268,6 +1273,40 @@ playwright install-deps chromium
 
 ---
 
+### License check fails behind a proxy (exit code 78)
+
+"Couldn't verify your license" (exit code 78) means the browser's own license check didn't reach cloakbrowser.dev. The browser makes this check itself on every launch, separately from the Python/Node calls that validate your key and download the binary, so those can work while the launch still fails. It typically happens on networks without direct internet access: corporate proxies, CI runners, sandboxed VMs.
+
+1. **Pass the proxy to the launcher.** The license check uses the proxy from `launch(proxy=...)`. It doesn't use the `HTTP_PROXY` / `HTTPS_PROXY` / `NO_PROXY` environment variables.
+2. **If something intercepts TLS on direct connections, add `--license-route=proxy`.** By default the check tries a direct connection first and retries through your proxy when the direct one can't connect. A certificate error on the direct connection ends the check instead of retrying, so a network that intercepts direct TLS needs the proxy route forced:
+
+```python
+from cloakbrowser import launch_persistent_context
+
+ctx = launch_persistent_context(
+    "./profile-1",
+    headless=False,
+    proxy="http://user:pass@proxy-host:3128",
+    geoip=True,
+    humanize=True, human_preset="careful",
+    args=["--fingerprint-allow-3p-cookies", "--license-route=proxy"],
+)
+```
+
+3. **If your proxy re-signs TLS with its own CA, trust that CA in Chromium's certificate database.** On Linux, Chromium doesn't read the system bundle (`/etc/ssl/certs`) that curl and Python use. It reads the NSS database in `~/.pki/nssdb`, so curl can work through the proxy while the browser rejects the certificate. Add the CA once, as the user that runs the browser (`certutil` comes from `libnss3-tools` on Debian/Ubuntu):
+
+```bash
+mkdir -p ~/.pki/nssdb
+certutil -d sql:$HOME/.pki/nssdb -N --empty-password   # only if ~/.pki/nssdb has no cert9.db yet
+certutil -d sql:$HOME/.pki/nssdb -A -t C,, -n proxy-ca -i /path/to/proxy-ca.pem
+```
+
+4. **Proxy credentials are sent after a `407` challenge.** Like regular Chrome, the browser sends the proxy username and password only when the proxy answers `407 Proxy Authentication Required`. If the proxy refuses the connection with another status (for example `403`), the credentials are never sent and the launch fails. curl sends credentials up front, so curl working through the proxy doesn't prove the browser will.
+
+`cloakbrowser info` shows "Launch: ✓" when the binary runs (`--version`). That check doesn't contact the license server or use your proxy.
+
+---
+
 ### Sites challenge every visit
 
 `launch()` starts with an empty profile each time, so every visit looks like a new visitor. Use `launch_persistent_context()` so cookies and storage carry over and you come back as a returning visitor:
@@ -1385,7 +1424,7 @@ The wrapper automatically verifies every binary download against a pinned Ed2551
 ```bash
 # Verify GPG signature (binary release tag)
 gpg --keyserver keyserver.ubuntu.com --recv-keys C60C0DDC9D0DE2DD
-git verify-tag chromium-v156.0.8078.47.8-pro
+git verify-tag chromium-v158.0.8127.36.1-pro
 
 # Verify GitHub binary attestation (Sigstore)
 gh attestation verify cloakbrowser-linux-x64.tar.gz --repo CloakHQ/cloakbrowser
@@ -1434,7 +1473,9 @@ Issues and PRs welcome. If something isn't working, [open an issue](https://gith
 - [@pujitha24](https://github.com/pujitha24) — cloakserve WebSocket heartbeat for vanished clients
 - [@w21180239](https://github.com/w21180239) — Playwright-compatible `context.close(reason=...)`
 - [@alkaz-nodemaven](https://github.com/alkaz-nodemaven) — GeoIP private proxy address fix
-- [@mvanhorn](https://github.com/mvanhorn) — Python `build_launch_options()` for your own Playwright instance
+- [@mvanhorn](https://github.com/mvanhorn) — Python `build_launch_options()` for your own Playwright instance, cloakserve headed mode fix
+- [@adityaanikam](https://github.com/adityaanikam) — cloakserve GeoIP without a proxy
+- [@mertkayacs](https://github.com/mertkayacs) — `clear-cache` keeps the saved license key, raw `%` in proxy credentials for GeoIP
 
 ## Star History
 

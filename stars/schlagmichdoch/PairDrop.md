@@ -1,6 +1,6 @@
 ---
 project: PairDrop
-stars: 11916
+stars: 11978
 description: |-
     PairDrop: Transfer Files Cross-Platform. No Setup, No Signup.
 url: https://github.com/schlagmichdoch/PairDrop

@@ -1,6 +1,6 @@
 ---
 project: lusca
-stars: 1772
+stars: 1771
 description: |-
     Application security for express apps.
 url: https://github.com/krakenjs/lusca

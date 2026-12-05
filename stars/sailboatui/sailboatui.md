@@ -1,6 +1,6 @@
 ---
 project: sailboatui
-stars: 1348
+stars: 1347
 description: |-
     Sailboat UI is a modern UI component library for Tailwind CSS 
 url: https://github.com/sailboatui/sailboatui

@@ -1,6 +1,6 @@
 ---
 project: yournextstore
-stars: 5550
+stars: 5555
 description: |-
     AI-Native Open-Source Next.js commerce. Powered by Stripe. Ultra fast with typesafe Commerce SDK. Built for AI development (Claude, Codex,   Cursor).
 url: https://github.com/yournextstore/yournextstore

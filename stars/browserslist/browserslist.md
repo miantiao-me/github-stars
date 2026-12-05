@@ -1,6 +1,6 @@
 ---
 project: browserslist
-stars: 13590
+stars: 13593
 description: |-
     🦔 Share target browsers between different front-end tools, like Autoprefixer, Stylelint and babel-preset-env
 url: https://github.com/browserslist/browserslist

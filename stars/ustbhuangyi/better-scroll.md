@@ -1,6 +1,6 @@
 ---
 project: better-scroll
-stars: 16424
+stars: 16420
 description: |-
     :scroll: inspired by iscroll, and it supports more features and has a better scroll perfermance
 url: https://github.com/ustbhuangyi/better-scroll

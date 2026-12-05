@@ -1,6 +1,6 @@
 ---
 project: alan-sdk-web
-stars: 2423
+stars: 2421
 description: |-
     The Self-Coding System for Your App — Alan AI SDK for Web
 url: https://github.com/alan-ai/alan-sdk-web

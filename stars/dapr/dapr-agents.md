@@ -1,6 +1,6 @@
 ---
 project: dapr-agents
-stars: 780
+stars: 783
 description: |-
     Build durable, autonomous, resilient and observable AI agents with built-in workflow orchestration, security, statefulness and telemetry.
 url: https://github.com/dapr/dapr-agents

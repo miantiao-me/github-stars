@@ -1,6 +1,6 @@
 ---
 project: angular.js
-stars: 58415
+stars: 58404
 description: |-
     AngularJS - HTML enhanced for web apps!
 url: https://github.com/angular/angular.js

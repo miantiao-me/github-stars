@@ -1,6 +1,6 @@
 ---
 project: liquid-dom
-stars: 2612
+stars: 2617
 description: |-
     Liquid Glass for the Web
 url: https://github.com/AndrewPrifer/liquid-dom

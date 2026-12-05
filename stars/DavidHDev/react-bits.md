@@ -1,6 +1,6 @@
 ---
 project: react-bits
-stars: 52886
+stars: 53548
 description: |-
     The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.
 url: https://github.com/DavidHDev/react-bits

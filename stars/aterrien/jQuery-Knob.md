@@ -1,6 +1,6 @@
 ---
 project: jQuery-Knob
-stars: 4986
+stars: 4985
 description: |-
     Nice, downward compatible, touchable, jQuery dial
 url: https://github.com/aterrien/jQuery-Knob

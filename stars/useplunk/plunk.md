@@ -1,6 +1,6 @@
 ---
 project: plunk
-stars: 5643
+stars: 5653
 description: |-
     The Open-Source Email Platform
 url: https://github.com/useplunk/plunk

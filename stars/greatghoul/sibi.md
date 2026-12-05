@@ -1,6 +1,6 @@
 ---
 project: sibi
-stars: 1295
+stars: 1296
 description: |-
     V2EX 撕逼大战
 url: https://github.com/greatghoul/sibi

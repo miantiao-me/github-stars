@@ -1,6 +1,6 @@
 ---
 project: mdb-ui-kit
-stars: 24232
+stars: 24228
 description: |-
     Bootstrap 5 & Material Design UI KIT
 url: https://github.com/mdbootstrap/mdb-ui-kit

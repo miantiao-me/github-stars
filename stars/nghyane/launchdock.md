@@ -1,6 +1,6 @@
 ---
 project: launchdock
-stars: 321
+stars: 320
 description: |-
     Use Claude and GPT through one local gateway with OpenAI-compatible and Claude-native APIs.
 url: https://github.com/nghyane/launchdock

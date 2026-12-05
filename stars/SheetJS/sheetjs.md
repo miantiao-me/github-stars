@@ -1,6 +1,6 @@
 ---
 project: sheetjs
-stars: 36336
+stars: 36331
 description: |-
     📗 SheetJS Spreadsheet Data Toolkit -- New home https://git.sheetjs.com/SheetJS/sheetjs
 url: https://github.com/SheetJS/sheetjs

@@ -1,6 +1,6 @@
 ---
 project: lulu
-stars: 2802
+stars: 2800
 description: |-
     跨端跨框架的原生 UI 组件库，即插即用
 url: https://github.com/yued-fe/lulu

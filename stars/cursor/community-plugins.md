@@ -6,11 +6,11 @@ description: |-
 url: https://github.com/cursor/community-plugins
 ---
 
-# Cursor Directory
+# Grok Build Directory
 
-The directory of plugins from the Cursor community.
+The directory of plugins from the Grok Build community.
 
-**[cursor.directory](https://cursor.directory)**
+**[grok-build.directory](https://grok-build.directory)**
 
 ---
 
@@ -83,8 +83,8 @@ All content is submitted through the website — no pull requests needed for dat
 
 ### Submit a Plugin
 
-1. Go to [cursor.directory/plugins/new](https://cursor.directory/plugins/new)
-2. Sign in with GitHub or Google
+1. Go to [grok-build.directory/plugins/new](https://grok-build.directory/plugins/new)
+2. Sign in with X, GitHub or Google
 3. Paste a GitHub repo URL — we auto-detect components following the [Open Plugins](https://open-plugins.com) standard
 4. Click **Submit**
 
@@ -157,7 +157,7 @@ Admins can moderate Community Plugins from Cursor through the MCP server at
 | `unpublish_plugin`, `block_plugin` | Hide a plugin, or hide and permanently block it (with a reason) |
 | `rescan_plugin` | Queue a new security scan (refused while one is in progress) |
 | `set_plugin_verified`, `dismiss_verification_request` | Manage the verified badge |
-| `sync_marketplace_plugins` | Refresh official plugins from the Cursor Marketplace (all or one plugin) |
+| `sync_marketplace_plugins` | Refresh official plugins from the Grok Build Marketplace (all or one plugin) |
 
 Deleting plugins stays in the web admin. Write tools are rate-limited per admin
 (`mcp-moderation` Vercel Firewall rule), and every change from the web admin or
@@ -173,7 +173,10 @@ needs a redeploy. Fill in one of:
 - `user_id`: an existing account (`auth.users.id`).
 - `email`: someone who hasn't signed in yet, or any of their accounts. It only
   matches a Google or GitHub sign-in whose provider verified that address; an
-  email typed into an email/password signup never counts.
+  email typed into an email/password signup never counts, and neither does
+  one that only X vouches for. Someone added by email who signs in with X
+  becomes an admin once they have also signed in with Google or GitHub on the
+  same account.
 
 ```sql
 -- By email, works before they sign in with Google or GitHub
@@ -240,7 +243,7 @@ delete from public.admins where email = 'jane@cursor.com';
    {
      "mcpServers": {
        "community-plugins": {
-         "url": "https://cursor.directory/api/mcp",
+         "url": "https://grok-build.directory/api/mcp",
          "auth": {
            "CLIENT_ID": "12bb4179-e29a-4f99-a718-335ef4d0edb2",
            "scopes": ["email"]

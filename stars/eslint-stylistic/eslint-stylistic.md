@@ -1,6 +1,6 @@
 ---
 project: eslint-stylistic
-stars: 2012
+stars: 2014
 description: |-
     Monorepo for ESLint Stylistic plugins and configs
 url: https://github.com/eslint-stylistic/eslint-stylistic

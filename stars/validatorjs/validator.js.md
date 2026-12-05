@@ -1,6 +1,6 @@
 ---
 project: validator.js
-stars: 23735
+stars: 23730
 description: |-
     String validation
 url: https://github.com/validatorjs/validator.js

@@ -1,6 +1,6 @@
 ---
 project: fetch
-stars: 25806
+stars: 25804
 description: |-
     A window.fetch JavaScript polyfill.
 url: https://github.com/JakeChampion/fetch

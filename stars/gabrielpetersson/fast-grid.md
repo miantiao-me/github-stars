@@ -1,6 +1,6 @@
 ---
 project: fast-grid
-stars: 2297
+stars: 2298
 description: |-
     World's most performant DOM-based web table. Try it! fast-grid.vercel.app/
 url: https://github.com/gabrielpetersson/fast-grid

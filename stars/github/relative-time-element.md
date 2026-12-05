@@ -1,6 +1,6 @@
 ---
 project: relative-time-element
-stars: 4068
+stars: 4071
 description: |-
     Web component extensions to the standard <time> element.
 url: https://github.com/github/relative-time-element

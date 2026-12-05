@@ -1,12 +1,17 @@
 ---
 project: maily.to
-stars: 4013
+stars: 4040
 description: |-
     Craft beautiful emails effortlessly with Maily, the powerful email editor that ensures impeccable communication across all major clients.
 url: https://github.com/arikchakma/maily.to
 ---
 
-<h1 align="center"><img height="150" src="https://maily.to/brand/icon.svg" /><br> maily.to</h1>
+[![Inboxjot, email for builders and their agents](_static/inboxjot.png)](https://inboxjot.com)
+
+<br />
+<br />
+
+<h1 align="center"><img height="150" src="_static/icon.svg" /><br> maily.to</h1>
 
 <p align="center">
   <a href="https://github.com/arikchakma/maily.to/blob/main/license">

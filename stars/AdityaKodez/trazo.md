@@ -1,6 +1,6 @@
 ---
 project: trazo
-stars: 166
+stars: 196
 description: |-
     Hand-drawn crayon sticker SVGs for React and the web.
 url: https://github.com/AdityaKodez/trazo

@@ -1,6 +1,6 @@
 ---
 project: homebrew-apple
-stars: 2277
+stars: 2278
 description: |-
     null
 url: https://github.com/apple/homebrew-apple

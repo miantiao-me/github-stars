@@ -1,6 +1,6 @@
 ---
 project: One-Handed-Keyboard
-stars: 1427
+stars: 1429
 description: |-
     null
 url: https://github.com/htx-studio/One-Handed-Keyboard

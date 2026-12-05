@@ -1,6 +1,6 @@
 ---
 project: keeweb
-stars: 13044
+stars: 13051
 description: |-
     Free cross-platform password manager compatible with KeePass
 url: https://github.com/keeweb/keeweb

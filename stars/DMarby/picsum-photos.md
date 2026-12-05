@@ -1,6 +1,6 @@
 ---
 project: picsum-photos
-stars: 2499
+stars: 2503
 description: |-
     Lorem Ipsum... but for photos.
 url: https://github.com/DMarby/picsum-photos

@@ -1,6 +1,6 @@
 ---
 project: indie-hacker-tools
-stars: 7986
+stars: 7985
 description: |-
     收录独立开发者出海技术栈和工具
 url: https://github.com/weijunext/indie-hacker-tools

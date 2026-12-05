@@ -1,6 +1,6 @@
 ---
 project: markdown-js
-stars: 7657
+stars: 7655
 description: |-
     A Markdown parser for javascript
 url: https://github.com/evilstreak/markdown-js

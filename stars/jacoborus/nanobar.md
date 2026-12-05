@@ -1,6 +1,6 @@
 ---
 project: nanobar
-stars: 2803
+stars: 2801
 description: |-
     Very lightweight progress bars. No jQuery
 url: https://github.com/jacoborus/nanobar

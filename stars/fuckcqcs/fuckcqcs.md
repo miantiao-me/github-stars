@@ -1,6 +1,6 @@
 ---
 project: fuckcqcs
-stars: 4286
+stars: 4283
 description: |-
     14小时
 url: https://github.com/fuckcqcs/fuckcqcs

@@ -1,6 +1,6 @@
 ---
 project: oar
-stars: 802
+stars: 829
 description: |-
     oar (Open Agent Runtime): programming interface for all agent harnesses
 url: https://github.com/botiverse/oar

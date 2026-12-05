@@ -1,6 +1,6 @@
 ---
 project: hugo-blog-awesome
-stars: 812
+stars: 815
 description: |-
     Fast, minimal blog with dark mode support.
 url: https://github.com/hugo-sid/hugo-blog-awesome

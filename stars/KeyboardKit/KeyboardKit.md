@@ -30,6 +30,7 @@ KeyboardKit lets you create amazing [custom keyboard extensions][About] with a f
 KeyboardKit extends Apple's limited keyboard APIs with more capabilities. It can be extended with [KeyboardKit Pro][Pro], which unlocks localized keyboards, autocomplete, an emoji keyboard, AI support, themes, and much more.
 
 
+
 ## Installation
 
 KeyboardKit can be installed with the Swift Package Manager:
@@ -39,6 +40,13 @@ https://github.com/KeyboardKit/KeyboardKit.git
 ```
 
 Since KeyboardKit is a binary framework, it must only linked to the main app target. All other targets will be able to use it without linking.
+
+
+
+## Android
+
+KeyboardKit is also available for [Android][Android].
+
 
 
 ## Getting Started
@@ -134,26 +142,9 @@ For more information, see the [getting started guide][Getting-Started] and [esse
 
 
 
-## Localization
-
-KeyboardKit supports [75 locales][Localization]:
-
-🇺🇸 🇦🇱 🇦🇪 🇦🇲 🇦🇿 🇧🇾 🇧🇩 🇧🇬 🇦🇩 🏳️ <br />
-🏳️ 🇭🇷 🇨🇿 🇩🇰 🇳🇱 🇧🇪 🇦🇺 🇨🇦 🇬🇧 🇺🇸 <br />
-🇪🇪 🇫🇴 🇵🇭 🇫🇮 🇫🇷 🇨🇦 🇧🇪 🇨🇭 🇬🇪 🇩🇪 <br />
-🇦🇹 🇨🇭 🇬🇷 🇺🇸 🇮🇱 🇭🇺 🇮🇸 🏳️ 🇮🇩 🇮🇪 <br />
-🇮🇹 🇰🇿 🇹🇯 🇹🇯 🇹🇯 🇱🇻 🇱🇹 🇲🇰 🇲🇾 🇲🇹 <br />
-🇲🇳 🏳️ 🇳🇴 🇳🇴 🇮🇷 🇵🇱 🇵🇹 🇧🇷 🇷🇴 🇷🇺 <br />
-🇷🇸 🇷🇸 🇹🇯 🇸🇰 🇸🇮 🇪🇸 🇦🇷 🇲🇽 🇸🇪 🇰🇪 <br />
-🇹🇷 🇺🇦 🇺🇿 🇻🇳 🏴󠁧󠁢󠁷󠁬󠁳󠁿 <br />
-
-[KeyboardKit Pro][Pro] unlocks localized keyboards, layouts, callouts and behaviors for all supported locales.
-
-
-
 ## Features
 
-KeyboardKit provides a free, open-source keyboard engine. [KeyboardKit Pro][Pro] unlocks more powerful pro features.
+KeyboardKit has a free keyboard engine, while [KeyboardKit Pro][Pro] unlocks [110+ locales][Localization] and more powerful features:
 
 * 🌱 [Essentials][Essentials] - Essential utilities, models, services & views.
 * ⌨️ [Essentials - KeyboardView][Essentials-KeyboardView] - Render a native-looking, fully customizable keyboard.
@@ -203,15 +194,9 @@ The [KeyboardKit app][KeyboardKit-App] on the App Store lets you download and tr
 
 
 
-## Support This Project
-
-KeyboardKit is free to use, but you can support us by becoming a [GitHub Sponsor][Sponsors], upgrading to [KeyboardKit Pro][Pro] or [get in touch][Email] for freelance work, paid support etc.
-
-
-
 ## Contact
 
-Feel free to reach out if you have questions or if you want to contribute in any way:
+Feel free to reach out if you have questions, and follow our blog and social media accounts for the latest news:
 
 * Website: [keyboardkit.com][Website]
 * E-mail: [info@keyboardkit.com][Email]
@@ -230,9 +215,9 @@ KeyboardKit is closed-source. See the [LICENSE][License] file for more info.
 [Website]: https://keyboardkit.com
 [Bluesky]: https://bsky.app/profile/keyboardkit.bsky.social
 [Mastodon]: https://techhub.social/@keyboardkit
-[Sponsors]: https://github.com/sponsors/danielsaidi
 
 [About]: https://keyboardkit.com/about
+[Android]: https://github.com/keyboardkit/keyboardkit-android
 [KeyboardKit-App]: https://keyboardkit.com/app
 
 [Pro]: https://keyboardkit.com/pro

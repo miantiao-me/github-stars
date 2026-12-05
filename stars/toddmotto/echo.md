@@ -1,6 +1,6 @@
 ---
 project: echo
-stars: 3689
+stars: 3688
 description: |-
     Lazy-loading images with data-* attributes
 url: https://github.com/toddmotto/echo

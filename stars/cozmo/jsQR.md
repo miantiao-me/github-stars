@@ -1,6 +1,6 @@
 ---
 project: jsQR
-stars: 4049
+stars: 4052
 description: |-
     A pure javascript QR code reading library. This library takes in raw images and will locate, extract and parse any QR code found within.
 url: https://github.com/cozmo/jsQR

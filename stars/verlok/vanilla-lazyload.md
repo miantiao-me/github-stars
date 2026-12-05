@@ -1,6 +1,6 @@
 ---
 project: vanilla-lazyload
-stars: 7849
+stars: 7846
 description: |-
     LazyLoad is a lightweight, flexible script that speeds up your website by deferring the loading of your below-the-fold images, backgrounds, videos, iframes and scripts to when they will enter the viewport. Written in plain "vanilla" JavaScript, it leverages IntersectionObserver, supports responsive images and enables native lazy loading.
 url: https://github.com/verlok/vanilla-lazyload
@@ -13,7 +13,7 @@ LazyLoad is a lightweight (2.4 kB) and flexible script that **speeds up your web
 [![](https://data.jsdelivr.com/v1/package/npm/vanilla-lazyload/badge)](https://www.jsdelivr.com/package/npm/vanilla-lazyload)
 [![](https://github.com/verlok/vanilla-lazyload/actions/workflows/ci.yml/badge.svg)](https://github.com/verlok/vanilla-lazyload/actions/workflows/ci.yml)
 
-➡️ Jump to: [👨‍💻 Getting started - HTML](#-getting-started---html) - [👩‍💻 Getting started - Script](#-getting-started---script) - [🥧 Recipes](#-recipes) - [📺 Demos](#-demos) - [😋 Tips & tricks](#-tips--tricks) - [🔌 API](#-api) - [😯 All features compared](#-all-features-compared)
+➡️ Jump to: [👨‍💻 Getting started - HTML](#-getting-started---html) - [👩‍💻 Getting started - Script](#-getting-started---script) - [✅ Best practices](#-best-practices) - [🥧 Recipes](#-recipes) - [📺 Demos](#-demos) - [🔌 API](#-api) - [😯 All features compared](#-all-features-compared)
 
 ---
 
@@ -89,7 +89,7 @@ To have a low quality placeholder, add the `src` attribute pointing to a very sm
 
 ### Lazy background image
 
-⚠ **IMPORTANT NOTE**: To display content images on your pages, always use the `img` tag. This would benefit the SEO and the accessibility of your website. To understand if your images are content or background, ask yourself: "would my website user like to see those images when printing out the page?". If the answer is "yes", then your images are content images and you should avoid using background images to display them.
+⚠ **IMPORTANT NOTE**: Reserve background images for purely decorative graphics — always use `<img>` (or `<picture>`) for content images. See [Use `img` for content images and backgrounds for decorative ones](#use-img-for-content-images-and-backgrounds-for-decorative-ones) in Best practices.
 
 #### Single background image:
 
@@ -176,309 +176,7 @@ Please note that the video poster can be lazily loaded too.
 <iframe class="lazy" data-src="lazyFrame.html"></iframe>
 ```
 
----
-
-**Love this project? 😍 [Buy me a coffee!](https://ko-fi.com/verlok)**
-
----
-
-## 👩‍💻 Getting started - Script
-
-The latest, recommended version of LazyLoad is **19.1.3**.
-Note that if you need to support Internet Explorer 11, you need to use version 17.9.0 or below.
-
-Quickly understand how to upgrade from a previous version reading the [practical upgrade guide](UPGRADE.md).
-
-### The simple, easiest way
-
-The easiest way to use LazyLoad is to include the script from a CDN.
-
-```html
-<script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.min.js"></script>
-```
-
-OR, if you prefer to import it as an ES module:
-
-```html
-<script type="module">
-  import LazyLoad from "https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.0.3/+esm";
-</script>
-```
-
-Then, in your javascript code:
-
-```js
-var lazyLoadInstance = new LazyLoad({
-  // Your custom settings go here
-});
-```
-
-To be sure that DOM for your lazy content is ready when you instantiate LazyLoad, **place the script tag right before the closing `</body>` tag**.
-
-If more DOM arrives later, e.g. via an AJAX call, you'll need to call `lazyLoadInstance.update();` to make LazyLoad check the DOM again.
-
-```js
-lazyLoadInstance.update();
-```
-
-### Using an `async` script
-
-If you prefer, it's possible to include LazyLoad's script using `async` script and initialize it as soon as it's loaded.
-
-To do so, **you must define the options before including the script**. You can pass:
-
-- `{}` an object to get a single instance of LazyLoad
-- `[{}, {}]` an array of objects to get multiple instances of LazyLoad, each one with different options.
-
-```html
-<script>
-  // Set the options globally
-  // to make LazyLoad self-initialize
-  window.lazyLoadOptions = {
-    // Your custom settings go here
-  };
-</script>
-```
-
-Then include the script.
-
-```html
-<script
-  async
-  src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.min.js"
-></script>
-```
-
-**Possibly place the script tag right before the closing `</body>` tag**. If you can't do that, LazyLoad could be executed before the browser has loaded all the DOM, and you'll need to call its `update()` method to make it check the DOM again.
-
-### Using an `async` script + getting the instance reference
-
-Same as above, but you must put the `addEventListener` code shown below before including the `async` script.
-
-```html
-<script>
-  // Set the options globally
-  // to make LazyLoad self-initialize
-  window.lazyLoadOptions = {
-    // Your custom settings go here
-  };
-  // Listen to the initialization event
-  // and get the instance of LazyLoad
-  window.addEventListener(
-    "LazyLoad::Initialized",
-    function (event) {
-      window.lazyLoadInstance = event.detail.instance;
-    },
-    false
-  );
-</script>
-```
-
-Then include the script.
-
-```html
-<script
-  async
-  src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.min.js"
-></script>
-```
-
-Now you'll be able to call its methods, like:
-
-```js
-lazyLoadInstance.update();
-```
-
-[DEMO](https://verlok.github.io/vanilla-lazyload/demos/async.html) - [SOURCE](https://github.com/verlok/vanilla-lazyload/blob/master/demos/async.html) &larr; for a single LazyLoad instance
-
-[DEMO](https://verlok.github.io/vanilla-lazyload/demos/async_multiple.html) - [SOURCE](https://github.com/verlok/vanilla-lazyload/blob/master/demos/async_multiple.html) &larr; for multiple LazyLoad instances
-
-### Local install
-
-If you prefer to install LazyLoad locally in your project, you can!
-
-#### Using npm
-
-```
-npm install vanilla-lazyload
-```
-
-#### Using bower
-
-```
-bower install vanilla-lazyload
-```
-
-#### Manual download
-
-Download one the latest [releases](https://github.com/verlok/vanilla-lazyload/releases/). The files you need are inside the `dist` folder. If you don't know which one to pick, use `lazyload.min.js`, or read [about bundles](#bundles).
-
-### Local usage
-
-Should you install LazyLoad locally, you can import it as ES module like the following:
-
-```js
-import LazyLoad from "vanilla-lazyload";
-```
-
-It's also possible (but unadvised) to use the `require` commonJS syntax.
-
-More information about bundling LazyLoad with WebPack are available on [this specific repo](https://github.com/verlok/lazyload-es2015-webpack-test).
-
-### Usage with React
-
-Take a look at this example of [usage of React with LazyLoad](https://codesandbox.io/s/20306yk96p) on Sandbox.
-
-This implementation takes the same props that you would normally pass to the `img` tag, but it renders a lazy image. Feel free to fork and improve it!
-
-### Bundles
-
-Inside the `dist` folder you will find different bundles.
-
-| Filename               | Module Type                                                   | Advantages                                                                                                                                 |
-| ---------------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| `lazyload.min.js`      | UMD <small>(Universal Module Definition)</small>              | Works pretty much everywhere, even in common-js contexts                                                                                   |
-| `lazyload.iife.min.js` | IIFE <small>(Immediately Invoked Function Expression)</small> | Works as in-page `<script src="...">`, ~0.5kb smaller than UMD version                                                                     |
-| `esm/lazyload.js`      | ES Module                                                     | Exports `LazyLoad` so you can import it in your project both using `<script type="module" src="...">` and a bundler like WebPack or Rollup |
-
----
-
-**Love this project? 😍 [Buy me a coffee!](https://ko-fi.com/verlok)**
-
----
-
-## 🥧 Recipes
-
-This is the section where you can find _ready to copy & paste_ code for your convenience.
-
-### Hide alt text and empty image
-
-> 💡 **Use case**: when your lazily loaded images show their `alt` text and the empty image icon before loading.
-
-CSS
-
-```css
-img:not([src]):not([srcset]) {
-  visibility: hidden;
-}
-```
-
-Just that, really.
-
-### Image errors handling
-
-> 💡 **Use case**: when you want to prevent showing unexisting/broken images on your website.
-
-Javascript
-
-```js
-var myLazyLoad = new LazyLoad({
-  // Other options here...
-  callback_error: (img) => {
-    // Use the following line only if your images have the `srcset` attribute
-    img.setAttribute("srcset", "fallback_image@1x.jpg 1x, fallback_image@2x.jpg 2x");
-    img.setAttribute("src", "fallback_image@1x.jpg");
-  }
-});
-```
-
-NOTE: if the error was generated by a network down (navigator if temporarily offline), vanilla-lazyload will try and load the images again when the network becomes available again.
-
-[EXAMPLE](https://codepen.io/verlok/pen/mdwYbGq) - [API](#-api)
-
-### Dynamic content
-
-> 💡 **Use case**: when you want to lazily load images, but the number of images change in the scrolling area changes, maybe because they are added asynchronously.
-
-Javascript
-
-```js
-var myLazyLoad = new LazyLoad();
-// After your content has changed...
-myLazyLoad.update();
-```
-
-[DEMO](https://verlok.github.io/vanilla-lazyload/demos/dynamic_content.html) - [SOURCE](https://github.com/verlok/vanilla-lazyload/blob/master/demos/dynamic_content.html) - [API](#-api)
-
-### Mixed native and JS-based lazy loading
-
-> 💡 **Use case**: you want to use the `use_native` option to delegate the loading of images, iframes and videos to the browsers engine where supported, but you also want to lazily load background images.
-
-HTML
-
-```html
-<img class="lazy" alt="A lazy image" data-src="lazy.jpg" />
-<iframe class="lazy" data-src="lazyFrame.html"></iframe>
-<video class="lazy" controls data-src="lazy.mp4" data-poster="lazy.jpg">...</video>
-<object class="lazy" type="image/svg+xml" data-src="lazy.svg"></object>
-<div class="lazy" data-bg="lazy.jpg"></div>
-```
-
-Javascript
-
-```js
-// Instance using native lazy loading
-const lazyContent = new LazyLoad({
-  use_native: true // <-- there you go
-});
-
-// Instance without native lazy loading
-const lazyBackground = new LazyLoad({
-  // DON'T PASS use_native: true HERE
-});
-```
-
-[DEMO](https://verlok.github.io/vanilla-lazyload/demos/native_lazyload_conditional.html) - [SOURCE](https://github.com/verlok/vanilla-lazyload/blob/master/demos/native_lazyload_conditional.html) - [API](#-api)
-
-### Scrolling panel(s)
-
-> 💡 **Use case**: when your scrolling container is not the main browser window, but a scrolling container.
-
-HTML
-
-```html
-<div class="scrollingPanel">
-  <!-- Set of images -->
-</div>
-```
-
-Javascript
-
-```js
-var myLazyLoad = new LazyLoad({
-  container: document.querySelector(".scrollingPanel")
-});
-```
-
-[DEMO](https://verlok.github.io/vanilla-lazyload/demos/container_single.html) - [SOURCE](https://github.com/verlok/vanilla-lazyload/blob/master/demos/container_single.html) - [API](#-api)
-
-If you have _multiple_ scrolling panels, you can use the following markup and code.
-
-HTML
-
-```html
-<div id="scrollingPanel1" class="scrollingPanel">
-  <!-- Set of images -->
-</div>
-<div id="scrollingPanel2" class="scrollingPanel">
-  <!-- Set of images -->
-</div>
-```
-
-Javascript
-
-```js
-var myLazyLoad1 = new LazyLoad({
-  container: document.getElementById("scrollingPanel1")
-});
-var myLazyLoad2 = new LazyLoad({
-  container: document.getElementById("scrollingPanel2")
-});
-```
-
-[DEMO](https://verlok.github.io/vanilla-lazyload/demos/container_multiple.html) - [SOURCE](https://github.com/verlok/vanilla-lazyload/blob/master/demos/container_multiple.html) - [API](#-api)
-
-### Lazy functions
+### Lazy anything
 
 > 💡 **Use case**: when you want to execute arbitrary scripts or functions when given elements enter the viewport
 
@@ -536,6 +234,418 @@ Use `unobserve_entered` to avoid executing the function multiple times.
 That's it. Whenever an element with the `data-lazy-function` attribute enters the viewport, LazyLoad calls the `executeLazyScript` function, which gets the function name from the `data-lazy-function` attribute itself and executes it.
 
 [DEMO](https://verlok.github.io/vanilla-lazyload/demos/lazy_functions.html) - [SOURCE](https://github.com/verlok/vanilla-lazyload/blob/master/demos/lazy_functions.html) - [API](#-api)
+
+---
+
+**Love this project? 😍 [Buy me a coffee!](https://ko-fi.com/verlok)**
+
+---
+
+## 👩‍💻 Getting started - Script
+
+The latest, recommended version of LazyLoad is **19.1.4**.
+Note that if you need to support Internet Explorer 11, you need to use version 17.9.0 or below.
+
+Quickly understand how to upgrade from a previous version reading the [practical upgrade guide](UPGRADE.md).
+
+### The simple, easiest way
+
+The easiest way to use LazyLoad is to include the script from a CDN.
+
+```html
+<script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.4/dist/lazyload.min.js"></script>
+```
+
+OR, if you prefer to import it as an ES module:
+
+```html
+<script type="module">
+  import LazyLoad from "https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.4/+esm";
+</script>
+```
+
+Then, in your javascript code:
+
+```js
+var lazyLoadInstance = new LazyLoad({
+  // Your custom settings go here
+});
+```
+
+To be sure that DOM for your lazy content is ready when you instantiate LazyLoad, **place the script tag right before the closing `</body>` tag**.
+
+If more DOM arrives later, e.g. via an AJAX call, you'll need to call `lazyLoadInstance.update();` to make LazyLoad check the DOM again.
+
+```js
+lazyLoadInstance.update();
+```
+
+### Using an `async` script
+
+If you prefer, it's possible to include LazyLoad's script using `async` script and initialize it as soon as it's loaded.
+
+To do so, **you must define the options before including the script**. You can pass:
+
+- `{}` an object to get a single instance of LazyLoad
+- `[{}, {}]` an array of objects to get multiple instances of LazyLoad, each one with different options.
+
+```html
+<script>
+  // Set the options globally
+  // to make LazyLoad self-initialize
+  window.lazyLoadOptions = {
+    // Your custom settings go here
+  };
+</script>
+```
+
+Then include the script.
+
+```html
+<script
+  async
+  src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.4/dist/lazyload.min.js"
+></script>
+```
+
+**Possibly place the script tag right before the closing `</body>` tag**. If you can't do that, LazyLoad could be executed before the browser has loaded all the DOM, and you'll need to call its `update()` method to make it check the DOM again.
+
+### Using an `async` script + getting the instance reference
+
+Same as above, but you must put the `addEventListener` code shown below before including the `async` script.
+
+```html
+<script>
+  // Set the options globally
+  // to make LazyLoad self-initialize
+  window.lazyLoadOptions = {
+    // Your custom settings go here
+  };
+  // Listen to the initialization event
+  // and get the instance of LazyLoad
+  window.addEventListener(
+    "LazyLoad::Initialized",
+    function (event) {
+      window.lazyLoadInstance = event.detail.instance;
+    },
+    false
+  );
+</script>
+```
+
+Then include the script.
+
+```html
+<script
+  async
+  src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.4/dist/lazyload.min.js"
+></script>
+```
+
+Now you'll be able to call its methods, like:
+
+```js
+lazyLoadInstance.update();
+```
+
+[DEMO](https://verlok.github.io/vanilla-lazyload/demos/async.html) - [SOURCE](https://github.com/verlok/vanilla-lazyload/blob/master/demos/async.html) &larr; for a single LazyLoad instance
+
+[DEMO](https://verlok.github.io/vanilla-lazyload/demos/async_multiple.html) - [SOURCE](https://github.com/verlok/vanilla-lazyload/blob/master/demos/async_multiple.html) &larr; for multiple LazyLoad instances
+
+### Local install
+
+If you prefer to install LazyLoad locally in your project, you can!
+
+#### Using npm
+
+```
+npm install vanilla-lazyload
+```
+
+#### Manual download
+
+Download the `dist` zip archive from the latest [releases](https://github.com/verlok/vanilla-lazyload/releases/). The built bundles are inside the archive. If you don't know which one to pick, use `lazyload.min.js`, or read [about bundles](#bundles).
+
+### Local usage
+
+Should you install LazyLoad locally, you can import it as ES module like the following:
+
+```js
+import LazyLoad from "vanilla-lazyload";
+```
+
+It's also possible (but unadvised) to use the `require` commonJS syntax.
+
+More information about bundling LazyLoad with WebPack are available on [this specific repo](https://github.com/verlok/lazyload-es2015-webpack-test).
+
+### Usage with React
+
+Take a look at this example of [usage of React with LazyLoad](https://codesandbox.io/s/20306yk96p) on Sandbox.
+
+This implementation takes the same props that you would normally pass to the `img` tag, but it renders a lazy image. Feel free to fork and improve it!
+
+### Bundles
+
+Inside the `dist` folder you will find different bundles.
+
+| Filename               | Module Type                                                   | Advantages                                                                                                                                 |
+| ---------------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `lazyload.min.js`      | UMD <small>(Universal Module Definition)</small>              | Works pretty much everywhere, even in common-js contexts                                                                                   |
+| `lazyload.iife.min.js` | IIFE <small>(Immediately Invoked Function Expression)</small> | Works as in-page `<script src="...">`, ~0.5kb smaller than UMD version                                                                     |
+| `esm/lazyload.js`      | ES Module                                                     | Exports `LazyLoad` so you can import it in your project both using `<script type="module" src="...">` and a bundler like WebPack or Rollup |
+
+---
+
+**Love this project? 😍 [Buy me a coffee!](https://ko-fi.com/verlok)**
+
+---
+
+## ✅ Best practices
+
+Follow these best practices to get the best Core Web Vitals (LCP, CLS, INP), accessibility, and bandwidth savings out of LazyLoad.
+
+### Don't lazy-load above-the-fold and LCP images
+
+Never lazy-load images visible in the initial viewport — especially your [Largest Contentful Paint (LCP)](https://web.dev/articles/lcp) candidate (such as a hero banner or main product image). Deferring above-the-fold images hides them from the browser's preload scanner and delays LCP.
+
+Instead, load above-the-fold images eagerly with standard `src` / `srcset` attributes and add `fetchpriority="high"` to your primary LCP image (limit `fetchpriority="high"` to 1–2 critical images so you don't dilute the priority boost).
+
+For images that are technically above the fold but initially hidden (e.g., off-screen carousel slides or mega-menu images), lazy-loading them (or adding `fetchpriority="low"`) prevents them from competing with your LCP image. Avoid adding `fetchpriority="low"` to standard below-the-fold lazy images so they load at normal priority once scrolled into view.
+
+```html
+<!-- Above-the-fold LCP image: load eagerly and boost priority -->
+<img
+  src="hero.jpg"
+  alt="Hero banner"
+  width="1200"
+  height="600"
+  fetchpriority="high"
+/>
+
+<!-- Below-the-fold image: lazy load (no fetchpriority needed) -->
+<img
+  class="lazy"
+  data-src="below-the-fold.jpg"
+  alt="Product photo"
+  width="600"
+  height="400"
+/>
+```
+
+### Reserve space beforehand to minimize CLS
+
+Always make sure lazy elements occupy their final space **before they load**. Without reserved dimensions, unloaded `<img>` elements collapse to `0` height (and unloaded `<video>` and `<iframe>` elements default to `300×150`), causing disruptive [Cumulative Layout Shift (CLS)](https://web.dev/articles/cls) and letting collapsed below-the-fold elements stack inside the initial viewport and load all at once — defeating lazy loading.
+
+Set explicit integer `width` and `height` HTML attributes on `<img>`, `<video>`, and `<iframe>` elements, and pair them with responsive CSS (`max-width: 100%; height: auto;` or CSS `aspect-ratio`). If you choose not to use a placeholder `src` on `<img>`, also apply `display: block`.
+
+```html
+<img class="lazy" data-src="lazy.jpg" alt="A lazy image" width="600" height="400" />
+```
+
+```css
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+```
+
+You can find more details and demos in [aspect-ratio: A modern way to reserve space for images and async content in responsive design](https://www.andreaverlicchi.eu/blog/aspect-ratio-modern-reserve-space-lazy-images-async-content-responsive-design/).
+
+### Hide broken-image icons and alt text before loading
+
+When lazily loaded `<img>` elements don't have a placeholder `src`, browsers may show a broken-image icon or raw `alt` text before loading starts. Hide them with CSS until LazyLoad sets `src` or `srcset`:
+
+```css
+img:not([src]):not([srcset]) {
+  visibility: hidden;
+}
+```
+
+Always use `visibility: hidden` rather than `display: none`: `visibility: hidden` preserves the element's reserved layout box (preventing CLS and allowing `IntersectionObserver` to detect it), whereas `display: none` removes it from layout so it will never intersect the viewport.
+
+### Use `img` for content images and backgrounds for decorative ones
+
+Always use `<img>` (or `<picture>`) for content images — this benefits SEO, accessibility (`alt` text), the browser's preload scanner, responsive `srcset`/`sizes`, and printing. To tell whether an image is content or decorative, ask yourself: *"Would my user expect to see this image when printing the page?"* If yes, use `<img>`.
+
+Reserve `data-bg*` attributes for purely decorative CSS backgrounds. When you need modern formats or HiDPI support on decorative backgrounds, prefer `data-bg-set` (which uses standard CSS `image-set()`, supported across all modern browsers) over the legacy `data-bg-hidpi` / `data-bg-multi-hidpi` attributes, ordering formats from most efficient (AVIF, WebP) to fallback (JPEG/PNG):
+
+```html
+<div
+  class="lazy"
+  data-bg-set="
+    url('bg@1x.avif') type('image/avif') 1x,
+    url('bg@2x.avif') type('image/avif') 2x,
+    url('bg@1x.webp') type('image/webp') 1x,
+    url('bg@2x.webp') type('image/webp') 2x,
+    url('bg@1x.jpg') type('image/jpeg') 1x,
+    url('bg@2x.jpg') type('image/jpeg') 2x
+  "
+>
+  ...
+</div>
+```
+
+### Combine lazy loading with modern formats and responsive images
+
+Lazy loading defers *when* an asset is downloaded, while modern formats and responsive images shrink *how much* is downloaded. Combine both by serving AVIF/WebP via `<picture>` (with a JPEG/PNG fallback) and providing `data-srcset` alongside a static HTML `sizes` attribute so mobile devices don't download desktop-sized images.
+
+Note that you can keep a plain `sizes` attribute right in your HTML instead of `data-sizes` — see the [responsive `srcset` and `sizes` demo](demos/image_srcset_sizes.html) and [AVIF `<picture>` demo](demos/picture_type_avif.html).
+
+### Choose between native and JS-based lazy loading
+
+- **Use native `loading="lazy"`** (directly in HTML or via `use_native: true`) for standard below-the-fold `<img>` and `<iframe>` elements when you want minimal JS overhead and don't need custom thresholds, lifecycle callbacks, or download cancellation.
+- **Keep JS-based lazy loading** (`use_native: false`, the default) when you want:
+  - `cancel_on_exit` (enabled by default) to cancel in-flight image downloads when fast scrollers on slow connections scroll past them;
+  - custom `threshold` or `thresholds` (e.g., tighter margins for heavy embeds or horizontal sliders);
+  - lifecycle callbacks (`callback_loaded`, `callback_error`, etc.) or CSS state classes (e.g., fade-in effects);
+  - lazy loading for background images (`data-bg*`), `<object>` elements, or cross-browser `<video>` elements (native `<video loading="lazy">` still has limited browser support).
+
+Need both on the same page? Use two instances with distinct selectors — see the [Mixed native and JS-based lazy loading](#mixed-native-and-js-based-lazy-loading) recipe.
+
+### Handle image loading errors gracefully
+
+Prevent broken images from appearing on your website by providing a fallback image in `callback_error`:
+
+```js
+var myLazyLoad = new LazyLoad({
+  // Other options here...
+  callback_error: (img) => {
+    // Use the following line only if your images have the `srcset` attribute
+    img.setAttribute("srcset", "fallback_image@1x.jpg 1x, fallback_image@2x.jpg 2x");
+    img.setAttribute("src", "fallback_image@1x.jpg");
+  }
+});
+```
+
+If you use low-quality placeholders (`src="placeholder.jpg"`), you can also set `restore_on_error: true` so LazyLoad restores the original placeholder when a load fails.
+
+NOTE: if the error was caused by a temporary network outage (navigator offline), LazyLoad will automatically retry loading the failed images once the network becomes available again.
+
+[EXAMPLE](https://codepen.io/verlok/pen/mdwYbGq) - [API](#-api)
+
+### Load LazyLoad without blocking rendering and clean up in SPAs
+
+- **Don't block rendering**: Place the `<script>` tag right before `</body>`, or load it with `async`, `defer`, or `<script type="module">` so LazyLoad never delays initial HTML parsing or LCP (see [Getting started - Script](#-getting-started---script)).
+- **Manage dynamic DOM & SPA lifecycles**: Call `lazyLoadInstance.update()` after injecting new lazy elements into the DOM (see [Dynamic content](#dynamic-content)), and call `lazyLoadInstance.destroy()` on component unmount or route teardown to disconnect the `IntersectionObserver` and avoid memory leaks. If your router caches DOM snapshots (e.g., Turbo), call `lazyLoadInstance.restoreAll()` before `destroy()`.
+
+### Support printing and respect reduced motion
+
+- **Printing**: Below-the-fold lazy images that haven't entered the viewport yet won't appear when a user prints the page. Call `loadAll()` on `beforeprint` (and `matchMedia("print")` for broader compatibility) so all images load before printing — see [demos/print.html](demos/print.html) ([Live](https://verlok.github.io/vanilla-lazyload/demos/print.html)).
+- **Reduced motion & lazy video**: If you add CSS fade-in transitions using `.lazy` / `.loaded` classes (see [demos/fade_in.html](demos/fade_in.html)) or lazy-load autoplaying `<video>` elements, respect `@media (prefers-reduced-motion: reduce)` by disabling transitions and pausing autoplay. On `<video>` elements, always set explicit `width` and `height` attributes, pair them with `preload="none"` or `preload="metadata"`, and include `muted playsinline` when using `autoplay`.
+
+---
+
+**Love this project? 😍 [Buy me a coffee!](https://ko-fi.com/verlok)**
+
+---
+
+## 🥧 Recipes
+
+This is the section where you can find _ready to copy & paste_ code for your convenience.
+
+### Dynamic content
+
+> 💡 **Use case**: when you want to lazily load images, but the number of images change in the scrolling area changes, maybe because they are added asynchronously.
+
+Javascript
+
+```js
+var myLazyLoad = new LazyLoad();
+// After your content has changed...
+myLazyLoad.update();
+```
+
+[DEMO](https://verlok.github.io/vanilla-lazyload/demos/dynamic_content.html) - [SOURCE](https://github.com/verlok/vanilla-lazyload/blob/master/demos/dynamic_content.html) - [API](#-api)
+
+### Mixed native and JS-based lazy loading
+
+> 💡 **Use case**: you want to use `use_native: true` to delegate the loading of images and iframes to the browser where supported, while still using JS-based lazy loading for background images, objects, and videos.
+
+HTML
+
+```html
+<img class="lazy-native" alt="A lazy image" data-src="lazy.jpg" width="400" height="300" />
+<iframe class="lazy-native" data-src="lazyFrame.html" width="600" height="400"></iframe>
+<video
+  class="lazy"
+  controls
+  preload="none"
+  width="620"
+  height="348"
+  data-src="lazy.mp4"
+  data-poster="lazy.jpg"
+>
+  ...
+</video>
+<object class="lazy" type="image/svg+xml" data-src="lazy.svg"></object>
+<div class="lazy" data-bg="lazy.jpg"></div>
+```
+
+Javascript
+
+```js
+// Instance using native lazy loading for images and iframes
+const lazyNative = new LazyLoad({
+  elements_selector: ".lazy-native",
+  use_native: true
+});
+
+// Instance using JS-based lazy loading for backgrounds, objects, and videos
+const lazyJS = new LazyLoad({
+  elements_selector: ".lazy"
+});
+```
+
+[DEMO](https://verlok.github.io/vanilla-lazyload/demos/native_lazyload_conditional.html) - [SOURCE](https://github.com/verlok/vanilla-lazyload/blob/master/demos/native_lazyload_conditional.html) - [API](#-api)
+
+### Scrolling panel(s)
+
+> 💡 **Use case**: when your scrolling container is not the main browser window, but a scrolling container.
+
+HTML
+
+```html
+<div class="scrollingPanel">
+  <!-- Set of images -->
+</div>
+```
+
+Javascript
+
+```js
+var myLazyLoad = new LazyLoad({
+  container: document.querySelector(".scrollingPanel")
+});
+```
+
+[DEMO](https://verlok.github.io/vanilla-lazyload/demos/container_single.html) - [SOURCE](https://github.com/verlok/vanilla-lazyload/blob/master/demos/container_single.html) - [API](#-api)
+
+If you have _multiple_ scrolling panels, you can use the following markup and code.
+
+HTML
+
+```html
+<div id="scrollingPanel1" class="scrollingPanel">
+  <!-- Set of images -->
+</div>
+<div id="scrollingPanel2" class="scrollingPanel">
+  <!-- Set of images -->
+</div>
+```
+
+Javascript
+
+```js
+var myLazyLoad1 = new LazyLoad({
+  container: document.getElementById("scrollingPanel1")
+});
+var myLazyLoad2 = new LazyLoad({
+  container: document.getElementById("scrollingPanel2")
+});
+```
+
+[DEMO](https://verlok.github.io/vanilla-lazyload/demos/container_multiple.html) - [SOURCE](https://github.com/verlok/vanilla-lazyload/blob/master/demos/container_multiple.html) - [API](#-api)
 
 ### Lazy initialization of multiple LazyLoad instances
 
@@ -642,7 +752,7 @@ The [demos](https://github.com/verlok/vanilla-lazyload/tree/master/demos) folder
 | Technique | A popup layer containing lazy images in a scrolling container                                  | [Code](demos/popup_layer.html)                 | [Live](https://verlok.github.io/vanilla-lazyload/demos/popup_layer.html)                 |
 | Settings  | Multiple scrolling containers                                                                  | [Code](demos/container_multiple.html)          | [Live](https://verlok.github.io/vanilla-lazyload/demos/container_multiple.html)          |
 | Settings  | Single scrolling container                                                                     | [Code](demos/container_single.html)            | [Live](https://verlok.github.io/vanilla-lazyload/demos/container_single.html)            |
-| Methods   | How to `restore()` DOM to its original state, and/or `destroy()` LazyLoad                      | [Code](demos/restore_destroy.html)             | [Live](https://verlok.github.io/vanilla-lazyload/demos/restore_destroy.html)             |
+| Methods   | How to `restoreAll()` DOM to its original state, and/or `destroy()` LazyLoad                   | [Code](demos/restore_destroy.html)             | [Live](https://verlok.github.io/vanilla-lazyload/demos/restore_destroy.html)             |
 | Methods   | Adding dynamic content, then `update()` LazyLoad                                               | [Code](demos/dynamic_content.html)             | [Live](https://verlok.github.io/vanilla-lazyload/demos/dynamic_content.html)             |
 | Methods   | Adding dynamic content, then `update()` LazyLoad passing a NodeSet of elements                 | [Code](demos/dynamic_content_nodeset.html)     | [Live](https://verlok.github.io/vanilla-lazyload/demos/dynamic_content_nodeset.html)     |
 | Methods   | Load punctual images using the `load()` method                                                 | [Code](demos/load.html)                        | [Live](https://verlok.github.io/vanilla-lazyload/demos/load.html)                        |
@@ -652,22 +762,6 @@ The [demos](https://github.com/verlok/vanilla-lazyload/tree/master/demos) folder
 | Test      | Test performance, lazy loading of hundreds of images                                           | [Code](demos/hundreds.html)                    | [Live](https://verlok.github.io/vanilla-lazyload/demos/hundreds.html)                    |
 | Native    | Test the native lazy loading of images _WITHOUT_ any line of javascript, not even this script  | [Code](demos/native_lazyload.html)             | [Live](https://verlok.github.io/vanilla-lazyload/demos/native_lazyload.html)             |
 | Native    | Test the native lazy loading of images _conditionally_ using the `use_native` option (see API) | [Code](demos/native_lazyload_conditional.html) | [Live](https://verlok.github.io/vanilla-lazyload/demos/native_lazyload_conditional.html) |
-
----
-
-**Love this project? 😍 [Buy me a coffee!](https://ko-fi.com/verlok)**
-
----
-
-## 😋 Tips & tricks
-
-### Minimize [CLS](https://web.dev/cls) by occupy space beforehand
-
-It's very important to make sure that your lazy images occupy some space even **before they are loaded**, otherwise the `img` elements will be shrinked to zero-height, causing your layout to shift and making lazyload inefficient.
-
-The best way to do that is to set both `width` and `height` attributes to `img` and `video` elements and, if you choose not to use a placeholder image, apply the `display: block` CSS rule to every image.
-
-You can find more details and demos in my article [aspect-ratio: A modern way to reserve space for images and async content in responsive design](https://www.andreaverlicchi.eu/blog/aspect-ratio-modern-reserve-space-lazy-images-async-content-responsive-design/).
 
 ---
 
@@ -720,8 +814,8 @@ Here's the list of the options.
 | `data_src`            | The name of the data attribute containing the element URL to load, excluding the `"data-"` part. E.g. if your data attribute is named `"data-src"`, just pass `"src"`                                                                                                                                                                                                                                                                                        | `"src"`            | `"lazy-src"`                             |
 | `data_srcset`         | The name of the data attribute containing the image URL set to load, in either `img` and `source` tags, excluding the `"data-"` part. E.g. if your data attribute is named `"data-srcset"`, just pass `"srcset"`                                                                                                                                                                                                                                             | `"srcset"`         | `"lazy-srcset"`                          |
 | `data_sizes`          | The name of the data attribute containing the sizes attribute to use, excluding the `"data-"` part. E.g. if your data attribute is named `"data-sizes"`, just pass `"sizes"`                                                                                                                                                                                                                                                                                 | `"sizes"`          | `"lazy-sizes"`                           |
-| `data_bg`             | The name of the data attribute containing the URL of `background-image` to load lazily, excluding the `"data-"` part. E.g. if your data attribute is named `"data-bg"`, just pass `"bg"`. The attribute value must be a valid value for `background-image`, including the `url()` part of the CSS instruction.                                                                                                                                               | `"bg"`             | `"lazy-bg"`                              |
-| `data_bg_hidpi`       | The name of the data attribute containing the URL of `background-image` to load lazily on HiDPI screens, excluding the `"data-"` part. E.g. if your data attribute is named `"data-bg-hidpi"`, just pass `"bg-hidpi"`. The attribute value must be a valid value for `background-image`, including the `url()` part of the CSS instruction.                                                                                                                  | `"bg-hidpi"`       | `"lazy-bg-hidpi"`                        |
+| `data_bg`             | The name of the data attribute containing the URL of `background-image` to load lazily, excluding the `"data-"` part. E.g. if your data attribute is named `"data-bg"`, just pass `"bg"`. The attribute value must be the image URL without `url()` (LazyLoad wraps it in `url(...)` automatically).                                                                                                                               | `"bg"`             | `"lazy-bg"`                              |
+| `data_bg_hidpi`       | The name of the data attribute containing the URL of `background-image` to load lazily on HiDPI screens, excluding the `"data-"` part. E.g. if your data attribute is named `"data-bg-hidpi"`, just pass `"bg-hidpi"`. The attribute value must be the image URL without `url()` (LazyLoad wraps it in `url(...)` automatically).                                                                                                | `"bg-hidpi"`       | `"lazy-bg-hidpi"`                        |
 | `data_bg_multi`       | The name of the data attribute containing the value of multiple `background-image` to load lazily, excluding the `"data-"` part. E.g. if your data attribute is named `"data-bg-multi"`, just pass `"bg-multi"`. The attribute value must be a valid value for `background-image`, including the `url()` part of the CSS instruction.                                                                                                                        | `"bg-multi"`       | `"lazy-bg-multi"`                        |
 | `data_bg_multi_hidpi` | The name of the data attribute containing the value of multiple `background-image` to load lazily on HiDPI screens, excluding the `"data-"` part. E.g. if your data attribute is named `"data-bg-multi-hidpi"`, just pass `"bg-multi-hidpi"`. The attribute value must be a valid value for `background-image`, including the `url()` part of the CSS instruction.                                                                                           | `"bg-multi-hidpi"` | `"lazy-bg-multi-hidpi"`                  |
 | `data_bg_set`         | The name of the data attribute containing the value of the background to be applied with image-set, excluding the `"data-"` part. E.g. if your data attribute is named `"data-bg-set"`, just pass `"bg-set"`. The attribute value must be what goes inside the `image-set` CSS function. You can separate values with a pipe (`\|`) character to have multiple backgrounds.                                                                                  | `"bg-set"`         | `"lazy-bg-set"`                          |
@@ -861,7 +955,7 @@ Only vanilla-lazyload can lazyload background images. And also multiple backgrou
 
 #### Can lazily execute code, when given elements enter the viewport
 
-Check out the [lazy functions](#lazy-functions) section and learn how to execute code only when given elements enter the viewport.
+Check out the [lazy anything](#lazy-anything) section and learn how to execute code only when given elements enter the viewport.
 
 #### Can restore DOM to its original state
 

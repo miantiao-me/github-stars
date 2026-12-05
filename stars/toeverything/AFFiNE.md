@@ -1,6 +1,6 @@
 ---
 project: AFFiNE
-stars: 79874
+stars: 82474
 description: |-
     There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. 
 url: https://github.com/toeverything/AFFiNE
@@ -221,7 +221,7 @@ See [LICENSE] for details.
 [all-contributors-badge]: https://img.shields.io/github/contributors/toeverything/AFFiNE
 [license]: ./LICENSE
 [building.md]: ./docs/BUILDING.md
-[update page]: https://affine.pro/blog?tag=Release%20Note
+[update page]: https://affine.pro/blog/tag/release-note
 [jobs available]: ./docs/jobs.md
 [latest packages]: https://github.com/toeverything/AFFiNE/pkgs/container/affine-self-hosted
 [contributor license agreement]: https://cla-assistant.io/toeverything/AFFiNE

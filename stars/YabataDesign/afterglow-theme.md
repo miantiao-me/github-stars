@@ -1,6 +1,6 @@
 ---
 project: afterglow-theme
-stars: 2083
+stars: 2082
 description: |-
     [DEPRECATED] A minimal dark Theme for Sublime Text 2 and 3
 url: https://github.com/YabataDesign/afterglow-theme

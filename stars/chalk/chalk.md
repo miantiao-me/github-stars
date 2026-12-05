@@ -1,6 +1,6 @@
 ---
 project: chalk
-stars: 23344
+stars: 23345
 description: |-
     🖍 Terminal string styling done right
 url: https://github.com/chalk/chalk

@@ -1,6 +1,6 @@
 ---
 project: canvas-confetti
-stars: 12876
+stars: 12877
 description: |-
     🎉 performant confetti animation in the browser
 url: https://github.com/catdad/canvas-confetti

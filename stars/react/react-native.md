@@ -1,6 +1,6 @@
 ---
 project: react-native
-stars: 127018
+stars: 127054
 description: |-
     A framework for building native applications using React
 url: https://github.com/react/react-native

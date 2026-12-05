@@ -1,6 +1,6 @@
 ---
 project: domain-watchdog
-stars: 408
+stars: 409
 description: |-
     🔍 An app that monitors domain names using RDAP, tracks their history, and helps you acquire them when they expire
 url: https://github.com/maelgangloff/domain-watchdog

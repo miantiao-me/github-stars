@@ -36,6 +36,21 @@ import MasonryFlow from "masonry-flow/react";
 </MasonryFlow.Root>;
 ```
 
+## Vanilla
+
+No framework: lay out a container's children. Heights are measured from the items (or given by
+`getHeight`), and items glide to their new places when the container resizes.
+
+```ts
+import { createMasonryFlow } from "masonry-flow/vanilla";
+
+const flow = createMasonryFlow(document.querySelector(".grid")!, {
+  width: "200,300",
+  gap: 8,
+});
+// flow.update() after changing items in a way no observer sees; flow.destroy() to stop.
+```
+
 ## Vue
 
 ```vue

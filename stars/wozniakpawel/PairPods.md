@@ -1,6 +1,6 @@
 ---
 project: PairPods
-stars: 870
+stars: 871
 description: |-
     Free and open source app to share audio on macOS
 url: https://github.com/wozniakpawel/PairPods

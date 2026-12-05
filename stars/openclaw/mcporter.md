@@ -1,6 +1,6 @@
 ---
 project: mcporter
-stars: 5142
+stars: 5149
 description: |-
     Call MCPs via TypeScript, masquerading as simple TypeScript API. Or package them as cli.
 url: https://github.com/openclaw/mcporter

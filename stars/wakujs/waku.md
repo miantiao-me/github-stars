@@ -1,6 +1,6 @@
 ---
 project: waku
-stars: 6495
+stars: 6498
 description: |-
     ⛩️ The minimal React framework
 url: https://github.com/wakujs/waku

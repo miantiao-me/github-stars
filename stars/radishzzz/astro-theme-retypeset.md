@@ -1,6 +1,6 @@
 ---
 project: astro-theme-retypeset
-stars: 718
+stars: 716
 description: |-
     Revive the beauty of typography.
 url: https://github.com/radishzzz/astro-theme-retypeset

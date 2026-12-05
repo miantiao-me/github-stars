@@ -1,6 +1,6 @@
 ---
 project: ClickStack
-stars: 10087
+stars: 10105
 description: |-
     Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.
 url: https://github.com/ClickHouse/ClickStack

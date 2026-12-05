@@ -1,6 +1,6 @@
 ---
 project: ecapture
-stars: 15590
+stars: 15602
 description: |-
     Capture SSL/TLS plaintext with eBPF—no MITM proxy or custom CA installation. Supports Linux and Android on x86_64\arm64 and loong64.
 url: https://github.com/gojue/ecapture

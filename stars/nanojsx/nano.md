@@ -1,6 +1,6 @@
 ---
 project: nano
-stars: 1626
+stars: 1627
 description: |-
     🎯 SSR first, lightweight 1kB JSX library.
 url: https://github.com/nanojsx/nano
