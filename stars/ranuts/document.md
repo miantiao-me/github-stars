@@ -1,6 +1,6 @@
 ---
 project: document
-stars: 2049
+stars: 2060
 description: |-
     Local-first browser editor for Word, Excel, PowerPoint and PDF, with an experimental AI assistant. No Office installation or account required.
 url: https://github.com/ranuts/document
@@ -65,12 +65,12 @@ docker run -d --name document -p 8080:80 ghcr.io/ranuts/document:latest
 
 ## 📄 Formats
 
-| Kind          | Edit                   | Also opens                  |
-| ------------- | ---------------------- | --------------------------- |
-| Documents     | `.docx`                | `.doc` `.odt` `.rtf` `.txt` |
-| Spreadsheets  | `.xlsx` `.csv`         | `.xls` `.ods`               |
-| Presentations | `.pptx`                | `.ppt` `.odp`               |
-| PDF           | annotate, fill, export | `.pdf`                      |
+| Kind          | Edit                            | Also opens                  |
+| ------------- | ------------------------------- | --------------------------- |
+| Documents     | `.docx`                         | `.doc` `.odt` `.rtf` `.txt` |
+| Spreadsheets  | `.xlsx` `.csv`                  | `.xls` `.ods`               |
+| Presentations | `.pptx`                         | `.ppt` `.odp`               |
+| PDF           | annotate, measure, fill, export | `.pdf`                      |
 
 Export supported documents to PDF.
 
@@ -86,7 +86,7 @@ Your chosen browser AI agent controls how it handles content returned by documen
 
 ## Documentation
 
-[User guide](https://edit.chaxus.com/help) · [Self-hosting, URLs and integration](docs/reference.md) · [Embedding API](docs/embed-api.md) · [Fonts](docs/fonts.md)
+[User guide](https://edit.chaxus.com/help) · [Self-hosting, URLs and integration](docs/reference.md) · [Embedding API](docs/embed-api.md) · [Fonts](docs/fonts.md) · [Architecture note](https://chaxus.com/notes/doc_preview/) · [More projects & essays](https://chaxus.com/)
 
 Offline use needs cached editor assets; uncached resources and remote files still need a network.
 

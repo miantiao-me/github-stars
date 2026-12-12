@@ -1,6 +1,6 @@
 ---
 project: puter
-stars: 44321
+stars: 44369
 description: |-
     🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.
 url: https://github.com/HeyPuter/puter

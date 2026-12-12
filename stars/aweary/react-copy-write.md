@@ -1,6 +1,6 @@
 ---
 project: react-copy-write
-stars: 1771
+stars: 1770
 description: |-
     ✍️ Immutable state with a mutable API 
 url: https://github.com/aweary/react-copy-write

@@ -1,6 +1,6 @@
 ---
 project: void
-stars: 158
+stars: 159
 description: |-
     null
 url: https://github.com/void-sdk/void

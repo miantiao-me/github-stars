@@ -1,6 +1,6 @@
 ---
 project: iconv-lite
-stars: 3191
+stars: 3190
 description: |-
     Convert character encodings in pure javascript.
 url: https://github.com/pillarjs/iconv-lite
@@ -275,7 +275,7 @@ during either `write()` or `end()` makes the one-shot `encode()` return `null`.
  *  All widespread multibyte encodings: CP932, CP936, CP949, CP950, GB2312, GBK, GB18030, Big5, Shift_JIS, EUC-JP, ISO-2022-JP.
  *  `x-user-defined`: preserves ASCII and maps bytes `80`–`FF` to `U+F780`–`U+F7FF`, following WHATWG. Encoding reverses these mappings and uses the configured replacement or handler for other characters.
 
-See [all supported encodings on wiki](https://github.com/ashtuchkin/iconv-lite/wiki/Supported-Encodings).
+See [all supported encodings](./docs/supported-encodings.md).
 
 The following legacy label families use the Windows mappings defined by the
 [WHATWG Encoding Standard](https://encoding.spec.whatwg.org/#names-and-labels),
@@ -372,13 +372,14 @@ It is not recommended for large or bulk text, where the native `utf8`/`utf16` en
 
 ## EUC-JP
 
-EUC-JP supports ASCII, halfwidth katakana, JIS X 0208 and JIS X 0212. It reuses Shift_JIS's
-compressed mapping data for JIS X 0208 and ships only the supplementary JIS X 0212 plane separately
-in VLQ format. The expanded indexes are cached lazily; ISO-2022-JP shares JIS X 0208.
-The encoder allocates lookup blocks only for Unicode pages containing representable characters.
-Dedicated conversion loops preserve incremental state, fatal decoding, custom replacements and
-encoding handlers. Existing encoding preferences, including three-byte JIS X 0212 forms for
-duplicate mappings, are preserved.
+EUC-JP follows the [WHATWG Encoding Standard](https://encoding.spec.whatwg.org/#euc-jp).
+Decoding supports ASCII, halfwidth katakana, JIS X 0208 and JIS X 0212. Encoding uses only
+JIS X 0208, so characters found only in JIS X 0212 encode as `?` or reach `invalidCharHandler`.
+It reuses Shift_JIS's compressed mapping data for JIS X 0208 and ships only the supplementary
+JIS X 0212 plane separately in VLQ format. The expanded indexes are cached lazily; ISO-2022-JP
+shares JIS X 0208. The encoder allocates lookup blocks only for Unicode pages containing
+representable characters. Dedicated conversion loops preserve incremental state, fatal decoding,
+custom replacements and encoding handlers.
 
 ## ISO-2022-JP
 
@@ -397,7 +398,7 @@ ISO-2022-JP is the stateful 7-bit Japanese encoding common in email. Encoding an
 
 ## Other notes
 
-When decoding, be sure to supply a Buffer to decode() method, otherwise [bad things usually happen](https://github.com/ashtuchkin/iconv-lite/wiki/Use-Buffers-when-decoding).  
+When decoding, be sure to supply a Buffer to decode() method, otherwise [bad things usually happen](./docs/working-with-encodings.md#use-bytes-when-decoding).  
 Untranslatable characters are set to � or ?. When encoding, `invalidCharHandler` can customize replacements, observe unsupported characters, cancel a write, or throw. Automatic transliteration is not supported.
 
 Node versions 0.10.31 and 0.11.13 are buggy, don't use them (see [#65](https://github.com/ashtuchkin/iconv-lite/issues/65), [#77](https://github.com/ashtuchkin/iconv-lite/issues/77)).  

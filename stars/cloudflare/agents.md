@@ -1,6 +1,6 @@
 ---
 project: agents
-stars: 6233
+stars: 6261
 description: |-
     Build and deploy AI Agents on Cloudflare 
 url: https://github.com/cloudflare/agents

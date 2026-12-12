@@ -1,6 +1,6 @@
 ---
 project: Spark-TTS
-stars: 10973
+stars: 10968
 description: |-
     Spark-TTS Inference Code
 url: https://github.com/SparkAudio/Spark-TTS

@@ -1,6 +1,6 @@
 ---
 project: crypto-js
-stars: 16395
+stars: 16397
 description: |-
     JavaScript library of crypto standards.
 url: https://github.com/brix/crypto-js

@@ -1,6 +1,6 @@
 ---
 project: comark
-stars: 1119
+stars: 1123
 description: |-
     Comark is an open-source Markdown parser and renderer with components, attributes and plugins. It streams AI output to React, Vue, Svelte, Angular, HTML and the terminal.
 url: https://github.com/comarkdown/comark

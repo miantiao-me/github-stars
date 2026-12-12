@@ -1,6 +1,6 @@
 ---
 project: endler.dev
-stars: 112
+stars: 110
 description: |-
     My personal website
 url: https://github.com/mre/endler.dev

@@ -1,6 +1,6 @@
 ---
 project: agentic
-stars: 18074
+stars: 18075
 description: |-
     Your API ⇒ Paid MCP. Instantly.
 url: https://github.com/transitive-bullshit/agentic

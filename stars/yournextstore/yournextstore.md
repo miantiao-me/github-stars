@@ -1,6 +1,6 @@
 ---
 project: yournextstore
-stars: 5555
+stars: 5562
 description: |-
     AI-Native Open-Source Next.js commerce. Powered by Stripe. Ultra fast with typesafe Commerce SDK. Built for AI development (Claude, Codex,   Cursor).
 url: https://github.com/yournextstore/yournextstore
@@ -60,9 +60,19 @@ Open [localhost:3000](http://localhost:3000) — your store is running.
 | | |
 |---|---|
 | **Familiar patterns** | Idiomatic Next.js App Router (Server Components, Server Actions, `"use cache"`) — matches what LLMs have seen thousands of times |
-| **Commerce Kit SDK** | Methods like `productBrowse()` and `cartUpsert()` have defined input/output shapes. LLMs write correct code when they know the contracts |
+| **Commerce Kit SDK** | `productCards()` and `cartUpsert()` have typed inputs and responses |
 | **Well-defined domain** | Products, variants, carts, checkout — the data models already exist with clear types. No need for the LLM to invent them |
 | **AGENTS.md** | Full project context, SDK examples, Biome rules, and validation checklist — AI agents understand the codebase before writing a single line |
+
+## Storefront data
+
+The template requires commerce-kit 0.93.0 or later. Use the shared `commerce` client in `lib/commerce.ts` and the cached navigation and sitemap loaders in `lib/catalog-paths.ts`. When upgrading an existing theme, verify that its platform serves the compact views before updating the SDK and the template together.
+
+Use `productCards` for grids and ranked search, `collectionCards` for shelves, `collectionPage` for a collection with structured data and `productRelatedCards` for suggestions. Use `productPaths` for sitemap entries, `categoryTree` for navigation and `productGetCached` once for a product page. Indexes use `collectionLinks`, `legalPageLinks`, `collectionTeasers`, `postTeasers` and `productExcerpts`.
+
+`bun run check` checks request shapes and counts offline. On the matching benchmark catalog, run `bun scripts/check-catalog.ts small` or `bun scripts/check-catalog.ts graingold` with that store's API key in the server environment. The script resolves the store once and checks one GET per measured view. Only post teasers require credentials after the store lookup. The small fixture also checks that the shelf and collection page agree on products and ordering. The script prints JSON, gzip and Brotli sizes. Review fixture drift before changing limits.
+
+Run `bun scripts/check-catalog.ts graingold --release` once the target platform serves all compact views. It checks three home shelves, related cards, menu links, legal links, post teasers and product excerpts.
 
 ## Tech Stack
 

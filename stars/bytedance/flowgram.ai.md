@@ -1,6 +1,6 @@
 ---
 project: flowgram.ai
-stars: 8635
+stars: 8648
 description: |-
     FlowGram is an extensible workflow development framework with built-in canvas, form, variable, and materials that helps developers build AI workflow platforms faster and simpler.
 url: https://github.com/bytedance/flowgram.ai

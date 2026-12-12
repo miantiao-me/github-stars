@@ -1,6 +1,6 @@
 ---
 project: qip
-stars: 128
+stars: 130
 description: |-
     Quickly render anything, everywhere
 url: https://github.com/patrickgwsmith/qip
@@ -65,7 +65,7 @@ npx @qip.dev/qipx qip.dev comply \
 Then open the same component in the interactive qipdb debugger:
 
 ```sh
-npx @qip.dev/qipx qip.dev tui \
+npx qiptui qip.dev \
   -F component=@text/rgb-to-hex.wasm \
   -F 'input=rgb(101, 79, 240)' \
   tui/qipdb.wasm
@@ -99,7 +99,7 @@ loops, and live counters.
 Start with the small `rgb-to-hex` component:
 
 ```sh
-npx @qip.dev/qipx qip.dev tui \
+npx qiptui qip.dev \
   -F component=@text/rgb-to-hex.wasm \
   -F 'input=rgb(101, 79, 240)' \
   tui/qipdb.wasm
@@ -108,7 +108,7 @@ npx @qip.dev/qipx qip.dev tui \
 Inspect a larger Commonmark Markdown component with tables and indirect calls:
 
 ```sh
-npx @qip.dev/qipx qip.dev tui \
+npx qiptui qip.dev \
   -F component=@text/markdown/commonmark.0.31.2.wasm \
   -F 'input=# Hello from qipdb' \
   tui/qipdb.wasm
@@ -117,7 +117,7 @@ npx @qip.dev/qipx qip.dev tui \
 Debug a PNG decodee with SIMD acceleration passing a image file as input:
 
 ```sh
-npx @qip.dev/qipx qip.dev tui \
+npx qiptui qip.dev \
   -F component=@image/png/png-to-bmp-b8g8r8a8-srgb-simd.wasm \
   -F input=@qip-logo.png \
   tui/qipdb.wasm
@@ -158,44 +158,42 @@ printf '# Hello\n' \
 `qipdo` uses local components when available. Otherwise, it downloads them over HTTPS and saves them at the same local file path for later runs. There's no special protocol or discovery mechanism: it’s just a GET.
 
 ```bash
-npm install --global qipdo
-
 # Convert purple from rgb to hex
-echo "rgb(101, 79, 240)" | qipdo text/rgb-to-hex.wasm
+echo "rgb(101, 79, 240)" | npx qipdo qip.dev text/rgb-to-hex.wasm
 # #654ff0
 
 # Normalize phone number
-echo "+1 (212) 555-0100" | qipdo text/e164.wasm
+echo "+1 (212) 555-0100" | npx qipdo qip.dev text/e164.wasm
 # +12125550100
 
 # Expand emoji shortcodes
-echo "Run :rocket: WebAssembly components identically on any computer :sparkles:" | qipdo text/shortcode-to-emoji.wasm
+echo "Run :rocket: WebAssembly components identically on any computer :sparkles:" | npx qipdo qip.dev text/shortcode-to-emoji.wasm
 # Run 🚀 WebAssembly components identically on any computer ✨
 
 # Create zlib bytes (dynamic Huffman, shown as base64)
-echo "qip + wasm" | qipdo bytes/zlib-compress-dynamic-huffman.wasm bytes/base64-encode.wasm
+echo "qip + wasm" | npx qipdo qip.dev bytes/zlib-compress-dynamic-huffman.wasm bytes/base64-encode.wasm
 # eAEFwKENAAAMArBX8LtqcmIJBMH7VEcMsv4CEnkDbg==
 
 # Round-trip zlib back to original text
-echo "qip + wasm" | qipdo bytes/zlib-compress-dynamic-huffman.wasm bytes/zlib-decompress.wasm
+echo "qip + wasm" | npx qipdo qip.dev bytes/zlib-compress-dynamic-huffman.wasm bytes/zlib-decompress.wasm
 # qip + wasm
 
 # Create gzip bytes that any gunzip reads
-echo "qip + wasm" | qipdo bytes/gzip-compress.wasm | gunzip
+echo "qip + wasm" | npx qipdo qip.dev bytes/gzip-compress.wasm | gunzip
 # qip + wasm
 
 # Create BGZF for tabix and samtools (also gunzip-compatible)
-qipdo -i regions.bed bytes/bgzf-compress.wasm > regions.bed.gz
+npx qipdo qip.dev -i regions.bed bytes/bgzf-compress.wasm > regions.bed.gz
 
 # Create Zstandard bytes that any zstd reads
-echo "qip + wasm" | qipdo bytes/zstd-compress.wasm | zstd -dc
+echo "qip + wasm" | npx qipdo qip.dev bytes/zstd-compress.wasm | zstd -dc
 # qip + wasm
 
 # Load Hacker News, extract all links
-curl -s https://news.ycombinator.com | qipdo text/html/html-link-extractor.wasm
+curl -s https://news.ycombinator.com | npx qipdo qip.dev text/html/html-link-extractor.wasm
 
 # Render QIP logo to ICO
-qipdo -i qip-logo.svg \
+npx qipdo qip.dev -i qip-logo.svg \
   image/svg+xml/svg-rasterize-to-ktx2-r8g8b8a8-srgb.wasm \
   image/ktx2/ktx2-r8g8b8a8-srgb-double.wasm \
   image/ktx2/ktx2-r8g8b8a8-srgb-to-favicon.wasm \
@@ -203,10 +201,16 @@ qipdo -i qip-logo.svg \
 
 # Render Switzerland flag SVG to ICO
 echo '<svg width="32" height="32"><rect width="32" height="32" fill="#d52b1e" /><rect x="13" y="6" width="6" height="20" fill="#ffffff" /><rect x="6" y="13" width="20" height="6" fill="#ffffff" /></svg>' \
-  | qipdo \
+  | npx qipdo qip.dev \
       image/svg+xml/svg-rasterize-to-ktx2-r8g8b8a8-srgb.wasm \
       image/ktx2/ktx2-r8g8b8a8-srgb-to-favicon.wasm \
   > switzerland-flag.ico
+
+# Show an SVG inline in Kitty, Ghostty, WezTerm or Konsole, 60 columns wide
+npx qipdo qip.dev -i test/fixtures/svg/ghostscript-tiger.svg \
+  image/svg+xml/svg-rasterize-to-ktx2-r8g8b8a8-srgb.wasm \
+  image/ktx2/ktx2-r8g8b8a8-srgb-to-kitty.wasm \
+  -u columns=60
 
 ```
 
@@ -544,8 +548,9 @@ ls ./site
 - [Translating QIP Components To Native Source](docs/qip-component-to-native.md)
 - [Hard Limits](docs/hard-limits.md)
 - [Provable Loops](docs/provable-loops.md)
+- [Checking Components With Lean](docs/checking-components-with-lean.md)
 - [Running In JavaScript](docs/running-in-javascript.md)
-- [Command-Line Hosts](docs/cli.md): qipdo, qipx, qiptui and qipgui
+- [CLI](docs/cli.md): qipdo, qipx, qiptui and qipgui
 - [QIP Component Compliance](docs/comply.md)
 
 ----

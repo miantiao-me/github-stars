@@ -1,6 +1,6 @@
 ---
 project: blocks
-stars: 2351
+stars: 2355
 description: |-
     Shadcn marketing blocks
 url: https://github.com/tailark/blocks

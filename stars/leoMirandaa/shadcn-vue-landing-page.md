@@ -1,6 +1,6 @@
 ---
 project: shadcn-vue-landing-page
-stars: 490
+stars: 491
 description: |-
     New design 🎉  Vue + Shadcn-vue + TypeScript + Tailwind. Landing page template ease-to-use
 url: https://github.com/leoMirandaa/shadcn-vue-landing-page

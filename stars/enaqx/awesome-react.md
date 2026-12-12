@@ -1,6 +1,6 @@
 ---
 project: awesome-react
-stars: 75493
+stars: 75552
 description: |-
     A collection of awesome things regarding React ecosystem
 url: https://github.com/enaqx/awesome-react

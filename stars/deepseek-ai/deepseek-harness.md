@@ -1,6 +1,6 @@
 ---
 project: deepseek-harness
-stars: 291260
+stars: 294007
 description: |-
     DeepSeek Harness: Everything is a Plugin.
 url: https://github.com/deepseek-ai/deepseek-harness

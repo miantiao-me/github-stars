@@ -1,6 +1,6 @@
 ---
 project: virtual
-stars: 7230
+stars: 7238
 description: |-
     🤖 Headless UI for Virtualizing Large Element Lists in JS/TS, React, Solid, Vue and Svelte
 url: https://github.com/TanStack/virtual

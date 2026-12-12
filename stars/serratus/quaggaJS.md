@@ -1,6 +1,6 @@
 ---
 project: quaggaJS
-stars: 5206
+stars: 5205
 description: |-
     An advanced barcode-scanner written in JavaScript
 url: https://github.com/serratus/quaggaJS

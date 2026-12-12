@@ -1,6 +1,6 @@
 ---
 project: maily.to
-stars: 4040
+stars: 4049
 description: |-
     Craft beautiful emails effortlessly with Maily, the powerful email editor that ensures impeccable communication across all major clients.
 url: https://github.com/arikchakma/maily.to

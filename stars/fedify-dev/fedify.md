@@ -1,6 +1,6 @@
 ---
 project: fedify
-stars: 1038
+stars: 1041
 description: |-
     ActivityPub server framework in TypeScript
 url: https://github.com/fedify-dev/fedify
@@ -239,6 +239,7 @@ financial contributors:[^2]
 ### Sponsors
 
 - [<img src="https://images.opencollective.com/magicpagesco/avatar/64.png" width="32" height="32"> magicpages.co](https://magicpages.co)
+- [<img src="https://images.opencollective.com/hongminhee/avatar/64.png" width="32" height="32"> Hong Minhee \(洪 民憙\)](https://hongminhee.org/)
 
 ### Supporters
 
@@ -246,10 +247,12 @@ financial contributors:[^2]
 - [Blaine](https://opencollective.com/blaine)
 - [Erick González Aguilar](https://opencollective.com/erick-gonzalez-aguilar)
 - [Daniel Supernault](https://pixelfed.org/)
+- [Evan Prodromou](https://opencollective.com/evan-prodromou)
+- [tuckerm](https://opencollective.com/tuckerm)
 
 ### Backers
 
-Encyclia, Robin Riley, box464, Evan Prodromou, taye, malte, okin, yamanoku, Rafael Goulart, Andy Piper
+Encyclia, Robin Riley, Evan Prodromou, box464, taye, malte, okin, yamanoku, Rafael Goulart, Andy Piper, Sungjoon Moon
 
 ### One-time donations
 

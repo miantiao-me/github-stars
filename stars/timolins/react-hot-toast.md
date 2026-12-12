@@ -1,6 +1,6 @@
 ---
 project: react-hot-toast
-stars: 10996
+stars: 10998
 description: |-
     Smoking Hot React Notifications 🔥 
 url: https://github.com/timolins/react-hot-toast

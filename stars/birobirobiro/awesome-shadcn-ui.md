@@ -1,6 +1,6 @@
 ---
 project: awesome-shadcn-ui
-stars: 20906
+stars: 20950
 description: |-
     A curated list of awesome things related to shadcn/ui.
 url: https://github.com/birobirobiro/awesome-shadcn-ui

@@ -1,6 +1,6 @@
 ---
 project: unstructured
-stars: 15819
+stars: 15851
 description: |-
     Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.
 url: https://github.com/Unstructured-IO/unstructured
@@ -90,13 +90,10 @@ docker run -dt --name unstructured downloads.unstructured.io/unstructured-io/uns
 docker exec -it unstructured bash
 ```
 
-You can also build your own Docker image. Note that the base image is `wolfi-base`, which is
-updated regularly. If you are building the image locally, it is possible `docker-build` could
-fail due to upstream changes in `wolfi-base`.
-
-If you only plan on parsing one type of data you can speed up building the image by commenting out some
-of the packages/requirements necessary for other data types. See Dockerfile to know which lines are necessary
-for your use case.
+You can also build your own Docker image. `Dockerfile` builds from a pinned system dependency
+image (Wolfi with Tesseract, Poppler, LibreOffice and libmagic), so local builds get the same system
+packages as CI and published images. To change those packages, edit `docker/system-deps.Dockerfile`
+and follow [docker/README-system-deps.md](docker/README-system-deps.md).
 
 ```bash
 make docker-build

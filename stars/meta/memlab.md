@@ -1,6 +1,6 @@
 ---
 project: memlab
-stars: 5099
+stars: 5102
 description: |-
     A framework for finding JavaScript memory leaks and analyzing heap snapshots
 url: https://github.com/meta/memlab

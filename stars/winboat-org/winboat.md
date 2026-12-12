@@ -1,6 +1,6 @@
 ---
 project: winboat
-stars: 23523
+stars: 23559
 description: |-
     Run Windows apps on 🐧 Linux with ✨ seamless integration
 url: https://github.com/winboat-org/winboat

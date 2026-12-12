@@ -1,6 +1,6 @@
 ---
 project: ArcMD
-stars: 1063
+stars: 1407
 description: |-
     Proof that native MyGo apps can be works of art. ArcMD is an open-source Markdown editor delivering 120Hz fluid responsiveness—bringing Arc-inspired elegance and seamless performance to local writing.
 url: https://github.com/Ciao1019/ArcMD
@@ -14,7 +14,7 @@ url: https://github.com/Ciao1019/ArcMD
 
 简体中文 · [English](README.en.md)
 
-<a href="mygo.json"><img src="https://img.shields.io/badge/version-0.6.1-F21158" alt="版本 0.6.1"></a>
+<a href="mygo.json"><img src="https://img.shields.io/badge/version-0.8.4-F21158" alt="版本 0.8.4"></a>
 <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-F25F11" alt="支持 macOS、Windows 与 Linux">
 <a href="https://github.com/egoist/mygo"><img src="https://img.shields.io/badge/built%20with-Go%20%2B%20MyGo-00ADD8?logo=go&amp;logoColor=white" alt="使用 Go 与 MyGo 原生开发"></a>
 <a href=".github/workflows/build.yml"><img src="https://img.shields.io/badge/CI-GitHub%20Actions-2088ff?logo=githubactions&amp;logoColor=white" alt="CI 工作流配置"></a>
@@ -35,7 +35,7 @@ url: https://github.com/Ciao1019/ArcMD
 <a href="https://github.com/Ciao1019/ArcMD/releases"><img src="docs/images/download-windows-zh-CN.svg" height="56" alt="下载 ArcMD Windows 版：x64 安装程序与 ZIP"></a>
 <a href="https://github.com/Ciao1019/ArcMD/releases"><img src="docs/images/download-linux-zh-CN.svg" height="56" alt="下载 ArcMD Linux 版：x64 与 ARM64，DEB 与 TAR.GZ"></a>
 
-<sub>当前版本为 0.6.1，按钮会打开发布页；也可以直接<a href="#从源码运行">从源码运行</a>。</sub>
+<sub>当前版本为 0.8.4，按钮会打开发布页；也可以直接<a href="#从源码运行">从源码运行</a>。</sub>
 
 <br><br>
 
@@ -50,7 +50,7 @@ ArcMD 将熟悉的 Markdown 写作流带入细腻跟手的原生富文本画布�
 
 | ⚡ 纯粹原生，120 Hz 满帧 | 📄 原生 `.md`，来去自由 | 🎨 Arc 式空间与微交互 |
 | --- | --- | --- |
-| 自研结构化文档引擎与增量排版，百万字混合长文输入 P50 仅 **0.248 ms**，后台落盘主线程零卡顿。 | 直接原地读写标准 `.md` 文件，不制造私有副本，随时与 Obsidian、VS Code、Typora 和 Git 共用同一文件夹。 | 多彩 Space 轻扫切换、全局收藏、置顶常驻标签页，配合光标滑行、即时语法编译与弹簧微动效。 |
+| 自研结构化文档引擎与增量排版，百万字混合长文输入 P50 仅 **0.107 ms**，后台落盘主线程零卡顿。 | 直接原地读写标准 `.md` 文件，不制造私有副本，随时与 Obsidian、VS Code、Typora 和 Git 共用同一文件夹。 | 多彩 Space 轻扫切换、全局收藏、置顶常驻标签页，配合光标滑行、即时语法编译与弹簧微动效。 |
 
 > **致敬与起源**
 >
@@ -119,7 +119,7 @@ ArcMD 直接以标准 **`.md` Markdown** 作为主格式，编辑时在后台原
 | 领域 | 内置能力 |
 | --- | --- |
 | **丰富内容块** | H1–H6 标题、嵌套列表与任务、引用、五色可换图标高亮块、17 种语言状态机增量高亮代码块（支持单块自动换行切换）、原生 Mermaid 流程图与可无损缩放时序图、Excalidraw 兼容手绘白板（`.excalidraw.svg` / `.excalidraw` 与 `/` 内嵌白板）、`\boldsymbol` 与 `\tag` 数学公式、原生 `<kbd>` 3D 键帽与常见行内/块级 HTML、`<details>` 折叠块、脚注、上下标、`:sm` 表情与 `@` 日期/文档提及、可选中英文自动加空格。 |
-| **表格、双栏与媒体** | CSV/TSV 粘贴建表、行列拖拽换位、跨格合并拆分、16 色底色、按列自然排序；可调比例双栏布局；空间自定义附件目录与移动自动重链、图片无损裁剪（保留原图）与页面内 GIF 播放；框选多块批量操作与目录拖拽移动整章。 |
+| **表格、双栏与媒体** | CSV/TSV 粘贴建表、行列拖拽换位、跨格合并拆分、16 色底色、按列自然排序；可调比例双栏布局；空间自定义附件目录与移动自动重链、图片无损裁剪（保留原图）与页面内 GIF 与动态 WebP 播放；框选多块批量操作与目录拖拽移动整章。 |
 | **分屏、命令栏与模板** | 最多四分屏并排或拆分为独立原生窗口；侧边栏多选与批量移动/建夹；零阻塞 <kbd>⌘K</kbd> 命令栏（拼音/首字母与多关键词全文检索、持久化磁盘缓存、<kbd>⇧⌘R</kbd> 跨文档替换与一键撤销）；空间模板（`{{date}}` / `{{time}}` / `{{weekday}}` / `{{title}}`）与 <kbd>⌥⌘T</kbd> 今日笔记。 |
 | **导图、双链与守护** | <kbd>⌃⌘M</kbd> 原生可导航文档思维导图；可选右侧文档小地图（CodeGlance 式整页缩略图与视口，默认关闭）；`[[双链]]` 跨空间补全、反向链接聚合与改名自动同步，`#标签` 全局整理；<kbd>⇧⌘F</kbd> 专注模式、段落余晖淡化、打字机滚动、字数目标与分屏只读锁；<kbd>⇧⌘M</kbd> 同步位置 Markdown 预览、纯 Go 矢量 PDF（Type 3 字形、目录书签与可点击链接） / 独立 HTML 导出；`.arcmd/history` 命名里程碑、Git 差异视图与 IDEA 式三栏合并恢复。 |
 | **两栖多维数据库** | 原生 `.db.md` 两栖多维表格引擎（每条记录即本地 `.md` + Frontmatter 双向同步，自带离线 GFM 表格快照）；支持表格、看板、日历（日/周/月/年/日程）、甘特时间轴、列表、画廊、图表、动态流与表单 **9 种视图**、18 种属性（含跨库双向 Relation / Rollup / Formula 2.0）、条件着色、CSV / Notion 导入、文档内嵌 Linked View 与 120 Hz 弹簧微动效。 |
@@ -141,7 +141,7 @@ ArcMD 直接以标准 **`.md` Markdown** 作为主格式，编辑时在后台原
 | <kbd>⌘N</kbd> / <kbd>⇧⌘N</kbd> / <kbd>⌥⌘B</kbd> / <kbd>⌥⌘G</kbd> | 新建文档 / 文件夹 / 白板 / 数据库 | <kbd>⇧⌘L</kbd> | 打开资料库（空间 / 插件 / 最近删除） |
 | <kbd>⌘&#92;</kbd> | 收起 / 展开侧边栏 | <kbd>⌃⇧=</kbd> / <kbd>⌃⇧−</kbd> | 添加 / 关闭分屏面板 |
 | <kbd>⇧⌘M</kbd> | 富文本 ⇄ Markdown 预览（同步位置） | <kbd>⇧⌘F</kbd> | 进入 / 退出专注模式 |
-| <kbd>⌘F</kbd> / <kbd>⇧⌘R</kbd> | 页内查找替换 / 跨文档查找替换 | <kbd>⌘D</kbd> / <kbd>⇧⌘D</kbd> | 添加移除书签 / 全部书签列表 |
+| <kbd>⌘F</kbd> / <kbd>⇧⌘H</kbd> / <kbd>⇧⌘R</kbd> | 页内查找 / 页内替换 / 跨文档替换 | <kbd>⌘D</kbd> / <kbd>⇧⌘D</kbd> | 添加移除书签 / 全部书签列表 |
 | <kbd>⌥⌘T</kbd> | 打开或创建今日笔记 | <kbd>⌥⌘Y</kbd> | 查看版本历史与差异恢复 |
 | <kbd>⌘=</kbd> / <kbd>⌘−</kbd> / <kbd>⌘0</kbd> | 放大 / 缩小页面 / 重置为 100% | <kbd>⇧⌘&#92;</kbd> | 一键清除选中文本样式与链接 |
 | <kbd>⌘J</kbd> | 向当前空间提问（空间问答） | <kbd>⇧⌘E</kbd> | 导出矢量 PDF（含书签与链接） |
@@ -150,20 +150,22 @@ ArcMD 直接以标准 **`.md` Markdown** 作为主格式，编辑时在后台原
 
 ## 性能
 
-在包含 **100 万字符、549 个章节、500 张表格与 9,912 个单元格**的混合文档中，连续执行 **100 次**输入、退格与滚动操作，在三个独立新进程中测量 CPU 单帧场景构建耗时（取中位数）：
+在包含 **100 万字符、549 个章节、500 张表格与 9,912 个单元格**的混合文档中，连续执行 **100 次**操作，在三个独立新进程中测量 CPU 单帧耗时与内存分配（取中位数）：
 
-| 操作 | P50 | P95 |
-| --- | ---: | ---: |
-| ⌨️ 输入 | **0.248 ms** | **0.304 ms** |
-| ⌫ 退格 | **0.245 ms** | **0.284 ms** |
-| 🖱️ 滚动 | **0.447 ms** | **1.059 ms** |
+| 场景 | 场景构建 P50 | 场景构建 P95 | 含事件处理 P50 | 单次分配量 |
+| --- | ---: | ---: | ---: | ---: |
+| ⌨️ 正文输入 | **0.107 ms** | **0.159 ms** | **0.114 ms** | **0.030 MB** |
+| ⌫ 退格删除 | **0.060 ms** | **0.106 ms** | **0.067 ms** | **0.016 MB** |
+| 🔍 打开查找框输入 | **0.102 ms** | **0.154 ms** | **0.107 ms** | **0.030 MB** |
+| 🈳 输入法连续候选更新 | **0.117 ms** | **0.156 ms** | **0.120 ms** | **0.042 MB** |
+| 🖱️ 滚动（4,000 DIP） | **0.340 ms** | **2.143 ms** | **0.341 ms** | **0.331 MB** |
 
-120 Hz 显示器的每帧预算约为 **8.3 ms**。即使面对百万字长文，CPU 场景构建的 P95 仍低于 **1.1 ms**；包含事件处理的正文输入 P50 为 **0.249 ms**，打开查找框输入为 **0.260 ms**，输入法连续候选更新为 **0.234 ms**，单次普通输入分配量约 **0.063 MB/次**（分配吞吐，非常驻内存）。
+> 120 Hz 显示器的单帧预算约为 **8.3 ms**；「单次分配量」为每次操作的临时分配吞吐，非常驻内存。
 
 <details>
 <summary>测试环境与测量说明</summary>
 
-- **硬件与环境**：Apple M5 / 24 GiB，macOS 26.5.1，Go 1.27.3，MyGo v0.10.0，`CGO_ENABLED=0`。
+- **硬件与环境**：Apple M5 / 24 GiB，macOS 26.5.1，Go 1.27.3，MyGo v1.0.0-beta.4，`CGO_ENABLED=0`。
 - **统计口径**：通过无窗口宿主运行完整帧构建管线，测量 CPU 场景构建耗时；不包含系统事件分发、GPU 光栅化呈现与显示器延迟，因此不直接等同于端到端屏幕延迟。
 - **复现方法**：详见[性能报告（英文）](docs/performance.md)与[基准测试工具（英文）](tools/perf/README.md)。
 
@@ -203,7 +205,8 @@ ARCMD_HOME=/tmp/arcmd-dev CGO_ENABLED=0 go run ./cmd/arcmd
 构建原生应用安装包（详见[构建与发布指南](docs/building.md)）：
 
 ```sh
-CGO_ENABLED=0 go run github.com/egoist/mygo/cmd/mygo@v0.11.1 build
+mygo_version=$(go list -m -f '{{.Version}}' github.com/egoist/mygo)
+CGO_ENABLED=0 go run "github.com/egoist/mygo/cmd/mygo@${mygo_version}" build
 ```
 
 ---
@@ -212,10 +215,12 @@ CGO_ENABLED=0 go run github.com/egoist/mygo/cmd/mygo@v0.11.1 build
 
 欢迎在[功能路线图（#80）](https://github.com/Ciao1019/ArcMD/issues/80)查看后续规划与参与投票，或通过 [GitHub Issues](https://github.com/Ciao1019/ArcMD/issues) 提交问题与建议、直接发起 Pull Request。动手前请先阅读[架构说明（英文）](docs/architecture.md)与[贡献约定](AGENTS.md)。
 
-提交改动前请确保以下检查通过：
+用 `./tools/gofmt -w <文件>` 格式化 Go 代码，本地和 CI 都会使用 `go.mod` 指定版本的 gofmt。每次克隆后可运行一次 `git config --local core.hooksPath .githooks`，让 Git 在提交前检查暂存的 Go 文件。Windows 下请使用 Git Bash。
+
+提交改动前请运行以下检查。
 
 ```sh
-gofmt -l .
+./tools/gofmt --check .
 CGO_ENABLED=0 go vet ./...
 CGO_ENABLED=0 go test ./...
 CGO_ENABLED=0 GOOS=linux go build ./...
@@ -241,6 +246,8 @@ ARCMD_SNAPSHOT=/tmp/arcmd-shots CGO_ENABLED=0 go test -run Snapshot ./internal/a
 <br>
 
 <sub>如果 ArcMD 对你有帮助，点一颗 ⭐ Star 同样是最好的支持。</sub>
+
+<sub>💖 <a href="https://github.com/Ciao1019/ArcMD/issues/278">查看赞赏致谢墙</a></sub>
 
 </div>
 

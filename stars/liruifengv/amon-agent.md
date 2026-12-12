@@ -1,6 +1,6 @@
 ---
 project: amon-agent
-stars: 183
+stars: 184
 description: |-
     Amon - Your AI coworker running on your desktop
 url: https://github.com/liruifengv/amon-agent

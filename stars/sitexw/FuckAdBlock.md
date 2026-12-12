@@ -1,6 +1,6 @@
 ---
 project: FuckAdBlock
-stars: 1896
+stars: 1895
 description: |-
     Detects ad blockers (AdBlock, ...)
 url: https://github.com/sitexw/FuckAdBlock

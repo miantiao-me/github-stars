@@ -1,6 +1,6 @@
 ---
 project: selfhosted-music-overview
-stars: 1306
+stars: 1307
 description: |-
     A table listing software network services which can be hosted on your own servers
 url: https://github.com/basings/selfhosted-music-overview

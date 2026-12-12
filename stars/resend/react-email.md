@@ -1,6 +1,6 @@
 ---
 project: react-email
-stars: 20038
+stars: 20062
 description: |-
     💌 Build and send emails using React
 url: https://github.com/resend/react-email

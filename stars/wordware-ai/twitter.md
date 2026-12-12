@@ -1,6 +1,6 @@
 ---
 project: twitter
-stars: 1448
+stars: 1446
 description: |-
     AI Agent for Twitter Personality Analysis
 url: https://github.com/wordware-ai/twitter

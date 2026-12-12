@@ -1,6 +1,6 @@
 ---
 project: egg
-stars: 18988
+stars: 18989
 description: |-
     🥚🥚🥚🥚 Born to build better enterprise frameworks and apps with Node.js & Koa. https://codewiki.google/github.com/eggjs/egg
 url: https://github.com/eggjs/egg

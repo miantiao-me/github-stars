@@ -1,6 +1,6 @@
 ---
 project: immortalwrt
-stars: 12050
+stars: 12089
 description: |-
     An opensource OpenWrt variant for mainland China users.
 url: https://github.com/immortalwrt/immortalwrt

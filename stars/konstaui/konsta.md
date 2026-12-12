@@ -1,6 +1,6 @@
 ---
 project: konsta
-stars: 4305
+stars: 4309
 description: |-
     Mobile UI components made with Tailwind CSS
 url: https://github.com/konstaui/konsta

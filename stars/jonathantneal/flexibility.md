@@ -1,6 +1,6 @@
 ---
 project: flexibility
-stars: 4274
+stars: 4271
 description: |-
     A JavaScript polyfill for Flexbox
 url: https://github.com/jonathantneal/flexibility

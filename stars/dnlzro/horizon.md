@@ -1,6 +1,6 @@
 ---
 project: horizon
-stars: 652
+stars: 653
 description: |-
     The current sky at your approximate location, rendered as a CSS gradient
 url: https://github.com/dnlzro/horizon

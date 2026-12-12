@@ -1,6 +1,6 @@
 ---
 project: ionicons
-stars: 18279
+stars: 18291
 description: |-
     Premium hand-crafted icons built by Ionic, for Ionic apps and web apps everywhere 🌎
 url: https://github.com/ionic-team/ionicons

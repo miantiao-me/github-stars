@@ -1,6 +1,6 @@
 ---
 project: firecrawl
-stars: 217215
+stars: 219753
 description: |-
     Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 url: https://github.com/firecrawl/firecrawl

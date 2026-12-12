@@ -1,6 +1,6 @@
 ---
 project: trystero
-stars: 2888
+stars: 2899
 description: |-
     ✨🤝✨ Instant peer-to-peer multiplayer for the web — no server required.
 url: https://github.com/dmotz/trystero

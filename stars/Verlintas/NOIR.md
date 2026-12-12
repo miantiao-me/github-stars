@@ -1,6 +1,6 @@
 ---
 project: NOIR
-stars: 3821
+stars: 3888
 description: |-
     手机隐私审计：用 adb 扫出 Android 应用的权限、上报端点与数据流向，并给出可回滚的处置。Desktop Android leak audit: permissions, endpoints, data flows, reversible fixes.
 url: https://github.com/Verlintas/NOIR
@@ -184,12 +184,16 @@ scoop install adb jadx
 到 [Releases](https://github.com/Verlintas/NOIR/releases) 下载对应平台的 portable 包：
 
 ```
-noir-vX.Y.Z-macOS-arm64-portable.zip
-noir-vX.Y.Z-macOS-x86_64-portable.zip
+noir-vX.Y.Z-macOS-AppleSilicon-portable.zip
+noir-vX.Y.Z-macOS-Intel-portable.zip
 noir-vX.Y.Z-Windows-portable.zip
 noir-vX.Y.Z-Linux-portable.zip
 SHA256SUMS.txt
 ```
+
+Apple Silicon（M1/M2/M3/M4…）用 `macOS-AppleSilicon`，Intel Mac 用 `macOS-Intel`。
+macOS 28 起不再支持 Rosetta，Intel 包在 Apple Silicon 上只能用到 macOS 27；
+下载错了 `Start NOIR.command` 会直接提示，`noir doctor` 也会显示当前运行时。
 
 解压后**双击启动器**即可，包内自带运行时，**不需要安装 Java**：
 
@@ -311,6 +315,15 @@ noir explain com.example.app  # 从报告解释某个应用为什么被标记
 noir diff old/report.json new/report.json   # 对比两次扫描
 noir diff old.apk new.apk                   # 对比同一应用的两个版本（离线）
 noir history                              # 扫描历史与变化趋势
+noir keygen                               # 生成 Ed25519 报告签名密钥
+noir sign noir-out                        # 给 report.json 签名，生成 report.sig.json
+noir verify noir-out                      # 校验报告是否被改过
+noir policy init --report noir-out        # 从报告生成 noir.policy.json 基线
+noir policy check --report noir-out       # 对比基线，漂移时退出码 1
+noir plan --report noir-out               # 查看当前的 appops 计划
+noir plan --simulate --report noir-out    # 模拟撤销权限/拦截追踪域名后的风险
+noir undo --report noir-out               # dry-run：查看回滚命令
+noir undo --apply --report noir-out       # 执行回滚
 noir ui                   # 扫描并渲染仪表盘
 noir auto                 # 扫描 + 分类 + 生成处置计划（dry-run）
 noir auto --apply         # 执行安全的 appops 动作（可回滚）
@@ -334,6 +347,10 @@ noir block com.example.app --apply
 | `--user-only` | 只保留用户安装的应用，跳过系统应用 |
 | `--format <list>` | 报告格式：`md,html,csv,sarif,junit`（默认 `md,html,csv`） |
 | `--fail-on-score <n>` | 有应用分数 ≥ N 时退出码为 1，适合 CI |
+| `--key <file>` | 签名密钥（默认 `~/.noir/keys/report-signing.pk8`） |
+| `--sig <file>` | 校验时指定签名文件（默认 `report.sig.json`） |
+| `--policy <file>` | 策略文件（默认 `noir.policy.json`） |
+| `--force` | 覆盖已有的签名密钥或策略文件 |
 | `--adb <path>` / `--jadx <path>` | 手动指定工具路径 |
 | `--yes` | 自动化场景下跳过确认 |
 
@@ -481,6 +498,123 @@ noir scan --format sarif,junit --fail-on-score 40
 
 `report.json` 始终会写，其他格式由 `--format` 控制。
 
+## 报告签名与校验
+
+把报告发给别人时，可以证明它没有被改过。NOIR 用 Ed25519 对 `report.json` 的
+**原始字节**签名，任何改动（分数、包名、端点、甚至空格）都会让校验失败。
+
+```bash
+noir keygen                 # 首次生成密钥，打印 keyId
+noir sign noir-out          # 生成 noir-out/report.sig.json
+noir verify noir-out        # result OK，退出码 0
+noir verify noir-out --json # 机器可读
+```
+
+- 私钥默认在 `~/.noir/keys/report-signing.pk8`（权限 600），公钥在同目录 `.pub`
+- `report.sig.json` 内嵌公钥、keyId、sha256、签名时间和签名，接收方不需要额外文件
+- 报告被改过时 `noir verify` 退出码为 1，方便脚本/CI 拒绝被篡改的报告
+- `keyId` 是信任锚：第一次收到报告时，通过可信渠道核对 keyId（或公钥），之后只认这个 keyId
+- `--key <file>` 可以指定其他密钥；`noir keygen --force` 覆盖旧密钥（旧签名仍可验证）
+
+```bash
+# 生成报告后立即签名，再把两个文件一起发出去
+noir scan --out shared && noir sign shared
+```
+
+## 策略基线：`noir policy`
+
+`noir diff` 回答“这次和上次比变了吗”，`noir policy` 回答“这台手机现在还应不应该长这样”。
+它把一次扫描变成可版本化的基线，不需要常驻进程，cron / 计划任务 / CI 都能跑。
+
+```bash
+# 从当前报告生成基线（第一次）
+noir policy init --report noir-out
+
+# 以后每次扫描后检查漂移；有新增权限/端点/分数上升就退出 1
+noir scan --out noir-out
+noir policy check --report noir-out
+```
+
+基线文件 `noir.policy.json` 是可读 JSON，包含每个应用的分数、分类、权限和端点，以及规则：
+
+```json
+{
+  "rules": {
+    "minScore": 0,
+    "newAppScore": 12,
+    "maxScore": 40,
+    "forbidPermissions": ["READ_SMS", "RECORD_AUDIO"],
+    "forbidHosts": ["*.doubleclick.net"]
+  },
+  "apps": {
+    "com.example.a": {
+      "score": 18,
+      "category": "TELEMETRY",
+      "permissions": ["INTERNET", "READ_CONTACTS"],
+      "endpoints": ["https://api.example.com/v1"]
+    }
+  }
+}
+```
+
+检查内容：
+
+- **新增权限 / 新增端点**：基线里没有的就报
+- **分数上升**：任何上升都报（`old -> new`）
+- **新装应用**：分数 ≥ `newAppScore` 报
+- **禁止项**：`forbidPermissions` / `forbidHosts`（支持 `*.example.com`）
+- **全局上限**：任何应用分数 > `maxScore`
+- **移除应用**：只提示，不算违规
+
+```bash
+# 生成基线时直接写规则，不用手改 JSON
+noir policy init --report noir-out \
+  --forbid-permission READ_SMS,RECORD_AUDIO \
+  --forbid-host '*.doubleclick.net,*.ads.example' \
+  --new-app-score 15 --max-score 35
+
+# 机器可读，适合流水线
+noir policy check --report noir-out --json
+```
+
+退出码 1 表示有违规，0 表示和基线一致。`--min-score` 可以让基线只关心高风险应用，
+低于该分数的应用不会因为新装而误报。
+
+## 计划与回滚：`noir plan` / `noir undo`
+
+先看要做什么，再决定做不做：
+
+```bash
+noir plan --report noir-out            # 当前的 appops 计划 + 回滚命令
+noir plan --simulate --report noir-out # 模拟：撤销权限/拦截追踪域名能降多少分
+```
+
+`--simulate` 会逐个应用给出：
+
+```
+com.example.a  score 26 -> 12 (-14)
+  revoke  READ_SMS, READ_CONTACTS  (-12)
+  block   track.example.com        (-3)
+  keep    push.example.com
+  may break: 短信验证码, 联系人同步
+```
+
+- `revoke`：撤销所有敏感权限后的分数，以及可能影响的功能
+- `block`：在撤销权限的基础上再拦截追踪域名，边际收益单独列出
+- `keep`：功能域名（推送/登录/更新/支付），**不要拦**
+- `review`：用途不明，需要人工判断
+
+`noir undo` 读取 `rollback.txt` / `block-rollback.txt`，把 appops 模式恢复、把
+`pm uninstall --user` 卸掉的应用装回来：
+
+```bash
+noir undo --report noir-out          # dry-run，只打印命令
+noir undo --apply --report noir-out  # 执行，任何一条失败退出码 1
+noir undo --apply --report noir-out --json
+```
+
+回滚文件里的 serial 默认照用；换过设备/需要指定时加 `--serial <id>`。
+
 ## DeepScan：一条命令反编译 + 处置
 
 ```bash
@@ -514,15 +648,35 @@ noir-out/
 ├── report.csv                # 表格导出（每行一个应用，适合 Excel）
 ├── report.sarif              # --format sarif 时生成
 ├── report.junit.xml          # --format junit 时生成
+├── report.sig.json           # noir sign 时生成（Ed25519 签名）
 ├── ignore.txt                # 本次使用的忽略规则（使用 --ignore 时生成）
 ├── domains-trackers.txt      # 统计/广告/崩溃上报，可整份导入
 ├── domains-other.txt         # 用途不明，导入前逐条判断
 ├── domains-functional.txt    # 推送/登录/更新/支付/商店/云同步，禁止拦截
 ├── domains.txt               # 等于 trackers（兼容旧脚本）
+├── coverage.txt              # 设备包总数、候选、跳过原因、失败项
 ├── plan.txt                  # 本次可执行的 appops
 ├── applied.txt               # 实际执行的命令、退出码、完整 stdout/stderr
 └── rollback.txt              # 回滚命令（成功后写入修改前的 AppOps 模式）
 ```
+
+`report.md` 和 `report.html` 顶部有一段 **Read this first**：按分数列出最值得先看的
+应用，把权限翻译成可能受影响的功能（短信验证码、联系人同步、定位…），并分开
+**可安全拦截的追踪域名**、**必须保留的功能域名**（推送/登录/更新/支付）和
+**需要人工判断的域名**。每个应用的详情里也会列出 `may break`，避免“为了降分把功能拦坏”。
+
+## 如何读报告
+
+- `permissions` 是本应用 manifest **申请**的权限；`grantedPermissions` 是本应用实际授予；
+  `uidPermissions` 是共享 UID 授予（同 UID 的任何包都能用）。共享 UID 应用不要把三者混为一谈。
+- `dataTypes` 是权限能触达的数据类别，`uploadHosts` 是从 APK 里看到的端点。
+  NOIR **不声称**某个数据类型一定传到某个域名；`leaks` 字段保留但为空。
+- 扫描覆盖 `classes*.dex`、`resources.arsc`、`assets/`、`res/raw/`、`lib/**/*.so`；
+  支持 `http(s)`、`ws(s)`、`coap(s)`、`ftp`。运行时拼接的 URL 和纯域名仍可能漏。
+- 端点已过滤模板、内网/回环、文档地址和 HTML 残片；剩下的仍建议人工复核。
+- `coverage.txt` 说明哪些包没进报告、为什么；不要把它当成“设备上只有这些应用”。
+- `vendor` 只按包名前缀，不从 SDK 域名猜；查不到就是 `null`。
+- 分数是权限 + 端点 + 系统/调试状态的加权和，`scoreReasons` 给出明细；它是排序信号，不是判决。
 
 ## 隐私
 
@@ -533,7 +687,10 @@ noir-out/
 
 ## 缓存
 
-扫描结果按 `设备/构建指纹 + 包名 + APK 路径` 缓存在 `~/.noir/endpoints-v3.tsv`。应用更新后路径变化会自动重新分析，失败/半截扫描不会写入缓存。
+端点按 `设备/构建指纹 + 包名 + APK 路径` 缓存在 `~/.noir/endpoints-v4.tsv`；
+清单权限按 `包名 + versionCode` 缓存在 `~/.noir/permissions-v1.tsv`。
+应用更新后版本/路径变化会自动重新分析，失败/半截扫描不会写入端点缓存。
+首次扫描需要读取每个 APK 的清单和端点，之后同一版本只扫描新增/变化的 APK。
 
 ---
 
@@ -610,7 +767,9 @@ IP、`localhost` 和带 `test`/`staging` 的域名会被自动剔除。
 - [x] APK 版本对比（离线）
 - [x] 扫描历史与趋势（`noir history`）
 - [x] CI 输出（SARIF / JUnit / `--fail-on-score`）
-- [ ] 扫描结果签名
+- [x] 扫描结果签名（Ed25519）
+- [x] 策略基线与漂移检查（`noir policy`）
+- [x] 计划模拟与一键回滚（`noir plan --simulate` / `noir undo`）
 
 ## 免责声明
 

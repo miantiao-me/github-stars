@@ -1,6 +1,6 @@
 ---
 project: t3code
-stars: 90240
+stars: 98104
 description: |-
     The best way to control Claude Code, Codex and more from any computer or phone
 url: https://github.com/pingdotgg/t3code
@@ -58,6 +58,8 @@ It works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, M
 | Arch Linux     | `yay -S t3code-bin`                                                  |
 | Nix            | `nix profile add github:NixOS/nixpkgs/nixos-unstable#t3code`         |
 | Debian, Ubuntu | `.deb` from [Releases](https://github.com/pingdotgg/t3code/releases) |
+
+If you haven't added the Extras bucket, run `scoop bucket add extras` before installing with Scoop.
 
 ### Command line
 

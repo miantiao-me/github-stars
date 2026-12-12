@@ -1,6 +1,6 @@
 ---
 project: rough-notation
-stars: 9779
+stars: 9782
 description: |-
     Create and animate hand-drawn annotations on a web page
 url: https://github.com/rough-stuff/rough-notation

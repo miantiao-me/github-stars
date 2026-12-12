@@ -1,6 +1,6 @@
 ---
 project: shake.js
-stars: 1503
+stars: 1502
 description: |-
     A custom 'shake' event plugin for mobile web browsers using device accelerometer.
 url: https://github.com/alexgibson/shake.js

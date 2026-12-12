@@ -1,6 +1,6 @@
 ---
 project: node-schedule
-stars: 9193
+stars: 9192
 description: |-
     A cron-like and not-cron-like job scheduler for Node.
 url: https://github.com/node-schedule/node-schedule

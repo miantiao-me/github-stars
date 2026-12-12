@@ -1,6 +1,6 @@
 ---
 project: OpenCC
-stars: 10137
+stars: 10152
 description: |-
     Library for conversion between Traditional and Simplified Chinese
 url: https://github.com/BYVoid/OpenCC

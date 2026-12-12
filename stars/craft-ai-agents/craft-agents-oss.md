@@ -1,6 +1,6 @@
 ---
 project: craft-agents-oss
-stars: 7351
+stars: 7352
 description: |-
     null
 url: https://github.com/craft-ai-agents/craft-agents-oss

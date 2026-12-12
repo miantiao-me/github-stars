@@ -1,6 +1,6 @@
 ---
 project: Cap
-stars: 26001
+stars: 26285
 description: |-
     Open source Loom alternative. Beautiful, shareable screen recordings.
 url: https://github.com/CapSoftware/Cap

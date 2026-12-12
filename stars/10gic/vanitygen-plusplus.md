@@ -1,6 +1,6 @@
 ---
 project: vanitygen-plusplus
-stars: 408
+stars: 410
 description: |-
     A vanity address generator supporting over 100 cryptocurrencies including BTC, ETH, LTC, TRX, and more.
 url: https://github.com/10gic/vanitygen-plusplus

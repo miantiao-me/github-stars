@@ -3,7 +3,7 @@ project: shutiao-life
 stars: 75
 description: |-
     shutiao-life is a beautiful podcast template built with TanStack Start
-url: https://github.com/shutiao-org/shutiao-life
+url: https://github.com/sun0225SUN/shutiao-life
 ---
 
 

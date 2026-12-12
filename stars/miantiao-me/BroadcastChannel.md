@@ -1,6 +1,6 @@
 ---
 project: BroadcastChannel
-stars: 2087
+stars: 2091
 description: |-
     Turn your Telegram Channel into a MicroBlog.
 url: https://github.com/miantiao-me/BroadcastChannel
@@ -21,7 +21,7 @@ English | [简体中文](./README.zh-cn.md)
 - **Turn your Telegram Channel into a MicroBlog**
 - **SEO friendly** `/sitemap.xml`
 - **0 JS on the browser side**
-- **RSS and RSS JSON** `/rss.xml` `/rss.json`
+- **RSS, Atom, and JSON Feed** `/rss.xml` `/atom.xml` `/rss.json`
 
 ## 🪧 Demo
 
@@ -32,7 +32,7 @@ English | [简体中文](./README.zh-cn.md)
 - [APPDO 数字生活指南](https://mini.appdo.xyz/)
 - [85.60×53.98卡粉订阅/提醒](https://tg.docofcard.com/)
 - [ALL About RSS](https://blog.rss.tips/)
-- [PlayStation 新闻转发](https://playstationnews.pages.dev)
+- [PlayStation 新闻转发](https://playstation.hwaet.workers.dev)
 - [Yu's Life](https://daily.pseudoyu.com/)
 - [OKHK 分享](https://tg.okhk.net/)
 - [\_My. Tricks 🎩 Collection](https://channel.mykeyvans.com)

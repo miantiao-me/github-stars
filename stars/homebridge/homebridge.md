@@ -1,6 +1,6 @@
 ---
 project: homebridge
-stars: 25578
+stars: 25590
 description: |-
     HomeKit support for the impatient.
 url: https://github.com/homebridge/homebridge

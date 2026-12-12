@@ -1,6 +1,6 @@
 ---
 project: scalar
-stars: 16496
+stars: 16548
 description: |-
     Scalar is an open-source API platform:　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　🌐 Modern REST API Client　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　📖 Beautiful API References　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　✨ 1st-Class OpenAPI/Swagger Support
 url: https://github.com/scalar/scalar
@@ -172,6 +172,7 @@ And there's an ever-growing list of plugins and integrations:
 - [.NET ASP.NET Core](https://scalar.com/products/api-references/integrations/aspnetcore/integration)
 - [Aspire](https://scalar.com/products/api-references/integrations/aspire)
 - [AdonisJS](https://scalar.com/products/api-references/integrations/adonisjs)
+- [Angular](https://scalar.com/products/api-references/integrations/angular)
 - [Astro](https://scalar.com/products/api-references/integrations/astro)
 - [Django Ninja](https://scalar.com/products/api-references/integrations/django-ninja)
 - [Django](https://scalar.com/products/api-references/integrations/django)
@@ -398,17 +399,17 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                 </a>
             </td>
             <td align="center">
-                <a href="https://github.com/bielu">
-                    <img src="https://avatars.githubusercontent.com/u/2244074?v=4&amp;s=200" width="100;" alt="bielu"/>
-                    <br />
-                    <sub><b>bielu</b></sub>
-                </a>
-            </td>
-            <td align="center">
                 <a href="https://github.com/bgrcs">
                     <img src="https://avatars.githubusercontent.com/u/18078763?v=4&amp;s=200" width="100;" alt="bgrcs"/>
                     <br />
                     <sub><b>bgrcs</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/bielu">
+                    <img src="https://avatars.githubusercontent.com/u/2244074?v=4&amp;s=200" width="100;" alt="bielu"/>
+                    <br />
+                    <sub><b>bielu</b></sub>
                 </a>
             </td>
             <td align="center">
@@ -419,40 +420,26 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                 </a>
             </td>
             <td align="center">
-                <a href="https://github.com/AbdelhamidKhald">
-                    <img src="https://avatars.githubusercontent.com/u/140171792?v=4&amp;s=200" width="100;" alt="AbdelhamidKhald"/>
-                    <br />
-                    <sub><b>AbdelhamidKhald</b></sub>
-                </a>
-            </td>
-		</tr>
-		<tr>
-            <td align="center">
-                <a href="https://github.com/charan-rathore">
-                    <img src="https://avatars.githubusercontent.com/u/180254320?v=4&amp;s=200" width="100;" alt="charan-rathore"/>
-                    <br />
-                    <sub><b>charan-rathore</b></sub>
-                </a>
-            </td>
-            <td align="center">
                 <a href="https://github.com/DanShinde">
                     <img src="https://avatars.githubusercontent.com/u/112338485?v=4&amp;s=200" width="100;" alt="DanShinde"/>
                     <br />
                     <sub><b>DanShinde</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
-                <a href="https://github.com/alonfaraj">
-                    <img src="https://avatars.githubusercontent.com/u/15960497?v=4&amp;s=200" width="100;" alt="alonfaraj"/>
+                <a href="https://github.com/AbdelhamidKhald">
+                    <img src="https://avatars.githubusercontent.com/u/140171792?v=4&amp;s=200" width="100;" alt="AbdelhamidKhald"/>
                     <br />
-                    <sub><b>alonfaraj</b></sub>
+                    <sub><b>AbdelhamidKhald</b></sub>
                 </a>
             </td>
             <td align="center">
-                <a href="https://github.com/gevann">
-                    <img src="https://avatars.githubusercontent.com/u/6427337?v=4&amp;s=200" width="100;" alt="gevann"/>
+                <a href="https://github.com/charan-rathore">
+                    <img src="https://avatars.githubusercontent.com/u/180254320?v=4&amp;s=200" width="100;" alt="charan-rathore"/>
                     <br />
-                    <sub><b>gevann</b></sub>
+                    <sub><b>charan-rathore</b></sub>
                 </a>
             </td>
             <td align="center">
@@ -463,19 +450,33 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                 </a>
             </td>
             <td align="center">
-                <a href="https://github.com/federicobond">
-                    <img src="https://avatars.githubusercontent.com/u/138426?v=4&amp;s=200" width="100;" alt="federicobond"/>
+                <a href="https://github.com/gevann">
+                    <img src="https://avatars.githubusercontent.com/u/6427337?v=4&amp;s=200" width="100;" alt="gevann"/>
                     <br />
-                    <sub><b>federicobond</b></sub>
+                    <sub><b>gevann</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
+            <td align="center">
+                <a href="https://github.com/alonfaraj">
+                    <img src="https://avatars.githubusercontent.com/u/15960497?v=4&amp;s=200" width="100;" alt="alonfaraj"/>
+                    <br />
+                    <sub><b>alonfaraj</b></sub>
+                </a>
+            </td>
             <td align="center">
                 <a href="https://github.com/AshishKumarPathak">
                     <img src="https://avatars.githubusercontent.com/u/45167222?v=4&amp;s=200" width="100;" alt="AshishKumarPathak"/>
                     <br />
                     <sub><b>AshishKumarPathak</b></sub>
+                </a>
+            </td>
+		</tr>
+		<tr>
+            <td align="center">
+                <a href="https://github.com/federicobond">
+                    <img src="https://avatars.githubusercontent.com/u/138426?v=4&amp;s=200" width="100;" alt="federicobond"/>
+                    <br />
+                    <sub><b>federicobond</b></sub>
                 </a>
             </td>
             <td align="center">
@@ -544,12 +545,21 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                 </a>
             </td>
             <td align="center">
+                <a href="https://github.com/aslanmuradov">
+                    <img src="https://avatars.githubusercontent.com/u/70092128?v=4&amp;s=200" width="100;" alt="aslanmuradov"/>
+                    <br />
+                    <sub><b>aslanmuradov</b></sub>
+                </a>
+            </td>
+            <td align="center">
                 <a href="https://github.com/Edgaraszs">
                     <img src="https://avatars.githubusercontent.com/u/55696268?v=4&amp;s=200" width="100;" alt="Edgaraszs"/>
                     <br />
                     <sub><b>Edgaraszs</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/guillaume-flambard">
                     <img src="https://avatars.githubusercontent.com/u/56681566?v=4&amp;s=200" width="100;" alt="guillaume-flambard"/>
@@ -557,13 +567,18 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>guillaume-flambard</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/adjsky">
                     <img src="https://avatars.githubusercontent.com/u/49305219?v=4&amp;s=200" width="100;" alt="adjsky"/>
                     <br />
                     <sub><b>adjsky</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/dalkedev">
+                    <img src="https://avatars.githubusercontent.com/u/150788324?v=4&amp;s=200" width="100;" alt="dalkedev"/>
+                    <br />
+                    <sub><b>dalkedev</b></sub>
                 </a>
             </td>
             <td align="center">
@@ -587,6 +602,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>TheVaan</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/mcollina">
                     <img src="https://avatars.githubusercontent.com/u/52195?v=4&amp;s=200" width="100;" alt="mcollina"/>
@@ -601,8 +618,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>cobyfrombrooklyn-bot</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/si-net">
                     <img src="https://avatars.githubusercontent.com/u/25386895?v=4&amp;s=200" width="100;" alt="si-net"/>
@@ -631,6 +646,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>Mohib834</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/lc-soft">
                     <img src="https://avatars.githubusercontent.com/u/1730073?v=4&amp;s=200" width="100;" alt="lc-soft"/>
@@ -645,8 +662,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>fuma-nama</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/chuckreynolds">
                     <img src="https://avatars.githubusercontent.com/u/46185?v=4&amp;s=200" width="100;" alt="chuckreynolds"/>
@@ -662,10 +677,10 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                 </a>
             </td>
             <td align="center">
-                <a href="https://github.com/SimonVadier">
-                    <img src="https://avatars.githubusercontent.com/u/97546195?v=4&amp;s=200" width="100;" alt="SimonVadier"/>
+                <a href="https://github.com/Duncanma">
+                    <img src="https://avatars.githubusercontent.com/u/18338424?v=4&amp;s=200" width="100;" alt="Duncanma"/>
                     <br />
-                    <sub><b>SimonVadier</b></sub>
+                    <sub><b>Duncanma</b></sub>
                 </a>
             </td>
             <td align="center">
@@ -675,6 +690,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>ledgersteve</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/timheuer">
                     <img src="https://avatars.githubusercontent.com/u/4821?v=4&amp;s=200" width="100;" alt="timheuer"/>
@@ -689,8 +706,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>wilcoschoneveld</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/ykdojo">
                     <img src="https://avatars.githubusercontent.com/u/1811651?v=4&amp;s=200" width="100;" alt="ykdojo"/>
@@ -719,11 +734,20 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>jpjpjp</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/trusta">
                     <img src="https://avatars.githubusercontent.com/u/7666444?v=4&amp;s=200" width="100;" alt="trusta"/>
                     <br />
                     <sub><b>trusta</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/josunghoon53">
+                    <img src="https://avatars.githubusercontent.com/u/54616153?v=4&amp;s=200" width="100;" alt="josunghoon53"/>
+                    <br />
+                    <sub><b>josunghoon53</b></sub>
                 </a>
             </td>
             <td align="center">
@@ -733,8 +757,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>dinwwwh</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/hex0id">
                     <img src="https://avatars.githubusercontent.com/u/5276261?v=4&amp;s=200" width="100;" alt="hex0id"/>
@@ -756,13 +778,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>soulchild</b></sub>
                 </a>
             </td>
-            <td align="center">
-                <a href="https://github.com/Duncanma">
-                    <img src="https://avatars.githubusercontent.com/u/18338424?v=4&amp;s=200" width="100;" alt="Duncanma"/>
-                    <br />
-                    <sub><b>Duncanma</b></sub>
-                </a>
-            </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/aqeelat">
                     <img src="https://avatars.githubusercontent.com/u/5212744?v=4&amp;s=200" width="100;" alt="aqeelat"/>
@@ -777,8 +794,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>WDaan</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/silkfire">
                     <img src="https://avatars.githubusercontent.com/u/1554615?v=4&amp;s=200" width="100;" alt="silkfire"/>
@@ -807,6 +822,15 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>kou029w</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
+            <td align="center">
+                <a href="https://github.com/SimonVadier">
+                    <img src="https://avatars.githubusercontent.com/u/97546195?v=4&amp;s=200" width="100;" alt="SimonVadier"/>
+                    <br />
+                    <sub><b>SimonVadier</b></sub>
+                </a>
+            </td>
             <td align="center">
                 <a href="https://github.com/SebastianBienert">
                     <img src="https://avatars.githubusercontent.com/u/17458785?v=4&amp;s=200" width="100;" alt="SebastianBienert"/>
@@ -821,8 +845,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>cyphercodes</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/PrinceManfred">
                     <img src="https://avatars.githubusercontent.com/u/777963?v=4&amp;s=200" width="100;" alt="PrinceManfred"/>
@@ -844,6 +866,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>mason-at-pieces</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/luc122c">
                     <img src="https://avatars.githubusercontent.com/u/7257092?v=4&amp;s=200" width="100;" alt="luc122c"/>
@@ -863,15 +887,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <img src="https://avatars.githubusercontent.com/u/80286021?v=4&amp;s=200" width="100;" alt="rcollas"/>
                     <br />
                     <sub><b>rcollas</b></sub>
-                </a>
-            </td>
-		</tr>
-		<tr>
-            <td align="center">
-                <a href="https://github.com/bobheadxi">
-                    <img src="https://avatars.githubusercontent.com/u/23356519?v=4&amp;s=200" width="100;" alt="bobheadxi"/>
-                    <br />
-                    <sub><b>bobheadxi</b></sub>
                 </a>
             </td>
             <td align="center">
@@ -895,6 +910,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>roman-ternovyi</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/rpmccarter">
                     <img src="https://avatars.githubusercontent.com/u/63772591?v=4&amp;s=200" width="100;" alt="rpmccarter"/>
@@ -909,8 +926,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>roryschadler</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/rmp135">
                     <img src="https://avatars.githubusercontent.com/u/3882803?v=4&amp;s=200" width="100;" alt="rmp135"/>
@@ -939,6 +954,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>STP5940</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/captainsafia">
                     <img src="https://avatars.githubusercontent.com/u/1857993?v=4&amp;s=200" width="100;" alt="captainsafia"/>
@@ -953,8 +970,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>realsama</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/ventocis">
                     <img src="https://avatars.githubusercontent.com/u/36198345?v=4&amp;s=200" width="100;" alt="ventocis"/>
@@ -983,6 +998,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>SergioChan</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/medz">
                     <img src="https://avatars.githubusercontent.com/u/5564821?v=4&amp;s=200" width="100;" alt="medz"/>
@@ -997,8 +1014,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>dotfortun</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/smoores-dev">
                     <img src="https://avatars.githubusercontent.com/u/5354254?v=4&amp;s=200" width="100;" alt="smoores-dev"/>
@@ -1027,11 +1042,20 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>sinh117801</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
-                <a href="https://github.com/dalkedev">
-                    <img src="https://avatars.githubusercontent.com/u/150788324?v=4&amp;s=200" width="100;" alt="dalkedev"/>
+                <a href="https://github.com/smrtfl">
+                    <img src="https://avatars.githubusercontent.com/u/89968283?v=4&amp;s=200" width="100;" alt="smrtfl"/>
                     <br />
-                    <sub><b>dalkedev</b></sub>
+                    <sub><b>smrtfl</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/tinchoz49">
+                    <img src="https://avatars.githubusercontent.com/u/819446?v=4&amp;s=200" width="100;" alt="tinchoz49"/>
+                    <br />
+                    <sub><b>tinchoz49</b></sub>
                 </a>
             </td>
             <td align="center">
@@ -1041,8 +1065,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>MatteoH2O1999</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/maxehmookau">
                     <img src="https://avatars.githubusercontent.com/u/690977?v=4&amp;s=200" width="100;" alt="maxehmookau"/>
@@ -1064,18 +1086,13 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>MeladKamari</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/mvt147">
                     <img src="https://avatars.githubusercontent.com/u/9066177?v=4&amp;s=200" width="100;" alt="mvt147"/>
                     <br />
                     <sub><b>mvt147</b></sub>
-                </a>
-            </td>
-            <td align="center">
-                <a href="https://github.com/theluckystrike">
-                    <img src="https://avatars.githubusercontent.com/u/51033404?v=4&amp;s=200" width="100;" alt="theluckystrike"/>
-                    <br />
-                    <sub><b>theluckystrike</b></sub>
                 </a>
             </td>
             <td align="center">
@@ -1085,8 +1102,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>michielbdejong</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/1571min">
                     <img src="https://avatars.githubusercontent.com/u/44085183?v=4&amp;s=200" width="100;" alt="1571min"/>
@@ -1115,6 +1130,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>Lazialize</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/Olexandr88">
                     <img src="https://avatars.githubusercontent.com/u/93856062?v=4&amp;s=200" width="100;" alt="Olexandr88"/>
@@ -1129,8 +1146,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>pat-s</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/pkucmus">
                     <img src="https://avatars.githubusercontent.com/u/6347418?v=4&amp;s=200" width="100;" alt="pkucmus"/>
@@ -1159,6 +1174,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>petvas</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/philsturgeon">
                     <img src="https://avatars.githubusercontent.com/u/67381?v=4&amp;s=200" width="100;" alt="philsturgeon"/>
@@ -1173,8 +1190,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>pdjohntony</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/RaphaelFakhri">
                     <img src="https://avatars.githubusercontent.com/u/153192858?v=4&amp;s=200" width="100;" alt="RaphaelFakhri"/>
@@ -1203,11 +1218,20 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>rickihastings</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/robert-dean">
                     <img src="https://avatars.githubusercontent.com/u/99672719?v=4&amp;s=200" width="100;" alt="robert-dean"/>
                     <br />
                     <sub><b>robert-dean</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/bobheadxi">
+                    <img src="https://avatars.githubusercontent.com/u/23356519?v=4&amp;s=200" width="100;" alt="bobheadxi"/>
+                    <br />
+                    <sub><b>bobheadxi</b></sub>
                 </a>
             </td>
             <td align="center">
@@ -1217,8 +1241,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>bardrop</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/bsdayo">
                     <img src="https://avatars.githubusercontent.com/u/41754841?v=4&amp;s=200" width="100;" alt="bsdayo"/>
@@ -1240,6 +1262,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>WilliamBonvini</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/danwithabox">
                     <img src="https://avatars.githubusercontent.com/u/144792741?v=4&amp;s=200" width="100;" alt="danwithabox"/>
@@ -1261,8 +1285,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>eightdeekay</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/FotieMConstant">
                     <img src="https://avatars.githubusercontent.com/u/42372656?v=4&amp;s=200" width="100;" alt="FotieMConstant"/>
@@ -1284,6 +1306,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>g-airey</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/gary5">
                     <img src="https://avatars.githubusercontent.com/u/7246502?v=4&amp;s=200" width="100;" alt="gary5"/>
@@ -1305,8 +1329,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>kwaichanz</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/lavagri">
                     <img src="https://avatars.githubusercontent.com/u/17247584?v=4&amp;s=200" width="100;" alt="lavagri"/>
@@ -1328,6 +1350,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>o-az</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/omerp-explorium">
                     <img src="https://avatars.githubusercontent.com/u/93073822?v=4&amp;s=200" width="100;" alt="omerp-explorium"/>
@@ -1349,8 +1373,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>dunklesToast</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/trleo">
                     <img src="https://avatars.githubusercontent.com/u/16346230?v=4&amp;s=200" width="100;" alt="trleo"/>
@@ -1372,18 +1394,13 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>zgcalebp</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/Huliiiiii">
                     <img src="https://avatars.githubusercontent.com/u/134658521?v=4&amp;s=200" width="100;" alt="Huliiiiii"/>
                     <br />
                     <sub><b>Huliiiiii</b></sub>
-                </a>
-            </td>
-            <td align="center">
-                <a href="https://github.com/smrtfl">
-                    <img src="https://avatars.githubusercontent.com/u/89968283?v=4&amp;s=200" width="100;" alt="smrtfl"/>
-                    <br />
-                    <sub><b>smrtfl</b></sub>
                 </a>
             </td>
             <td align="center">
@@ -1393,8 +1410,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>stratosblue</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/taljeon">
                     <img src="https://avatars.githubusercontent.com/u/169621860?v=4&amp;s=200" width="100;" alt="taljeon"/>
@@ -1423,6 +1438,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>thibaultleouay</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/thijskok">
                     <img src="https://avatars.githubusercontent.com/u/1344550?v=4&amp;s=200" width="100;" alt="thijskok"/>
@@ -1437,8 +1454,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>TomzBench</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/cookieguru">
                     <img src="https://avatars.githubusercontent.com/u/1888809?v=4&amp;s=200" width="100;" alt="cookieguru"/>
@@ -1467,6 +1482,15 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>ubay1</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
+            <td align="center">
+                <a href="https://github.com/Ultranmus">
+                    <img src="https://avatars.githubusercontent.com/u/140942235?v=4&amp;s=200" width="100;" alt="Ultranmus"/>
+                    <br />
+                    <sub><b>Ultranmus</b></sub>
+                </a>
+            </td>
             <td align="center">
                 <a href="https://github.com/mveselov-stack-wizard">
                     <img src="https://avatars.githubusercontent.com/u/117447605?v=4&amp;s=200" width="100;" alt="mveselov-stack-wizard"/>
@@ -1481,8 +1505,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>Mai0313</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/b84330808">
                     <img src="https://avatars.githubusercontent.com/u/6395743?v=4&amp;s=200" width="100;" alt="b84330808"/>
@@ -1504,6 +1526,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>WesleySkeen</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/rotciw">
                     <img src="https://avatars.githubusercontent.com/u/21119564?v=4&amp;s=200" width="100;" alt="rotciw"/>
@@ -1525,8 +1549,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>yama6a</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/rolldeep-stepmerrily">
                     <img src="https://avatars.githubusercontent.com/u/98504913?v=4&amp;s=200" width="100;" alt="rolldeep-stepmerrily"/>
@@ -1548,18 +1570,13 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>bingbeann</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/Chinlinlee">
                     <img src="https://avatars.githubusercontent.com/u/49154622?v=4&amp;s=200" width="100;" alt="Chinlinlee"/>
                     <br />
                     <sub><b>Chinlinlee</b></sub>
-                </a>
-            </td>
-            <td align="center">
-                <a href="https://github.com/cactyx">
-                    <img src="https://avatars.githubusercontent.com/u/5056880?v=4&amp;s=200" width="100;" alt="cactyx"/>
-                    <br />
-                    <sub><b>cactyx</b></sub>
                 </a>
             </td>
             <td align="center">
@@ -1569,8 +1586,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>foxfriends</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/carstenlebek">
                     <img src="https://avatars.githubusercontent.com/u/59960385?v=4&amp;s=200" width="100;" alt="carstenlebek"/>
@@ -1599,6 +1614,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>chrislearn</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/jensenbox">
                     <img src="https://avatars.githubusercontent.com/u/189265?v=4&amp;s=200" width="100;" alt="jensenbox"/>
@@ -1613,8 +1630,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>ClanEver</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/damiansan239">
                     <img src="https://avatars.githubusercontent.com/u/42095620?v=4&amp;s=200" width="100;" alt="damiansan239"/>
@@ -1643,6 +1658,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>benedekdaniel</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/darekaze">
                     <img src="https://avatars.githubusercontent.com/u/32747549?v=4&amp;s=200" width="100;" alt="darekaze"/>
@@ -1657,8 +1674,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>DavidNiessen</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/delputnam">
                     <img src="https://avatars.githubusercontent.com/u/1379730?v=4&amp;s=200" width="100;" alt="delputnam"/>
@@ -1687,6 +1702,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>diegolopes</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/DmitriiKhudiakov">
                     <img src="https://avatars.githubusercontent.com/u/148915384?v=4&amp;s=200" width="100;" alt="DmitriiKhudiakov"/>
@@ -1701,8 +1718,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>Garfielk</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/elliotnash">
                     <img src="https://avatars.githubusercontent.com/u/53949099?v=4&amp;s=200" width="100;" alt="elliotnash"/>
@@ -1731,11 +1746,20 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>froggy1014</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/facus26">
                     <img src="https://avatars.githubusercontent.com/u/18079059?v=4&amp;s=200" width="100;" alt="facus26"/>
                     <br />
                     <sub><b>facus26</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/filiabel">
+                    <img src="https://avatars.githubusercontent.com/u/25987724?v=4&amp;s=200" width="100;" alt="filiabel"/>
+                    <br />
+                    <sub><b>filiabel</b></sub>
                 </a>
             </td>
             <td align="center">
@@ -1745,8 +1769,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>abdulamite</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/MathurAditya724">
                     <img src="https://avatars.githubusercontent.com/u/57684218?v=4&amp;s=200" width="100;" alt="MathurAditya724"/>
@@ -1768,18 +1790,13 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>slash686</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/alewin">
                     <img src="https://avatars.githubusercontent.com/u/980844?v=4&amp;s=200" width="100;" alt="alewin"/>
                     <br />
                     <sub><b>alewin</b></sub>
-                </a>
-            </td>
-            <td align="center">
-                <a href="https://github.com/aslanmuradov">
-                    <img src="https://avatars.githubusercontent.com/u/70092128?v=4&amp;s=200" width="100;" alt="aslanmuradov"/>
-                    <br />
-                    <sub><b>aslanmuradov</b></sub>
                 </a>
             </td>
             <td align="center">
@@ -1789,8 +1806,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>Anandb71</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/gizero">
                     <img src="https://avatars.githubusercontent.com/u/1544064?v=4&amp;s=200" width="100;" alt="gizero"/>
@@ -1819,6 +1834,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>AniketR10</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/arashsheyda">
                     <img src="https://avatars.githubusercontent.com/u/38922203?v=4&amp;s=200" width="100;" alt="arashsheyda"/>
@@ -1833,8 +1850,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>aritztg</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/thisisarko">
                     <img src="https://avatars.githubusercontent.com/u/169167507?v=4&amp;s=200" width="100;" alt="thisisarko"/>
@@ -1863,6 +1878,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>saithis</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/BenJeau">
                     <img src="https://avatars.githubusercontent.com/u/22248828?v=4&amp;s=200" width="100;" alt="BenJeau"/>
@@ -1877,8 +1894,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>bdpiprava</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/Borisich">
                     <img src="https://avatars.githubusercontent.com/u/18186889?v=4&amp;s=200" width="100;" alt="Borisich"/>
@@ -1907,6 +1922,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>brianheineman</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/brunogrcsada">
                     <img src="https://avatars.githubusercontent.com/u/54673205?v=4&amp;s=200" width="100;" alt="brunogrcsada"/>
@@ -1921,13 +1938,11 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>Smyrcu</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
-                <a href="https://github.com/Tholdrim">
-                    <img src="https://avatars.githubusercontent.com/u/38507238?v=4&amp;s=200" width="100;" alt="Tholdrim"/>
+                <a href="https://github.com/cactyx">
+                    <img src="https://avatars.githubusercontent.com/u/5056880?v=4&amp;s=200" width="100;" alt="cactyx"/>
                     <br />
-                    <sub><b>Tholdrim</b></sub>
+                    <sub><b>cactyx</b></sub>
                 </a>
             </td>
             <td align="center">
@@ -1951,6 +1966,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>Jannchie</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/Joab0">
                     <img src="https://avatars.githubusercontent.com/u/96753252?v=4&amp;s=200" width="100;" alt="Joab0"/>
@@ -1965,8 +1982,13 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>joeseverino</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
+            <td align="center">
+                <a href="https://github.com/keonik">
+                    <img src="https://avatars.githubusercontent.com/u/46365891?v=4&amp;s=200" width="100;" alt="keonik"/>
+                    <br />
+                    <sub><b>keonik</b></sub>
+                </a>
+            </td>
             <td align="center">
                 <a href="https://github.com/jonataw">
                     <img src="https://avatars.githubusercontent.com/u/29772763?v=4&amp;s=200" width="100;" alt="jonataw"/>
@@ -1988,6 +2010,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>JosiahParry</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/Gulum">
                     <img src="https://avatars.githubusercontent.com/u/7810662?v=4&amp;s=200" width="100;" alt="Gulum"/>
@@ -2009,8 +2033,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>kaigritun</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/KevSlashNull">
                     <img src="https://avatars.githubusercontent.com/u/28510368?v=4&amp;s=200" width="100;" alt="KevSlashNull"/>
@@ -2032,6 +2054,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>kyllian</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/kyrregjerstad">
                     <img src="https://avatars.githubusercontent.com/u/98534972?v=4&amp;s=200" width="100;" alt="kyrregjerstad"/>
@@ -2047,14 +2071,19 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                 </a>
             </td>
             <td align="center">
+                <a href="https://github.com/rogervokma-stack">
+                    <img src="https://avatars.githubusercontent.com/u/275432938?v=4&amp;s=200" width="100;" alt="rogervokma-stack"/>
+                    <br />
+                    <sub><b>rogervokma-stack</b></sub>
+                </a>
+            </td>
+            <td align="center">
                 <a href="https://github.com/mrIubos">
                     <img src="https://avatars.githubusercontent.com/u/347127786?v=4&amp;s=200" width="100;" alt="mrIubos"/>
                     <br />
                     <sub><b>mrIubos</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/ShadiestGoat">
                     <img src="https://avatars.githubusercontent.com/u/48590492?v=4&amp;s=200" width="100;" alt="ShadiestGoat"/>
@@ -2069,6 +2098,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>momomuchu</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/da411d">
                     <img src="https://avatars.githubusercontent.com/u/12462454?v=4&amp;s=200" width="100;" alt="da411d"/>
@@ -2097,22 +2128,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>not-my-profile</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
-            <td align="center">
-                <a href="https://github.com/tinchoz49">
-                    <img src="https://avatars.githubusercontent.com/u/819446?v=4&amp;s=200" width="100;" alt="tinchoz49"/>
-                    <br />
-                    <sub><b>tinchoz49</b></sub>
-                </a>
-            </td>
-            <td align="center">
-                <a href="https://github.com/filiabel">
-                    <img src="https://avatars.githubusercontent.com/u/25987724?v=4&amp;s=200" width="100;" alt="filiabel"/>
-                    <br />
-                    <sub><b>filiabel</b></sub>
-                </a>
-            </td>
             <td align="center">
                 <a href="https://github.com/flovouin">
                     <img src="https://avatars.githubusercontent.com/u/5155149?v=4&amp;s=200" width="100;" alt="flovouin"/>
@@ -2127,6 +2142,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>Fdawgs</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/fredrik-aschehoug">
                     <img src="https://avatars.githubusercontent.com/u/15358786?v=4&amp;s=200" width="100;" alt="fredrik-aschehoug"/>
@@ -2141,8 +2158,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>galah92</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/GavinPizza">
                     <img src="https://avatars.githubusercontent.com/u/202810078?v=4&amp;s=200" width="100;" alt="GavinPizza"/>
@@ -2171,6 +2186,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>255kb</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/gurkanceylan41">
                     <img src="https://avatars.githubusercontent.com/u/165313565?v=4&amp;s=200" width="100;" alt="gurkanceylan41"/>
@@ -2185,8 +2202,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>haidargit</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/Hamidrzash">
                     <img src="https://avatars.githubusercontent.com/u/69453538?v=4&amp;s=200" width="100;" alt="Hamidrzash"/>
@@ -2215,6 +2230,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>CJHwong</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/hpmouton">
                     <img src="https://avatars.githubusercontent.com/u/61012928?v=4&amp;s=200" width="100;" alt="hpmouton"/>
@@ -2229,8 +2246,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>iagobalmeida</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/IceyWu">
                     <img src="https://avatars.githubusercontent.com/u/66096254?v=4&amp;s=200" width="100;" alt="IceyWu"/>
@@ -2259,6 +2274,8 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>tltsutltsu</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/IsaacJenkinsTPZ">
                     <img src="https://avatars.githubusercontent.com/u/184219738?v=4&amp;s=200" width="100;" alt="IsaacJenkinsTPZ"/>
@@ -2273,8 +2290,6 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <sub><b>andthexi</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/JacobCoffee">
                     <img src="https://avatars.githubusercontent.com/u/45884264?v=4&amp;s=200" width="100;" alt="JacobCoffee"/>
@@ -2287,6 +2302,13 @@ Contributions are welcome! Read the [`CONTRIBUTING`](CONTRIBUTING.md) guide.
                     <img src="https://avatars.githubusercontent.com/u/3315137?v=4&amp;s=200" width="100;" alt="jan-krueger"/>
                     <br />
                     <sub><b>jan-krueger</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/Tholdrim">
+                    <img src="https://avatars.githubusercontent.com/u/38507238?v=4&amp;s=200" width="100;" alt="Tholdrim"/>
+                    <br />
+                    <sub><b>Tholdrim</b></sub>
                 </a>
             </td>
 		</tr>

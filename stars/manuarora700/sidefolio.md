@@ -1,6 +1,6 @@
 ---
 project: sidefolio
-stars: 185
+stars: 186
 description: |-
     🧑‍💻 Source code for Sidefolio
 url: https://github.com/manuarora700/sidefolio

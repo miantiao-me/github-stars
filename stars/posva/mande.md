@@ -1,6 +1,6 @@
 ---
 project: mande
-stars: 1337
+stars: 1336
 description: |-
     800 bytes modern wrapper around fetch with smart defaults
 url: https://github.com/posva/mande

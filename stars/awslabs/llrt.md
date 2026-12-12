@@ -1,6 +1,6 @@
 ---
 project: llrt
-stars: 8865
+stars: 8873
 description: |-
     LLRT (Low Latency Runtime) is an experimental, lightweight JavaScript runtime designed to address the growing demand for fast and efficient Serverless applications.
 url: https://github.com/awslabs/llrt
@@ -212,6 +212,7 @@ _\* = Not native_<br />
 _\*\* = The `module.registerHooks()` API allows you to emulate some functionality. See also `example/register-hooks`._<br />
 
 Temporal uses the host time zone database. On Ubuntu 24.04+ and Debian 13+, install `tzdata-legacy` for legacy IANA names.
+Extended Temporal calendars can be enabled when building LLRT with the `extended-icu` feature.
 
 ## Using node_modules (dependencies) with LLRT
 

@@ -1,6 +1,6 @@
 ---
 project: bowel
-stars: 1328
+stars: 1440
 description: |-
     Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.
 url: https://github.com/21stware/bowel
@@ -30,13 +30,6 @@ Bowel is a <a href="https://github.com/MetaCubeX/mihomo">mihomo</a> (Clash Meta)
   <a href="https://github.com/21stware/bowel/releases"><img src="https://img.shields.io/github/downloads/21stware/bowel/total?label=downloads" alt="Downloads"></a>
 </p>
 
-<!-- Sponsor: one line of text, no logo or image. Replace the open-slot line with the sponsor's line and link. -->
-<p align="center">
-  <sub>SPONSOR</sub><br>
-  <a href="#sponsors">This line is open to a sponsor: one line of text, shown here and on bowel.dev.</a><br>
-  <sub>Sponsors support Bowel's development. Bowel does not review or endorse them; judge their reliability for yourself.</sub>
-</p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="site/shots/home-en-dark.webp">
@@ -44,7 +37,7 @@ Bowel is a <a href="https://github.com/MetaCubeX/mihomo">mihomo</a> (Clash Meta)
   </picture>
 </p>
 
-The desktop interface is built in Go and rendered directly via the GPU, with no WebView. The Android app is built with Flutter and has the same cards and skins.
+The interface is built in Go and rendered directly via the GPU, with no WebView, on the desktop and on Android alike. Phones, tablets and TVs get layouts of their own, with the same cards and skins.
 
 ## What's different
 
@@ -159,7 +152,7 @@ Or download the file for your platform from [Releases](https://github.com/21stwa
 
 | Platform | File | Needs |
 | --- | --- | --- |
-| macOS | `bowel-<version>-arm64.dmg`, or `-amd64.dmg` for Intel | macOS 12 or later, Apple silicon or Intel |
+| macOS | `bowel-<version>-arm64.dmg`, or `-amd64.dmg` for Intel | macOS 13 or later, Apple silicon or Intel |
 | Windows | `bowel-setup-<version>-amd64.exe` or `-arm64.exe` | x64 or Arm64 |
 | Linux | `bowel_<version>_<arch>.deb`, `bowel-<version>-1.<rpm arch>.rpm` or `bowel-<version>-linux-<arch>.tar.gz` | amd64 or arm64 |
 | Android | `bowel-<version>-android-arm64.apk`, or `-armv7.apk` for 32-bit TV boxes | Android 8.0 or later, arm64 or armv7 |
@@ -167,7 +160,7 @@ Or download the file for your platform from [Releases](https://github.com/21stwa
 - **macOS**: Drag Bowel into Applications. The app is signed with a Developer ID and notarized by Apple.
 - **Windows**: Run the installer. It isn't code-signed, so Windows may warn you before it runs.
 - **Linux**: Install the `.deb` or `.rpm`. For a user install in `~/.local`, download `install.sh` and the `.tar.gz` from the same release, then run `sh install.sh bowel-<version>-linux-<arch>.tar.gz` without unpacking the archive. This is separate from the package-repository script above.
-- **Android**: Install the APK, allowing your browser to install apps if asked. Android asks for VPN permission the first time you connect.
+- **Android**: Install the APK, allowing your browser to install apps if asked. It installs over an older Bowel and keeps its settings and Providers. Android asks for VPN permission the first time you connect.
 - **iOS**: Not released yet.
 
 Then add a provider (a subscription URL, node links or a QR code) and turn on takeover: [Install and get started](https://bowel.dev/en/docs/install/#first-steps).
@@ -184,7 +177,7 @@ Some features depend on the platform:
 | MCP server | Yes | Yes | Yes | No |
 | Command line and `bowel daemon` | Yes | Yes | Yes | No |
 | Route by app (rules) | Yes | Yes, never run on a real machine by us | Yes | Android 10 or later |
-| Apps that skip Bowel (exclusion list) | None | None | None | Yes, applies after a reconnect |
+| Apps that skip Bowel (exclusion list) | None | None | None | Yes |
 
 Routing by app is a kind of rule in a route group (App), and on Android the exclusion list is something else: an app on it skips the VPN, where no rule reaches it. Both are in [Route groups and nodes](https://bowel.dev/en/docs/routes/#routing-by-app).
 
@@ -245,16 +238,20 @@ GOOS=linux GOARCH=amd64 ./scripts/fetch-core.sh
 go tool mygo build -platform linux/amd64 .
 ```
 
-The mobile apps are in `mobile/` and need Flutter and gomobile; Android also needs the Android SDK and NDK:
+The Android app is built with MyGo too, from the same code. It needs JDK 17 and the Android SDK, with `ANDROID_HOME` set and the NDK version that `mobile/android/build.sh` pins installed. The APK is written to `build/android/`; `-platform android/arm` builds the 32-bit one:
 
 ```bash
-./mobile/android/build.sh       # Android: mihomo, the launcher and the bridge
-./mobile/bridge/build.sh        # iOS: the bridge and the tunnel
-go generate ./...               # the app's translations and skins, from the desktop's
-cd mobile/flutter && flutter run
+JNI_DIR=$PWD/internal/droidvpn/kotlin/src/main/jniLibs ./mobile/android/build.sh mihomo  # the core, for the VPN
+GOOS=android ./scripts/fetch-core.sh            # the core's notices and the geo data
+go tool mygo build -platform android/arm64 .
 ```
 
-The Flutter app's translation table and skins are written from the desktop's Go, and `go test` fails when they are out of date. Its own strings, the ones the desktop does not have, are in `internal/i18n/flutter.go`.
+The iOS app, which isn't released, is built with MyGo from the same code as well, and needs Xcode. The core runs in a VPN tunnel built with gomobile, which the simulator can't run; the release workflow shows the device build:
+
+```bash
+go tool mygo build -platform ios/simulator .   # the app, for the simulator
+./mobile/ios/build-tunnel.sh device            # the tunnel the core runs in, for a device
+```
 
 - How it works and where the code is: [docs/architecture.md](docs/architecture.md)
 - The product's information architecture: [docs/product-ia.md](docs/product-ia.md)
@@ -263,19 +260,10 @@ The Flutter app's translation table and skins are written from the desktop's Go,
 
 Bowel was called Moho. The Go module is still `github.com/oboo/moho` and the bundle identifier `dev.moho.app`, which keeps macOS's camera and screen-recording permissions. On first launch the data in `~/Library/Application Support/Moho` moves to `…/bowel`.
 
-## Sponsors
-
-A sponsor gets one line of text at the top of this README and on [bowel.dev](https://bowel.dev/en/#sponsors), with a promo code for Bowel users if it offers one. It is a text ad: no logo or image.
-
-Sponsorship pays for Bowel's development and does not affect what Bowel does. Bowel does not review, test or endorse sponsors' products or services; judge their reliability for yourself before you use them.
-
-Want to appear here? Contact [@marchovis](https://t.me/marchovis) on Telegram.
-
 ## Credits
 
 - [mihomo](https://github.com/MetaCubeX/mihomo): the proxy core, GPL-3.0. The released apps run it as a separate program and do not link it. iOS has to link it, which is why the iOS app isn't released.
-- [MyGo](https://github.com/egoist/mygo): the native Go UI toolkit.
-- [Flutter](https://flutter.dev): the mobile apps' interface.
+- [MyGo](https://github.com/egoist/mygo): the native Go UI toolkit, on the desktop, Android and iOS.
 - [Raise Sans](resources/windows/fonts/): the typeface of the Windows and Linux apps, made from [Figtree](https://github.com/erikdkennedy/figtree) and [Noto Sans SC](https://github.com/notofonts/noto-cjk), SIL OFL 1.1. The macOS and mobile apps use the system's fonts.
 
 ## Contributors

@@ -1,6 +1,6 @@
 ---
 project: 5ire
-stars: 5380
+stars: 5382
 description: |-
     5ire is a cross-platform desktop AI assistant, MCP client. It compatible with major service providers,  supports local knowledge base and  tools via model context protocol servers .
 url: https://github.com/nanbingxyz/5ire

@@ -1,6 +1,6 @@
 ---
 project: editor.js
-stars: 32013
+stars: 32020
 description: |-
     A block-style editor with clean JSON output
 url: https://github.com/codex-team/editor.js

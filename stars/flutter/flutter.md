@@ -1,6 +1,6 @@
 ---
 project: flutter
-stars: 181620
+stars: 181596
 description: |-
     Flutter makes it easy and fast to build beautiful apps for mobile and beyond
 url: https://github.com/flutter/flutter

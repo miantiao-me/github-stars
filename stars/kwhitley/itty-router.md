@@ -1,6 +1,6 @@
 ---
 project: itty-router
-stars: 2054
+stars: 2056
 description: |-
     A little router.
 url: https://github.com/kwhitley/itty-router

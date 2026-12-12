@@ -1,6 +1,6 @@
 ---
 project: ratchet
-stars: 14724
+stars: 14723
 description: |-
     Build mobile apps with simple HTML, CSS, and JavaScript components. 
 url: https://github.com/twbs/ratchet

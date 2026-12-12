@@ -1,6 +1,6 @@
 ---
 project: onepage-scroll
-stars: 9455
+stars: 9456
 description: |-
     Create an Apple-like one page scroller website (iPhone 5S website) with One Page Scroll plugin
 url: https://github.com/peachananr/onepage-scroll

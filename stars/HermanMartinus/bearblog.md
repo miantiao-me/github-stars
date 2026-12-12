@@ -1,6 +1,6 @@
 ---
 project: bearblog
-stars: 5237
+stars: 5243
 description: |-
     Free, no-nonsense, super fast blogging.
 url: https://github.com/HermanMartinus/bearblog

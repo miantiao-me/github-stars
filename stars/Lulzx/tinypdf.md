@@ -1,6 +1,6 @@
 ---
 project: tinypdf
-stars: 1929
+stars: 1930
 description: |-
     Minimal PDF creation library. <400 LOC, zero dependencies, makes real PDFs.
 url: https://github.com/Lulzx/tinypdf

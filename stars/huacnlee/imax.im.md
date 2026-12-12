@@ -1,6 +1,6 @@
 ---
 project: imax.im
-stars: 363
+stars: 362
 description: |-
     :clapper: Source code of IMAX.im
 url: https://github.com/huacnlee/imax.im

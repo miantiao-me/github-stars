@@ -1,6 +1,6 @@
 ---
 project: registry
-stars: 104
+stars: 105
 description: |-
     Open-source domain registry platform for modern ccTLD, gTLD, brand, and private registry operations.
 url: https://github.com/getnamingo/registry
@@ -173,3 +173,5 @@ If you find Namingo Registry useful, consider donating:
 
 Namingo Registry is licensed under the MIT License.
 
+Copyright is held by Association NAMINGO and the respective
+Namingo contributors.

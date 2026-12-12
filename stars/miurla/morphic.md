@@ -1,6 +1,6 @@
 ---
 project: morphic
-stars: 9399
+stars: 9413
 description: |-
     An AI-powered search engine with a generative UI
 url: https://github.com/miurla/morphic

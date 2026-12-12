@@ -1,6 +1,6 @@
 ---
 project: awesome-vue
-stars: 73445
+stars: 73435
 description: |-
     🎉 A curated list of awesome things related to Vue.js
 url: https://github.com/vuejs/awesome-vue

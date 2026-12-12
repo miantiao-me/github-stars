@@ -1,6 +1,6 @@
 ---
 project: alien-signals
-stars: 3283
+stars: 3290
 description: |-
     👾 The lightest signal library
 url: https://github.com/stackblitz/alien-signals

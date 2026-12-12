@@ -1,6 +1,6 @@
 ---
 project: botkit
-stars: 108
+stars: 109
 description: |-
     A framework for creating ActivityPub bots
 url: https://github.com/fedify-dev/botkit

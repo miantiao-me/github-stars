@@ -1,6 +1,6 @@
 ---
 project: autoprefixer
-stars: 22195
+stars: 22194
 description: |-
      Parse CSS and add vendor prefixes to rules by Can I Use
 url: https://github.com/postcss/autoprefixer
@@ -858,7 +858,7 @@ so unfortunately this little snippet will _never_ be IE friendly.
 
 Elements must not be manually placed or given column/row spans inside
 an autoplacement grid. Only the most basic of autoplacement grids are supported.
-Grid cells can still be placed manually outside the the explicit grid though.
+Grid cells can still be placed manually outside the explicit grid though.
 Support for manually placing individual grid cells inside an explicit
 autoplacement grid is planned for a future release.
 

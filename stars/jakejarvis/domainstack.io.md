@@ -1,6 +1,6 @@
 ---
 project: domainstack.io
-stars: 296
+stars: 297
 description: |-
     🧰 All-in-one domain name intelligence as a service
 url: https://github.com/jakejarvis/domainstack.io

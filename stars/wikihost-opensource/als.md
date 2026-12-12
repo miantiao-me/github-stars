@@ -1,6 +1,6 @@
 ---
 project: als
-stars: 1538
+stars: 1537
 description: |-
     Another Looking-glass Server
 url: https://github.com/wikihost-opensource/als

@@ -1,8 +1,8 @@
 ---
 project: sim
-stars: 30259
+stars: 30313
 description: |-
-    Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows. Used by 100,000+ builders.
+    Sim translates company workflows into background agents. It automates the business processes best suited for AI agents.
 url: https://github.com/simstudioai/sim
 ---
 

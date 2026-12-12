@@ -1,6 +1,6 @@
 ---
 project: AutoAgent
-stars: 9839
+stars: 9849
 description: |-
     "AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework"
 url: https://github.com/HKUDS/AutoAgent

@@ -1,6 +1,6 @@
 ---
 project: page-ui
-stars: 1698
+stars: 1700
 description: |-
     📃 Landing page UI components for React & Next.js, built on top of TailwindCSS
 url: https://github.com/PageAI-Pro/page-ui

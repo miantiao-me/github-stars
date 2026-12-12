@@ -1,6 +1,6 @@
 ---
 project: gitalk
-stars: 7155
+stars: 7153
 description: |-
     Gitalk — a comment component based on GitHub Discussions (current, 2.x). The GitHub Issues based 1.x line is end-of-life.
 url: https://github.com/gitalk/gitalk

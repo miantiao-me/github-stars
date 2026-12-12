@@ -1,6 +1,6 @@
 ---
 project: images
-stars: 2871
+stars: 2879
 description: |-
     Source code of wsrv.nl (formerly images.weserv.nl), to be used on your own server(s).
 url: https://github.com/weserv/images

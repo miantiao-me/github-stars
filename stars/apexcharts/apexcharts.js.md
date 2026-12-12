@@ -1,6 +1,6 @@
 ---
 project: apexcharts.js
-stars: 15193
+stars: 15200
 description: |-
     📊 Interactive JavaScript Charts built on SVG
 url: https://github.com/apexcharts/apexcharts.js
@@ -69,9 +69,9 @@ npm install apexcharts
 Or from a CDN, pinned to a release:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/apexcharts@8.10.0/dist/apexcharts.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/apexcharts@8.10.1/dist/apexcharts.min.js"></script>
 <!-- or the same file from cdnjs -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/apexcharts/8.10.0/apexcharts.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/apexcharts/8.10.1/apexcharts.min.js"></script>
 ```
 
 A pinned page keeps working when a new major changes what the default bundle holds. The unversioned `https://cdn.jsdelivr.net/npm/apexcharts` always serves the newest release, the next major included.
@@ -237,14 +237,14 @@ A page without a bundler gets the same choice, from three baselines:
 | `apexcharts.core.min.js` | The chart class alone: add each chart type and feature you use as its own file. |
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/apexcharts@8.10.0/dist/apexcharts.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/apexcharts@8.10.0/dist/sunburst.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/apexcharts@8.10.1/dist/apexcharts.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/apexcharts@8.10.1/dist/sunburst.js"></script>
 ```
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/apexcharts@8.10.0/dist/apexcharts.core.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/apexcharts@8.10.0/dist/line.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/apexcharts@8.10.0/dist/features/legend.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/apexcharts@8.10.1/dist/apexcharts.core.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/apexcharts@8.10.1/dist/line.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/apexcharts@8.10.1/dist/features/legend.js"></script>
 ```
 
 Opt-in types and features work the same way on any of them: load their file
@@ -350,6 +350,7 @@ ApexCharts uses a **$2M threshold license**:
 - **Free** for individuals, and organizations with **under $2M USD in annual revenue, operating budget, funding, or equivalent financial resources**, including commercial and internal use. No registration required.
 - **Commercial license required** once you, your parent company, affiliates, or any entity under common control reach $2M USD or more on any of those measures.
 - **OEM license required**, whatever your size, to ship ApexCharts inside a product you distribute to customers, or inside a hosted product where users build, customize, or configure charts. A hosted app that only shows predefined charts does not need one.
+- **Free for open-source projects**: a free project under an OSI-approved license, with no paid edition and maintained by individuals or an organization under $2M, can bundle and redistribute ApexCharts without an OEM license. Anyone using the project in their own app or product still follows the terms above. See [Open-Source Projects](https://apexcharts.com/license/#open-source).
 
 Full terms: [apexcharts.com/license](https://apexcharts.com/license)
 

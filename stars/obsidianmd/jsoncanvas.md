@@ -1,6 +1,6 @@
 ---
 project: jsoncanvas
-stars: 4071
+stars: 4098
 description: |-
     An open file format for infinite canvas data.
 url: https://github.com/obsidianmd/jsoncanvas

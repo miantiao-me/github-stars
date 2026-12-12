@@ -1,6 +1,6 @@
 ---
 project: jimp
-stars: 14726
+stars: 14733
 description: |-
     Image processing in pure JavaScript for Node.js and the browser, with zero native dependencies.
 url: https://github.com/jimp-dev/jimp

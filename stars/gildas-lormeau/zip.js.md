@@ -1,6 +1,6 @@
 ---
 project: zip.js
-stars: 3919
+stars: 3920
 description: |-
     JavaScript library to zip and unzip files supporting parallel compression, web streams, pluggable compression engines, zip64, split files, data encryption, and deflate64 decompression.
 url: https://github.com/gildas-lormeau/zip.js
@@ -81,7 +81,7 @@ await zipReader.close();
 console.log(helloWorldText);
 ```
 
-Run the code on JSFiddle: https://jsfiddle.net/tm9fhvab/
+Run the code in the playground: https://gildas-lormeau.github.io/zip.js/playground/#example=hello-world
 
 ## Hello world with the filesystem API
 
@@ -121,7 +121,7 @@ const nestedText = await importedZipFs.find("folder/hello.txt").getText();
 console.log(helloWorldText, nestedText);
 ```
 
-Run the code on JSFiddle: https://jsfiddle.net/gcnret0x/
+Run the code in the playground: https://gildas-lormeau.github.io/zip.js/playground/#example=filesystem
 
 ## Hello world with Streams
 
@@ -130,8 +130,8 @@ import {
   BlobReader,
   ZipReader,
   ZipWriter
-} from "@zip-js/zip-js";
-// Prefix "@zip-js/zip-js" with "jsr:" for Deno
+} from "@zip.js/zip.js";
+// "jsr:@zip-js/zip-js" for Deno
 
 // ----
 // Write the zip file
@@ -183,7 +183,7 @@ const helloWorldText = await helloWorldTextPromise;
 console.log(helloWorldText);
 ```
 
-Run the code on JSFiddle: https://jsfiddle.net/aw3d6f4o/
+Run the code in the playground: https://gildas-lormeau.github.io/zip.js/playground/#example=streams
 
 ## Adding concurrently multiple entries in a zip file
 
@@ -193,8 +193,8 @@ import {
   HttpReader,
   TextReader,
   ZipWriter,
-} from "@zip-js/zip-js";
-// Prefix "@zip-js/zip-js" with "jsr:" for Deno
+} from "@zip.js/zip.js";
+// "jsr:@zip-js/zip-js" for Deno
 
 const README_URL = "https://unpkg.com/@zip.js/zip.js/README.md";
 getZipFileBlob()
@@ -218,7 +218,7 @@ function downloadFile(blob) {
 }
 ```
 
-Run the code on Plunker: https://plnkr.co/edit/4sVljNIpqSUE9HCA?preview
+Run the code in the playground: https://gildas-lormeau.github.io/zip.js/playground/#example=concurrent-entries
 
 ## Custom web workers and compression engines
 

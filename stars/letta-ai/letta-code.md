@@ -1,6 +1,6 @@
 ---
 project: letta-code
-stars: 3969
+stars: 4007
 description: |-
     Agents that self-improve with experience
 url: https://github.com/letta-ai/letta-code

@@ -1,6 +1,6 @@
 ---
 project: beautiful-mermaid
-stars: 11299
+stars: 11304
 description: |-
     null
 url: https://github.com/lukilabs/beautiful-mermaid

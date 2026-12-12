@@ -1,6 +1,6 @@
 ---
 project: handsontable
-stars: 22084
+stars: 22086
 description: |-
     JavaScript Data Grid / Data Table with a Spreadsheet Look & Feel. Works with React, Angular, and Vue. Supported by the Handsontable team ⚡
 url: https://github.com/handsontable/handsontable
@@ -253,8 +253,8 @@ At first glance, it might seem that a data table, spreadsheet, and data grid are
 
 Handsontable DataGrid and HyperFormula ship first-party resources for AI assistants and coding agents:
 
-- **Agent Skills** - official skills for Claude Code, Codex, and other coding agents, covering both products. Install in Claude Code with `/plugin marketplace add handsontable/handsontable-skills`.
-  → [github.com/handsontable/handsontable-skills](https://github.com/handsontable/handsontable-skills) · [Skills for Claude Code guide](https://handsontable.com/docs/javascript-data-grid/skills-for-claude-code/)
+- **Agent Skills** - official skills for Claude Code, Codex, and other coding agents, covering both products. Install them in your project with the steps in the Skills for Claude Code guide.
+  → [github.com/handsontable/handsontable-skills](https://github.com/handsontable/handsontable-skills) · [Skills for Claude Code guide](https://handsontable.com/docs/javascript-data-grid/skills-for-claude-code/#install-the-skills)
 - **AI Docs Assistant** - ask questions in English (or any other language) and get cited answers from the live docs, right in the [documentation header](https://handsontable.com/docs/javascript-data-grid/ai-docs-assistant/).
 - **[Docs MCP server](https://handsontable.com/docs/javascript-data-grid/docs-mcp-server/)** - semantic search over the full Handsontable + HyperFormula knowledge base: docs guides, API reference, code recipes, release notes, blog posts, and GitHub issues, always current with the latest release.
   `claude mcp add --transport http handsontable-docs https://docs-assistant.handsontable.com/mcp`

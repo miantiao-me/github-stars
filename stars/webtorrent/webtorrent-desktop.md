@@ -1,6 +1,6 @@
 ---
 project: webtorrent-desktop
-stars: 10156
+stars: 10157
 description: |-
     ❤️ Streaming torrent app for Mac, Windows, and Linux
 url: https://github.com/webtorrent/webtorrent-desktop

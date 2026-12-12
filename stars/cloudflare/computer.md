@@ -1,6 +1,6 @@
 ---
 project: computer
-stars: 9998
+stars: 10013
 description: |-
     Give your agent a computer 👾
 url: https://github.com/cloudflare/computer

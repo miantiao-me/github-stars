@@ -1,6 +1,6 @@
 ---
 project: omnivore
-stars: 16448
+stars: 16459
 description: |-
     Omnivore is a complete, open source read-it-later solution for people who like reading.
 url: https://github.com/omnivore-app/omnivore

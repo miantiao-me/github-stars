@@ -1,6 +1,6 @@
 ---
 project: carlo
-stars: 9234
+stars: 9231
 description: |-
     Web rendering surface for Node applications
 url: https://github.com/GoogleChromeLabs/carlo

@@ -1,6 +1,6 @@
 ---
 project: sim-use
-stars: 1571
+stars: 1591
 description: |-
     Give your AI agent eyes and hands on iOS Simulator and Android emulator/devices.
 url: https://github.com/lycorp-jp/sim-use
@@ -551,6 +551,8 @@ sim-use daemon stop --all
 # Force in-process execution for a single call (diagnostics)
 SIM_USE_NO_DAEMON=1 sim-use ui --device $UDID
 ```
+
+With `SIM_USE_NO_DAEMON=1`, `ui` and other non-HID commands run in-process. Input on DTUHID (Device Hub, or touch on any non-main display) fails until you unset the variable.
 
 Daemons self-exit after 600 s of idle and log to `/tmp/sim-use-<uid>/<UDID>.log`. Streaming commands (`screenshot`, `record-video`, `stream-video`) always run in-process regardless.
 

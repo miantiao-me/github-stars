@@ -1,6 +1,6 @@
 ---
 project: shadowsocks-manager
-stars: 4086
+stars: 4084
 description: |-
     A shadowsocks manager tool for multi user and traffic control.
 url: https://github.com/shadowsocks/shadowsocks-manager

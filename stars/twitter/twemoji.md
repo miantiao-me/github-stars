@@ -1,6 +1,6 @@
 ---
 project: twemoji
-stars: 17834
+stars: 17841
 description: |-
     Emoji for everyone. https://twemoji.twitter.com/
 url: https://github.com/twitter/twemoji

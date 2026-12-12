@@ -1,6 +1,6 @@
 ---
 project: spotube
-stars: 51180
+stars: 51317
 description: |-
     🎧 Open source music streaming app! Available for both desktop & mobile!
 url: https://github.com/team-spotube/spotube

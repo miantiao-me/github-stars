@@ -1,6 +1,6 @@
 ---
 project: element
-stars: 53959
+stars: 53956
 description: |-
     A Vue.js 2.0 UI Toolkit for Web
 url: https://github.com/ElemeFE/element

@@ -1,6 +1,6 @@
 ---
 project: curl-impersonate
-stars: 2927
+stars: 2942
 description: |-
     An active fork of curl-impersonate with more versions and build targets. A series of patches that make curl requests look like Chrome, Firefox and Safari.
 url: https://github.com/lexiforest/curl-impersonate
@@ -11,7 +11,6 @@ url: https://github.com/lexiforest/curl-impersonate
 [![Build and test](https://github.com/lexiforest/curl-impersonate/actions/workflows/test.yml/badge.svg)](https://github.com/lexiforest/curl-impersonate/actions/workflows/test.yml)
 [![Docker images](https://github.com/lexiforest/curl-impersonate/actions/workflows/build-docker.yml/badge.svg)](https://github.com/lexiforest/curl-impersonate/actions/workflows/build-docker.yml)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lexiforest/curl-impersonate/blob/main/curl_impersonate_playground.ipynb)
-
 
 > [!NOTE]
 > This is an active fork of [curl-impersonate](https://github.com/lwthiker/curl-impersonate).
@@ -30,18 +29,17 @@ url: https://github.com/lexiforest/curl-impersonate
 > 11. More prebuilt binaries, including Windows, Arm, and even RISC-V!
 > 12. Commercial support at [impersonate.pro](https://impersonate.pro).
 
-> [!IMPORTANT]
-> This README covers curl-impersonate 2.3.0, based on curl 8.23.0.
-> See the [release page](https://github.com/lexiforest/curl-impersonate/releases)
-> for published releases and downloads.
-
 A special build of [curl](https://github.com/curl/curl) that can impersonate the four
 major browsers: Chrome, Edge, Safari and Firefox. `curl-impersonate` is able to perform
-TLS and HTTP handshakes that are identical to that of a real browser.
+TLS, HTTP/2 and HTTP/3 handshakes that are identical to that of a real browser.
 
 `curl-impersonate` can be used either as a command line tool, similar to the regular
-curl, or as a library that can be integrated instead of the regular libcurl. See
-[docs](https://curl-impersonate.readthedocs.io/).
+curl, or as a library that can be integrated instead of the regular libcurl.
+
+## What's new
+
+- 🆕 Introducing [webuse](https://github.com/lexiforest/webuse), a native scraping framework based on curl_cffi.
+- 🆕 **2.4.2** adds Chrome 154 on macOS with HTTP/3 fingerprints and Firefox 160.
 
 ## Documentation
 
@@ -110,6 +108,7 @@ The following browsers can be impersonated. For details about browser profiles, 
 | ![Chrome](https://raw.githubusercontent.com/alrra/browser-logos/main/src/chrome/chrome_24x24.png "Chrome") | 151 | macOS 26.0 | `chrome151_macos` | [curl_chrome151_macos](bin/curl_chrome151_macos) | ✅ |
 | ![Chrome](https://raw.githubusercontent.com/alrra/browser-logos/main/src/chrome/chrome_24x24.png "Chrome") | 152 | Windows 10 | `chrome152` | [curl_chrome152](bin/curl_chrome152) | ✅ |
 | ![Chrome](https://raw.githubusercontent.com/alrra/browser-logos/main/src/chrome/chrome_24x24.png "Chrome") | 152 | macOS 26.0 | `chrome152_macos` | [curl_chrome152_macos](bin/curl_chrome152_macos) | ✅ |
+| ![Chrome](https://raw.githubusercontent.com/alrra/browser-logos/main/src/chrome/chrome_24x24.png "Chrome") | 154 | macOS 26.0 | `chrome154` | [curl_chrome154](bin/curl_chrome154) | ✅ |
 | ![Chrome](https://raw.githubusercontent.com/alrra/browser-logos/main/src/chrome/chrome_24x24.png "Chrome") | 99 | Android 12 | `chrome99_android` | [curl_chrome99_android](bin/curl_chrome99_android) |
 | ![Chrome](https://raw.githubusercontent.com/alrra/browser-logos/main/src/chrome/chrome_24x24.png "Chrome") | 131 | Android 14 | `chrome131_android` | [curl_chrome131_android](bin/curl_chrome131_android) |
 | ![Edge](https://raw.githubusercontent.com/alrra/browser-logos/main/src/edge/edge_24x24.png "Edge") | 99 | Windows 10 | `edge99` | [curl_edge99](bin/curl_edge99) |
@@ -134,6 +133,7 @@ The following browsers can be impersonated. For details about browser profiles, 
 | ![Firefox](https://github.com/alrra/browser-logos/blob/main/src/firefox/firefox_24x24.png "Firefox") | 153.0 | Windows 10 | `firefox153` | [curl_firefox153](bin/curl_firefox153) |  |
 | ![Firefox](https://github.com/alrra/browser-logos/blob/main/src/firefox/firefox_24x24.png "Firefox") | 154.0 | Windows 10 | `firefox154` | [curl_firefox154](bin/curl_firefox154) |  |
 | ![Firefox](https://github.com/alrra/browser-logos/blob/main/src/firefox/firefox_24x24.png "Firefox") | 155.0 | Windows 10 | `firefox155` | [curl_firefox155](bin/curl_firefox155) |  |
+| ![Firefox](https://github.com/alrra/browser-logos/blob/main/src/firefox/firefox_24x24.png "Firefox") | 160.0 | Windows 10 | `firefox160` | [curl_firefox160](bin/curl_firefox160) |  |
 | ![Tor](https://github.com/alrra/browser-logos/blob/main/src/tor/tor_24x24.png "Tor") | 14.5 | macOS Sonoma | `tor145` | [curl_tor145](bin/curl_tor145) |
 
 <small>
@@ -141,8 +141,8 @@ Notes:
 
 1. Use the profile for the browser version and OS you need. Chrome 151 and 152 have
    separate Windows targets (`chrome151`, `chrome152`) and macOS targets
-   (`chrome151_macos`, `chrome152_macos`). Headers can differ between profiles and
-   between HTTP/2 and HTTP/3.
+   (`chrome151_macos`, `chrome152_macos`). The `chrome154` target uses the macOS
+   26.0 profile. Headers can differ between profiles and between HTTP/2 and HTTP/3.
 2. The original Safari fingerprints in the upstream fork are [not correct](https://github.com/lwthiker/curl-impersonate/issues/215).
 3. The version postfix `-a`(e.g. `chrome133a`) means that this is an alternative version, i.e. the fingerprint has not been officially updated by browser, but has been observed because of A/B testing.
 4. The H3 column marks profiles with dedicated HTTP/3 fingerprints. HTTP/3 support

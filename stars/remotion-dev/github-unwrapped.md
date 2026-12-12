@@ -1,6 +1,6 @@
 ---
 project: github-unwrapped
-stars: 1338
+stars: 1347
 description: |-
     Your coding year in review
 url: https://github.com/remotion-dev/github-unwrapped
@@ -10,7 +10,7 @@ url: https://github.com/remotion-dev/github-unwrapped
 
 **Try it out live:** [GitHubUnwrapped.com](https://www.githubunwrapped.com)
 
-A platform that generates a year-in-review video for each GitHub user. Built with Vite 5, Remotion and AWS Lambda.
+A platform that generates a year-in-review video for each GitHub user. Visitors can download their MP4 and Instagram Story JPEG directly from their browser. Remotion Lambda serves the public Open Graph and Instagram Story image URLs.
 
 ## Make your own
 
@@ -20,7 +20,7 @@ Feel free to fork and use this repository as a template! Note the legal disclaim
 
 ## Versions
 
-- 2025: `main` branch
+- 2026: `main` branch
 - 2023: `2023` branch
 - 2022: [`github-unwrapped-2022` Repo](https://github.com/remotion-dev/github-unwrapped-2022)
 - 2021: [`github-unwrapped-2021` Repo](https://github.com/remotion-dev/github-unwrapped-2021)
@@ -41,7 +41,7 @@ Feel free to fork and use this repository as a template! Note the legal disclaim
 
    Note that some AWS regions are disabled by default. [If you get an error, enable them or limit yourself to only default ones.](https://remotion.dev/docs/lambda/troubleshooting/security-token)
 
-5. For caching the videos and GitHub API responses, set up a MongoDB (we use a free MongoDB Atlas Cloud instance) to save the videos. Set the connection string by filling out the values in `.env`.
+5. Set up MongoDB with the credentials in `.env`. Each campaign stores its stats, renders, social images and reset counts in its own database (`unwrapped2026` for 2026). Set `DB_CAMPAIGN_PREFIX` to use a different database prefix. `DB_NAME` selects the shared database for email signups.
 6. Create a fine-grained personal access token in your GitHub settings. Select **Public repositories (read-only)** under **Repository access**, leave additional permissions unset, and set `GITHUB_TOKEN_1` to the token.
 7. Provide `DISCORD_CHANNEL` and `DISCORD_TOKEN` values to send monitoring logs to Discord.
 8. Add a `SENTRY_DSN` environment variable to get error reports.
@@ -64,10 +64,9 @@ To deploy, connect your repository to [Render](https://render.com/). Don't forge
 
 ## Scaling strategy
 
-To allow thousands of people to render their video at the same time, we applied multiple strategies for scaling:
+Public MP4 downloads use the visitor’s device to encode video and audio. The profile and share pages reuse the completed download while the selected rocket stays the same.
 
-- Caching the video whenever possible. Before each render, a MongoDB database lock is created to avoid multiple renders for the same GitHub user to be accidentally created.
-- Renders are distributed across an array of AWS regions and accounts to prevent hitting the [concurrency limit](https://www.remotion.dev/docs/lambda/troubleshooting/rate-limit).
+The legacy `/api/render` endpoint caches server renders. Lambda renders are distributed across the configured AWS regions and accounts.
 
 ## Credits
 

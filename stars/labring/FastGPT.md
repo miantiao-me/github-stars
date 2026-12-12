@@ -1,6 +1,6 @@
 ---
 project: FastGPT
-stars: 30146
+stars: 30191
 description: |-
     FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration.
 url: https://github.com/labring/FastGPT
@@ -8,7 +8,7 @@ url: https://github.com/labring/FastGPT
 
 <div align="center">
 
-<a href="https://fastgpt.io/?source=github&utm_source=github&utm_medium=referral&utm_campaign=github_home&utm_content=logo"><img src="/.github/imgs/logo.svg" width="120" height="120" alt="fastgpt logo"></a>
+<a href="https://fastgpt.cn/?source=github&utm_source=github&utm_medium=referral&utm_campaign=github_home&utm_content=logo"><img src="/.github/imgs/logo.svg" width="120" height="120" alt="fastgpt logo"></a>
 
 # FastGPT
 
@@ -18,7 +18,8 @@ url: https://github.com/labring/FastGPT
   <a href="./README_id.md">Bahasa Indonesia</a> |
   <a href="./README_th.md">ไทย</a> |
   <a href="./README_vi.md">Tiếng Việt</a> |
-  <a href="./README_ja.md">日本語</a>
+  <a href="./README_ja.md">日本語</a> |
+  <a href="./README_ar.md">العربية</a>
 </p>
 
 FastGPT 是一个 AI Agent 构建平台，提供开箱即用的数据处理、模型调用等能力，同时可以通过 Flow 可视化进行工作流编排，从而实现复杂的应用场景。
@@ -26,7 +27,7 @@ FastGPT 是一个 AI Agent 构建平台，提供开箱即用的数据处理、�
 </div>
 
 <p align="center">
-  <a href="https://fastgpt.io/?source=github&utm_source=github&utm_medium=referral&utm_campaign=github_home&utm_content=cloud_badge">
+  <a href="https://fastgpt.cn/?source=github&utm_source=github&utm_medium=referral&utm_campaign=github_home&utm_content=cloud_badge">
     <img height="21" src="https://img.shields.io/badge/在线使用-d4eaf7?style=flat-square&logo=spoj&logoColor=7d09f1" alt="cloud">
   </a>
   <a href="https://doc.fastgpt.cn/guide/getting-started">
@@ -48,7 +49,7 @@ https://github.com/labring/FastGPT/assets/15308462/7d3a38df-eb0e-4388-9250-2409b
 
 ```bash
 # 输入命令拉取配置文件
-bash <(curl -fsSL https://doc.fastgpt.io/deploy/install.sh)
+bash <(curl -fsSL https://doc.fastgpt.cn/deploy/install.sh)
 # 启动
 docker compose up -d
 ```
@@ -60,13 +61,13 @@ docker compose up -d
 ## 🛸 使用方式
 
 - **云服务版本**  
-  如果你不需要私有化部署，可以直接使用我们提供的云服务版本，地址为：[fastgpt.io](https://fastgpt.io/?source=github&utm_source=github&utm_medium=referral&utm_campaign=github_home&utm_content=cloud_service_link)
+  如果你不需要私有化部署，可以直接使用我们提供的云服务版本，地址为：[fastgpt.cn](https://fastgpt.cn/?source=github&utm_source=github&utm_medium=referral&utm_campaign=github_home&utm_content=cloud_service_link)
 
 - **社区自托管版本**  
   可以使用[Docker](https://doc.fastgpt.cn/self-host/deploy/docker)快速部署，也可以使用[Sealos Cloud](https://doc.fastgpt.cn/self-host/deploy/sealos) 来一键部署FastGPT。
 
 - **商业版**  
-  如果你需要更完整的功能，或深度的服务支持，可以选择我们的[商业版](https://doc.fastgpt.cn/guide/version/commercial)。我们除了提供完整的软件外，还提供相应的场景落地辅导，具体可提交[商业咨询](https://fastgpt.cn/zh/contact?source=github&utm_source=github&utm_medium=referral&utm_campaign=github_home&utm_content=commercial_consultation)
+  如果你需要更完整的功能，或深度的服务支持，可以选择我们的[商业版](https://doc.fastgpt.cn/guide/version/commercial)。我们除了提供完整的软件外，还提供相应的场景落地辅导，具体可提交[商业咨询](https://fastgpt.cn/contact?source=github&utm_source=github&utm_medium=referral&utm_campaign=github_home&utm_content=commercial_consultation)
 
 ## 💡 核心功能
 
@@ -117,7 +118,7 @@ docker compose up -d
 ## 💪 我们的项目 & 链接
 
 - [快速开始本地开发](https://doc.fastgpt.cn/self-host/dev)
-- [OpenAPI 文档](https://cloud.fastgpt.io/apidoc/systemopenapi)
+- [OpenAPI 文档](https://cloud.fastgpt.cn/apidoc/systemopenapi)
 - [FastGPT-plugin](https://github.com/labring/fastgpt-plugin)
 - [AI Proxy: 模型聚合负载均衡服务](https://github.com/labring/aiproxy)
 - [Sealos：快速部署集群应用](https://github.com/labring/sealos)

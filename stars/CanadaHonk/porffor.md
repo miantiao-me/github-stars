@@ -1,6 +1,6 @@
 ---
 project: porffor
-stars: 5481
+stars: 5519
 description: |-
     An ahead-of-time JavaScript compiler
 url: https://github.com/CanadaHonk/porffor

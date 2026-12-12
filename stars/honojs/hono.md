@@ -1,6 +1,6 @@
 ---
 project: hono
-stars: 33333
+stars: 33450
 description: |-
     Web framework built on Web Standards
 url: https://github.com/honojs/hono

@@ -1,6 +1,6 @@
 ---
 project: vinxi
-stars: 2797
+stars: 2796
 description: |-
     The Full Stack JavaScript SDK
 url: https://github.com/nksaraf/vinxi

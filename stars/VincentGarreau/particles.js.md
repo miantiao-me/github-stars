@@ -1,6 +1,6 @@
 ---
 project: particles.js
-stars: 30171
+stars: 30169
 description: |-
     A lightweight JavaScript library for creating particles
 url: https://github.com/VincentGarreau/particles.js

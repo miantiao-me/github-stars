@@ -1,6 +1,6 @@
 ---
 project: css-protips
-stars: 30309
+stars: 30313
 description: |-
     A collection of tips to help take your CSS skills pro. 🕹 
 url: https://github.com/AllThingsSmitty/css-protips

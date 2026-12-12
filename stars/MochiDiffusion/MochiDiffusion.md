@@ -1,6 +1,6 @@
 ---
 project: MochiDiffusion
-stars: 7976
+stars: 7981
 description: |-
     Run Stable Diffusion on Mac natively
 url: https://github.com/MochiDiffusion/MochiDiffusion

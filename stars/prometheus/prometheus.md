@@ -1,6 +1,6 @@
 ---
 project: prometheus
-stars: 68196
+stars: 68414
 description: |-
     The Prometheus monitoring system and time series database.
 url: https://github.com/prometheus/prometheus

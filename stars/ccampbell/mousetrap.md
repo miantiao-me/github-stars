@@ -1,6 +1,6 @@
 ---
 project: mousetrap
-stars: 11768
+stars: 11766
 description: |-
     Simple library for handling keyboard shortcuts in Javascript
 url: https://github.com/ccampbell/mousetrap

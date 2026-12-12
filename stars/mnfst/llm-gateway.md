@@ -1,6 +1,6 @@
 ---
 project: llm-gateway
-stars: 7677
+stars: 7704
 description: |-
     Open Source LLM Gateway 🦚
 url: https://github.com/mnfst/llm-gateway

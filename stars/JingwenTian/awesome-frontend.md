@@ -1,6 +1,6 @@
 ---
 project: awesome-frontend
-stars: 1743
+stars: 1744
 description: |-
     A curated list of amazingly awesome frontend libraries, resources and shiny things.
 url: https://github.com/JingwenTian/awesome-frontend

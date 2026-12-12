@@ -1,6 +1,6 @@
 ---
 project: shoutrrr
-stars: 1728
+stars: 1734
 description: |-
     Notification library for gophers and their furry friends.
 url: https://github.com/containrrr/shoutrrr

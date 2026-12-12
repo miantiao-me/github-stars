@@ -1,6 +1,6 @@
 ---
 project: animata
-stars: 3037
+stars: 3057
 description: |-
     Bring your site to life with easy to use animation & interaction code. Copy. Paste. Animate. 
 url: https://github.com/codse/animata

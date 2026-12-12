@@ -1,6 +1,6 @@
 ---
 project: tau
-stars: 5178
+stars: 5184
 description: |-
     Fullstack Workspace for Humans & Machines
 url: https://github.com/taubyte/tau

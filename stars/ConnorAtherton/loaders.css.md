@@ -1,6 +1,6 @@
 ---
 project: loaders.css
-stars: 10213
+stars: 10212
 description: |-
     Delightful, performance-focused pure css loading animations.
 url: https://github.com/ConnorAtherton/loaders.css

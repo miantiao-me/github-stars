@@ -1,6 +1,6 @@
 ---
 project: icalendar
-stars: 1198
+stars: 1199
 description: |-
     icalendar parser library for Python
 url: https://github.com/PyCalendar/icalendar
@@ -27,8 +27,8 @@ icalendar supports multiple timezone implementations, including `zoneinfo <https
 :License: `2-Clause BSD License <https://github.com/PyCalendar/icalendar/blob/main/LICENSE.rst>`_
 :Contribute: `Contribute to icalendar <https://icalendar.readthedocs.io/en/latest/contribute/index.html>`_
 :Funding: `Open Collective <https://opencollective.com/python-icalendar>`_
-:icalendar chat: https://matrix.to/#/%23icalendar:chat.pycal.org
-:PyCal chat: https://matrix.to/#/%23pycal:chat.pycal.org
+:icalendar chat: https://matrix.to/#/#icalendar:chat.pycal.org
+:PyCal chat: https://matrix.to/#/#pycal:chat.pycal.org
 :Python Calendaring Ecosystem: https://pycal.org
 
 ----

@@ -1,6 +1,6 @@
 ---
 project: mojs
-stars: 18971
+stars: 18986
 description: |-
     The motion graphics toolbelt for the web
 url: https://github.com/mojs/mojs

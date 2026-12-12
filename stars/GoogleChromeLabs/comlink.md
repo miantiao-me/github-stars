@@ -1,6 +1,6 @@
 ---
 project: comlink
-stars: 12822
+stars: 12823
 description: |-
     Comlink makes WebWorkers enjoyable.
 url: https://github.com/GoogleChromeLabs/comlink

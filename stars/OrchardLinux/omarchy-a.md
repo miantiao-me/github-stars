@@ -1,6 +1,6 @@
 ---
 project: omarchy-a
-stars: 324
+stars: 374
 description: |-
     The full Omarchy desktop for the whole Apple A-series platform: iPads, iPhones and iPods from A5 to A13.
 url: https://github.com/OrchardLinux/omarchy-a
@@ -12,15 +12,20 @@ The full [Omarchy](https://omarchy.org/) desktop for Apple A-series iPads, iPhon
 
 <!-- supported:start -->
 
-**For the whole Apple A-series platform, A5 to A13.** Installs confirmed on A7, A8, A8X, A9, A10, A10X, A11 and A12.
+**For the whole Apple A-series platform, A5 to A13.** Installs confirmed on A7, A8, A8X, A9, A9X, A10, A10X, A11 and A12.
 
-**Installed and running on** the iPad Air, iPad mini 2, iPad mini 3, iPad mini 4, iPhone 6 Plus, iPod touch 6, iPad Air 2, iPad 5, iPhone 6s, iPhone 6s Plus, iPad 6, iPad 7, iPhone 7, iPad Pro (10.5-inch), iPad Pro 2 (12.9-inch), iPhone 8, iPhone 8 Plus, iPhone X and iPhone XR.
+**Installed and running on** the iPad Air, iPad mini 2, iPad mini 3, iPhone 5s, iPad mini 4, iPhone 6, iPhone 6 Plus, iPod touch 6, iPad Air 2, iPad 5, iPhone 6s, iPhone 6s Plus, iPad Pro 9.7-inch, iPad 6, iPad 7, iPhone 7, iPhone 7 Plus, iPad Pro (10.5-inch), iPad Pro 2 (12.9-inch), iPhone 8, iPhone 8 Plus, iPhone X, iPad 8, iPhone XR, iPhone XS and iPhone XS Max.
 
-**Fully GPU-accelerated desktop on** the iPad mini 4, iPod touch 6, iPad 5, iPhone 6s, iPhone 6s Plus, iPad 6, iPad 7 and iPhone 7.
+**Fully GPU-accelerated desktop on** the iPad mini 4, iPhone 6, iPod touch 6, iPad 5, iPhone 6s, iPhone 6s Plus, iPhone SE, iPad 6, iPad 7, iPhone 7, iPad Pro (10.5-inch), iPad Pro 2 (12.9-inch), iPhone XR and iPhone XS Max.
 
 <!-- supported:end -->
 
 Every device and feature: [Does my device work?](https://github.com/OrchardLinux/orchard/blob/main/docs/compatibility.md#does-my-device-work)
+
+> [!TIP]
+> <a href="https://buymeacoffee.com/henrikklee"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="40"></a>
+>
+> ☕ The orchard doesn't grow itself: AI, test devices and domains add up. If Orchard Linux is useful to you, [buy me a coffee](https://buymeacoffee.com/henrikklee).
 
 ## Install
 
@@ -30,11 +35,11 @@ As with installing any system, back up anything on the device you want to keep. 
 curl -fsSL https://github.com/OrchardLinux/omarchy-a/releases/latest/download/install.sh | sh
 ```
 
-**Install Omarchy A** opens and guides you through the rest. Apple's USB-C to Lightning cable isn't supported; use any other USB-C to Lightning cable or a USB-A to Lightning cable. It works with these [devices](https://github.com/OrchardLinux/orchard/blob/main/docs/compatibility.md).
+**Orchard** opens with Omarchy A chosen and guides you through the rest. Apple's USB-C to Lightning cable isn't supported; use any other USB-C to Lightning cable or a USB-A to Lightning cable. It works with these [devices](https://github.com/OrchardLinux/orchard/blob/main/docs/compatibility.md).
 
 For the terminal instead, add `-s -- --cli` to the command.
 
-Update from the device with **Update > Omarchy** in the menu. To get every merged change as it lands instead of waiting for a release, run `omarchy-channel nightly` in a terminal on the device; `omarchy-channel stable` goes back. The Linux storage is not encrypted. For problems, see [Troubleshooting](docs/troubleshooting.md).
+Update from the device with **Update > Omarchy** in the menu. Every tablet is on the edge channel, which brings every merged change as it lands, with orchard's dev kernel; it moves there by itself with its next update. To get releases only, choose **Update > Channel > Stable**, or run `omarchy-channel-set stable` in a terminal on the device; the tablet then stays there, and **Update > Channel > Edge** (`omarchy-channel-set edge`) goes back. The Linux storage is not encrypted. For problems, see [Troubleshooting](docs/troubleshooting.md).
 
 ## How it works
 
@@ -59,8 +64,10 @@ the command once:
 curl -fsSL https://github.com/OrchardLinux/tools/releases/latest/download/install.sh | sh
 ```
 
-Here, `orchard` builds from orchard's newest nightly, whose kernels, m1n1, Pongo
-and tools this build then takes as they are. To work against your own orchard
+Here, `orchard` builds from orchard's newest dev build, whose static tools
+(BusyBox, dropbear) the root takes as they are. The release is the root alone:
+kernels, m1n1, Pongo and install tools come at install time from the Orchard
+build the user chooses. To work against your own orchard
 checkout, e.g. a branch with a driver you need, run that checkout's launcher
 instead (`../orchard-installer/bin/orchard build`): it is the same command on
 that checkout. To test package changes (Labwc,
@@ -88,7 +95,7 @@ orchard install      # install the last build
 
 `orchard build` runs `tools/build.py`, which keeps each component (desktop,
 base, artwork, …) in `out/components/` and rebuilds it only when its files
-change; orchard brings Pongo, the recovery tools and the kernels.
+change; orchard brings the static tools the root carries.
 [BUILD.md](BUILD.md) describes the steps one by one.
 
 RAM experiments and device bring-up happen in orchard itself, with its

@@ -1,6 +1,6 @@
 ---
 project: node-daily
-stars: 313
+stars: 312
 description: |-
     daily article for node
 url: https://github.com/dailyNode/node-daily

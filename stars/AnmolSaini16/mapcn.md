@@ -1,6 +1,6 @@
 ---
 project: mapcn
-stars: 12417
+stars: 12414
 description: |-
     Beautiful map components. 100% Free, Zero config, one command setup.
 url: https://github.com/AnmolSaini16/mapcn
@@ -59,19 +59,6 @@ Then ask for a map, or ask where one would fit in your app. See [mapcn.dev/docs/
 
 mapcn is free and open source, supported by sponsors.
 [Become a sponsor](https://mapcn.dev/sponsors).
-
-<table>
-<tr>
-<td align="center" width="340">
-  <a href="https://links.codedthemes.com/Bcozd" rel="sponsored">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="public/sponsors/uiable-dark.svg" />
-      <img src="public/sponsors/uiable.svg" alt="UIAble" width="200" />
-    </picture>
-  </a>
-</td>
-</tr>
-</table>
 
 ## Basemap Terms of Service
 

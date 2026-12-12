@@ -1,6 +1,6 @@
 ---
 project: pulltorefresh.js
-stars: 3997
+stars: 3996
 description: |-
     A quick and powerful plugin for your pull-to-refresh needs in your webapp.
 url: https://github.com/BoxFactura/pulltorefresh.js

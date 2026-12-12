@@ -1,6 +1,6 @@
 ---
 project: logto
-stars: 15023
+stars: 15053
 description: |-
     🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.
 url: https://github.com/logto-io/logto
@@ -76,6 +76,8 @@ Pick your path:
   ```
 
 [📚 Full OSS installation guide →](https://docs.logto.io/logto-oss/get-started-with-oss?ref=readme)
+
+For Kubernetes, see the [experimental Helm chart](./charts/logto/README.md).
 
 ## Integrate anywhere
 

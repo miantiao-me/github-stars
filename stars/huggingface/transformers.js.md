@@ -1,6 +1,6 @@
 ---
 project: transformers.js
-stars: 16479
+stars: 16496
 description: |-
     State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with no need for a server!
 url: https://github.com/huggingface/transformers.js

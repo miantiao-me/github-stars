@@ -1,6 +1,6 @@
 ---
 project: jarvis
-stars: 5481
+stars: 5480
 description: |-
     A very intelligent browser based Webpack dashboard
 url: https://github.com/zouhir/jarvis

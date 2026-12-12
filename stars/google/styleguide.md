@@ -1,6 +1,6 @@
 ---
 project: styleguide
-stars: 39909
+stars: 39941
 description: |-
     Style guides for Google-originated open-source projects
 url: https://github.com/google/styleguide

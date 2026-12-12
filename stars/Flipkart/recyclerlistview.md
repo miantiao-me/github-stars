@@ -1,6 +1,6 @@
 ---
 project: recyclerlistview
-stars: 5425
+stars: 5426
 description: |-
     High performance listview for React Native and web!
 url: https://github.com/Flipkart/recyclerlistview

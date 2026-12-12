@@ -1,6 +1,6 @@
 ---
 project: nsh
-stars: 3933
+stars: 4447
 description: |-
     Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
 url: https://github.com/longbridge/nsh

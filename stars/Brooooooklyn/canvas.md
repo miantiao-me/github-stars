@@ -1,6 +1,6 @@
 ---
 project: canvas
-stars: 2377
+stars: 2380
 description: |-
     High performance Skia canvas implementation. Zero system dependencies.
 url: https://github.com/Brooooooklyn/canvas

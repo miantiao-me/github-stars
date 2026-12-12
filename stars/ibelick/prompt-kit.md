@@ -1,6 +1,6 @@
 ---
 project: prompt-kit
-stars: 3177
+stars: 3211
 description: |-
     Core building blocks for AI apps.  High-quality, accessible, and customizable components for AI interfaces.
 url: https://github.com/ibelick/prompt-kit

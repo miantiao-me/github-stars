@@ -1,6 +1,6 @@
 ---
 project: node-express-mongoose-demo
-stars: 5085
+stars: 5083
 description: |-
     A simple demo app using node and mongodb for beginners (with docker)
 url: https://github.com/madhums/node-express-mongoose-demo

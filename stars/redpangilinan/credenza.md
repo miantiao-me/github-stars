@@ -1,6 +1,6 @@
 ---
 project: credenza
-stars: 892
+stars: 893
 description: |-
     Ready-made responsive modal component for shadcn/ui.
 url: https://github.com/redpangilinan/credenza

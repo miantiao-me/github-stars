@@ -1,6 +1,6 @@
 ---
 project: ogl
-stars: 4781
+stars: 4785
 description: |-
     Minimal WebGL Library
 url: https://github.com/oframe/ogl

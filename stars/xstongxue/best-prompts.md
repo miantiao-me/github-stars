@@ -1,6 +1,6 @@
 ---
 project: best-prompts
-stars: 1436
+stars: 1442
 description: |-
     通用高质量 Prompt 合集🔥
 url: https://github.com/xstongxue/best-prompts

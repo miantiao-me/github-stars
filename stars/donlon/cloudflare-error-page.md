@@ -1,6 +1,6 @@
 ---
 project: cloudflare-error-page
-stars: 5858
+stars: 6117
 description: |-
     ✅Browser ❌Cloudflare ✅Host — Generator for customized Cloudflare error pages. (unofficial)
 url: https://github.com/donlon/cloudflare-error-page

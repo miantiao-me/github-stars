@@ -1,6 +1,6 @@
 ---
 project: oar
-stars: 829
+stars: 864
 description: |-
     oar (Open Agent Runtime): programming interface for all agent harnesses
 url: https://github.com/botiverse/oar
@@ -183,6 +183,39 @@ host adds one with its own deployment and credentials, so they are not in
       <a href="docs/runtimes/dim.md">
         <img src="packages/oar/assets/brands/dim.svg" width="32" height="32" alt=""><br>
         Dim
+      </a>
+    </td>
+    <td align="center" width="112">
+      <a href="docs/runtimes/bub.md">
+        <img src="packages/oar/assets/brands/bub.svg" width="32" height="32" alt=""><br>
+        Bub
+      </a>
+    </td>
+    <td align="center" width="112">
+      <a href="docs/runtimes/minimax-code.md">
+        <img src="packages/oar/assets/brands/minimax-code.svg" width="32" height="32" alt=""><br>
+        MiniMax Code
+      </a>
+    </td>
+    <td align="center" width="112">
+      <a href="docs/runtimes/fx.md">
+        <img src="packages/oar/assets/brands/fx.svg" width="32" height="32" alt=""><br>
+        fx
+      </a>
+    </td>
+    <td align="center" width="112">
+      <a href="docs/runtimes/vibe.md">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="packages/oar/assets/brands/vibe-on-dark.svg">
+          <img src="packages/oar/assets/brands/vibe-on-light.svg" width="32" height="32" alt="">
+        </picture><br>
+        Mistral Vibe
+      </a>
+    </td>
+    <td align="center" width="112">
+      <a href="docs/runtimes/oi.md">
+        <img src="packages/oar/assets/brands/oi.svg" width="32" height="32" alt=""><br>
+        oi
       </a>
     </td>
   </tr>

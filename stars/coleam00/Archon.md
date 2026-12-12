@@ -1,6 +1,6 @@
 ---
 project: Archon
-stars: 24069
+stars: 24104
 description: |-
     The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.
 url: https://github.com/coleam00/Archon
@@ -161,9 +161,9 @@ The CLI and web console work out of the box. Connect a chat platform or forge to
 | Platform | Guide |
 |---|---|
 | Slack | [Slack guide](https://archon.diy/adapters/slack/) |
-| Telegram | [Telegram guide](https://archon.diy/adapters/telegram/) |
 | GitHub webhooks | [GitHub guide](https://archon.diy/adapters/github/) |
-| Discord | [Discord guide](https://archon.diy/adapters/community/discord/) |
+
+Other chat platforms and forges can be added as community plugins; see [Publishing plugins](https://archon.diy/guides/publishing-plugins/).
 
 ## Documentation
 

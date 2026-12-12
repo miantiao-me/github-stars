@@ -1,6 +1,6 @@
 ---
 project: quiet-md
-stars: 3484
+stars: 3917
 description: |-
     Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed.
 url: https://github.com/s1dashu/quiet-md
@@ -11,6 +11,10 @@ url: https://github.com/s1dashu/quiet-md
 <p align="center">
   <b>Fast, quiet notes that live on your computer.</b><br>
   A native notes app built with Rust + GPUI: real folders, Markdown that formats itself, and a whiteboard inside your notes. Free and open source.
+</p>
+
+<p align="center">
+  <b>Sync free through your own Cloudflare account</b>: no credit card, and your phone and the web connect too. <a href="cloud/selfhost/README.md">Self-hosting in one click →</a>
 </p>
 
 <p align="center">
@@ -51,7 +55,7 @@ url: https://github.com/s1dashu/quiet-md
 
 ## Why Quiet
 
-**📁 Your notes are just files.** No account, no cloud, and nothing goes over the network by default, apart from the optional update check, anonymous daily usage counts from the app and the `quiet` command line tool (only counts such as how often the app was opened; turn them off in Settings › Network & Privacy › Anonymous usage statistics), and font downloads you cause: the handwriting font for Chinese, Japanese and Korean the first time a whiteboard needs it, and a downloadable document font when you pick one. Every folder in the sidebar is a real folder on your disk, and every note is a file named after its title: `.md` for Markdown, `.xml` for rich documents. Sync them with iCloud, Git or anything you like. If you ever stop using Quiet, your files stay right where they are.
+**📁 Your notes are just files.** No account, no cloud, and nothing goes over the network by default, apart from the optional update check, anonymous daily usage counts from the app and the `quiet` command line tool (only counts such as how often the app was opened, sent with the version, operating system, CPU architecture and a random id; until you change it, this is on or off as Check for updates automatically is; turn them off in Settings › Network & Privacy › Anonymous usage statistics), a crash report the next time Quiet opens after it quit on an error (only where it went wrong, the version and the system, never your documents; turn it off in Settings › Network & Privacy › Send crash reports), and font downloads you cause: the handwriting font for Chinese, Japanese and Korean the first time a whiteboard needs it, and a downloadable document font when you pick one. Every folder in the sidebar is a real folder on your disk, and every note is a file named after its title: `.md` for Markdown, `.xml` for rich documents. Sync them with iCloud, Git or anything you like. If you ever stop using Quiet, your files stay right where they are.
 
 **⚡ Native, and fast.** The whole interface is drawn on the GPU by Rust and [GPUI](https://www.gpui.rs/). No Electron, no WebView. In a one-million-character note, typing takes about 5 ms a frame, and a 120 Hz display allows 8.3.
 
@@ -113,7 +117,7 @@ The `quiet` command line tool lets an AI agent (Claude Code, Codex and others) r
 - [ ] Mermaid diagrams (in progress)
 - [ ] Mobile support: iPhone, iPad and Android (in progress)
 - [ ] Sync across devices (in progress)
-- [ ] Document properties
+- [x] Document properties
 - [ ] Web clipper
 
 ## Download
@@ -130,12 +134,16 @@ The `quiet` command line tool lets an AI agent (Claude Code, Codex and others) r
 |---|---|---|
 | **macOS** (Apple Silicon) | [quiet-md-macos-arm64.dmg](https://download.quiet.md/latest/quiet-md-macos-arm64.dmg) | macOS 13 or later |
 | **Windows** (x64) | [quiet-md-windows-x64-setup.exe](https://download.quiet.md/latest/quiet-md-windows-x64-setup.exe) | Windows 10 version 1809 or later |
+| **Windows** (x64, portable) | [quiet-md-windows-x64-portable.zip](https://download.quiet.md/latest/quiet-md-windows-x64-portable.zip) | Windows 10 version 1809 or later |
 | **Linux** (x86_64, experimental) | [quiet-md-x86_64.AppImage](https://download.quiet.md/latest/quiet-md-x86_64.AppImage) | glibc 2.35 or later (Ubuntu 22.04 and newer) |
+| **Linux** (x86_64, experimental) | [quiet-md_amd64.deb](https://download.quiet.md/latest/quiet-md_amd64.deb) | Debian/Ubuntu x86_64 |
 | **macOS** (Intel) | [quiet-md-macos-x86_64.dmg](https://download.quiet.md/latest/quiet-md-macos-x86_64.dmg) | macOS 13 or later |
 
 - **macOS**: open the `.dmg` and drag Quiet onto the Applications shortcut beside it, then open it from Applications. The app and the disk image are signed and notarized by Apple. The `.zip` on the Releases page holds the same app; it is what in-app updates download. Or install it with Homebrew: `brew install --cask quiet-md` (this also puts `quiet` on your PATH).
 - **Windows**: run the installer. By default it installs for the current user only, and uninstalling never deletes your notes. If SmartScreen appears on first launch, click **More info → Run anyway**.
+- **Windows portable**: unpack the ZIP and run it, no install needed. Settings, logs, caches and your sync sign-in stay in a `data` folder beside the program, so the whole folder can go on a USB drive or to another computer (your sign-in goes with it, so sign out before handing it to someone else); your library stays in the folder you chose. It doesn't update itself: unpack a newer ZIP over it.
 - **Linux** (experimental): `chmod +x quiet-md-*.AppImage` and run it; without FUSE, add `--appimage-extract-and-run`. AppImage 0.1.10 and later support in-app updates; older Linux versions need a one-time manual install. Interactive testing so far covers Omarchy on Wayland; see the [Linux notes](CONTRIBUTING.md#linux-experimental).
+- **Linux .deb** (Debian, Ubuntu): `sudo apt install ./quiet-md_*_amd64.deb`; it includes the `quiet` command line tool. The .deb doesn't update itself in the app: install a newer .deb over it, or use the AppImage for in-app updates.
 
 You can also download from [quiet.md](https://quiet.md/?lang=en). Every release and its SHA-256 checksums are on [GitHub Releases](https://github.com/s1dashu/quiet-md/releases).
 
@@ -158,6 +166,17 @@ Two pieces: the `quiet` command line tool, which ships inside the Quiet app, and
 3. **Check:** `quiet ls` lists the folders Quiet has open.
 
 An agent can do all of this for you. Tell it: *Install the Quiet skill and CLI by following https://github.com/s1dashu/quiet-md/blob/main/docs/AGENT_INSTALL.md*. That page gives each agent (Claude Code, Codex, others) the exact commands.
+
+### Quiet in Codex's side panel
+
+The Quiet plugin opens Quiet itself in a Codex thread's side panel (the ChatGPT app), editing the same files as the desktop app: documents, data tables and boards. Select a passage, table rows or shapes on a board and press **Ask Codex** to quote them in the composer with where they are. Needs `quiet` on your PATH (step 2 above):
+
+```sh
+codex plugin marketplace add s1dashu/quiet-md
+codex plugin add quiet@quiet
+```
+
+Claude Code: `claude plugin marketplace add s1dashu/quiet-md`, then `claude plugin install quiet@quiet` (the tools; the panel shows where a host renders MCP Apps). The first panel downloads a signed web build of Quiet (about 30 MB) once per version. Details: [integrations/codex](integrations/codex/README.md), [integrations/claude](integrations/claude/README.md).
 
 ## Sync through your own server
 
@@ -194,14 +213,20 @@ Thanks to everyone who has helped build Quiet. Issues are welcome; for now we pr
 
 [![Contributors](https://raw.githubusercontent.com/s1dashu/quiet-md/contributors-assets/docs/images/contributors.svg?v=1)](https://github.com/s1dashu/quiet-md/graphs/contributors)
 
-## Community
-
-WeChat users can scan the code below to join our user group. A Discord server is coming soon.
-
-<img src="docs/images/wechat-group.webp" alt="WeChat user group" width="200">
-
 ## Recent updates
 
+- **0.2.11** (Dec 13): no more crashes opening a whiteboard on macOS 26 and 27; reminders on Windows and Linux; spell check off by default; updates restart in a fraction of a second; folders can be pinned.
+  - **Fixes**: opening a whiteboard with the pointer over a shape no longer quits Quiet on macOS 26 and 27 (#688), and a rare error now drops one event instead of quitting; whiteboard shortcuts all work on Windows; reminders show as system notifications on Windows and Linux, even with every window closed.
+  - **Writing**: spell check and document properties are off until you turn them on; pasting from a terminal (Codex, Claude Code), Notion and Kimi comes in clean, and tables copied to Feishu stay tables; code blocks can hide line numbers and show their language; new editing settings (code wrap, indent, Markdown shortcuts, auto-closing brackets); saved text colours applied with ⌃⌥1…8.
+  - **Finding your way**: pin folders; the @ menu and search show each result's folder path; names sort as the Finder does (Chinese by pinyin) with folders first again; clicking a folder's name unfolds it again (#623); one tab per page; a smooth mouse wheel.
+  - **Also**: Restart to update opens the new version in about 0.3 s; your own sync server stays connected after updates; crash reports with no titles or contents (Settings › Network and privacy to turn off); Quiet's notes in Android's Files app; phone layouts on the web; thanks @lchung0 (#696), @tsgof (#627, #628) and @Heyflyingpig (#682).
+- **0.2.10** (Dec 11): encrypting a big library no longer times out or starts over; a sort button for the sidebar with Folders first; tidier folder page menus; a recovery code of letters and digits.
+- **0.2.9** (Dec 11): a hotfix for 0.2.8: folders whose move to encryption was interrupted sync again, and stuck ones recover on their own; charts and Mermaid diagrams at a frame's edge are no longer cut off; the command line shows encrypted folders' names.
+- **0.2.8** (Dec 11): free sync through your own Cloudflare account; Codex and Claude plugins; whiteboards that match Excalidraw; cloud sync end-to-end encrypted by default; SVG pictures and one-click picture widths; templates; a .deb for Linux and a portable Windows build.
+- **0.2.7** (Dec 11): a system tray on Windows and Linux; Fluent 3D emoji on every desktop; a name and picture of your own; a comments pane that opens when needed, with comments on hover; a changelog with rollback; Markdown files from outside open in a tab.
+- **0.2.6** (Dec 10): a table view for folders; properties get tags, aliases and a date picker; HTML blocks and .mdx files kept as written; drag table rows and columns; better videos and pictures; zoomable Mermaid diagrams; JSON formatting; a default page width; many fixes.
+- **0.2.5** (Dec 9): a simpler Settings › Sync, conflicts found and settled in one place, version history with who made each change, and faster sync.
+- **0.2.4** (Dec 9): tabs and split panes, comments, spell checking, a document info row, Markdown properties and a masonry view for pictures; a first sync several times faster, sign-in by email code or Apple, and many sync fixes.
 - **0.2.3** (Dec 5): fixes signing in to sync with Google on the desktop, which failed in 0.2.2.
 - **0.2.2** (Dec 5): Sync across devices (beta), Vim mode, pinyin search, justified text and first-line indent, a sort of its own for each folder, full keyboard control, and Mermaid diagrams are back; almost no CPU at rest; Markdown files and Obsidian vaults kept far more faithfully.
 - **0.2.1** (Dec 1): the app is now called Quiet, large libraries use far less memory and feel smoother, and many fixes for what people reported after 0.2.0.

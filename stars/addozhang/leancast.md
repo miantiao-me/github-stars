@@ -1,6 +1,6 @@
 ---
 project: leancast
-stars: 198
+stars: 206
 description: |-
     Ad-free DLNA / UPnP cast receiver for Android TV · 极简无广告投屏接收器
 url: https://github.com/addozhang/leancast

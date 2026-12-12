@@ -1,6 +1,6 @@
 ---
 project: v-maplibre
-stars: 78
+stars: 79
 description: |-
     50+ Vue 3 components for MapLibre GL — deck.gl, LiDAR, COG, spatial indexing, and more
 url: https://github.com/geoql/v-maplibre
@@ -181,6 +181,7 @@ MIT License - see [LICENSE](./packages/v-maplibre/LICENSE) for details
 - **COG/GeoTIFF** - GPU-accelerated Cloud-Optimized GeoTIFF layers
 - **COG Mosaic** - Client-side mosaicking of multiple COGs from STAC APIs (no server required)
 - **Spatial Indexing** - H3, S2, Geohash, Quadkey tile system layers
+- **Globe to Mercator** - `mercator-above-zoom` on `VMap` makes a globe at the world scale and mercator at city zoom ([example](https://mapcn-vue.geoql.in/examples/globe-to-mercator))
 
 Check out the [live examples](https://mapcn-vue.geoql.in/examples) for interactive demos.
 

@@ -1,6 +1,6 @@
 ---
 project: Haraka
-stars: 5650
+stars: 5656
 description: |-
     A fast, highly extensible, and event driven SMTP server
 url: https://github.com/haraka/Haraka
@@ -24,7 +24,7 @@ Haraka's defining feature is its plugin system. Every SMTP transaction is a sequ
 The result is that behaviours which would require a custom MTA elsewhere are typically a small file in Haraka. For example, accepting qmail-style tagged addresses (`user-anything@domain.com`) and rewriting them to `user@domain.com` before forwarding to an Exchange or IMAP backend looks roughly like this:
 
 ```js
-exports.hook_rcpt = (next, connection, params) => {
+export function hook_rcpt(next, connection, params) {
   const rcpt = params[0]
   const [user] = rcpt.user.split('-')
   rcpt.user = user
@@ -116,7 +116,7 @@ Haraka is released under the MIT License. See [LICENSE][license] for details.
 [contributors]: https://github.com/haraka/Haraka/blob/master/CONTRIBUTORS.md
 [license]: https://github.com/haraka/Haraka/blob/master/LICENSE
 [issues]: https://github.com/haraka/Haraka/issues
-[mailing-list]: mailto:haraka-sub@harakamail.com
+[mailing-list]: mailto:haraka+subscribe@harakamail.com
 [screencast]: https://youtu.be/6twKXMAsPsw
 [matt-sergeant]: https://github.com/baudehlo
 [msimerson]: https://github.com/msimerson

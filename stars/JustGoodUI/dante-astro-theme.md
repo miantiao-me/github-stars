@@ -57,6 +57,20 @@ You can update this file to customize:
 
 Images can be referenced either as imports from `src/assets/` (for optimized Astro images) or as string paths from the `public/` directory.
 
+### Draft posts
+
+Add `draft: true` to a post's frontmatter to keep it out of production builds:
+
+```yaml
+---
+title: 'A post that is not ready yet'
+publishDate: 2026-11-10
+draft: true
+---
+```
+
+Drafts still render in `astro dev` so you can preview them, marked with a "Draft" label next to the date. They are excluded from the blog archive, tag pages, homepage, RSS feed and sitemap in `astro build`.
+
 ### Images
 
 The theme uses a `CustomImage` component that automatically displays images using Astro’s optimized `<Image />` or a standard `<img>` tag depending on the source.
@@ -99,7 +113,7 @@ Any static assets, like images, can be placed in the `public/` directory.
 
 ## Astro.js Commands
 
-Requires Node.js `22.12.0` or newer. All commands are run from the root of the project, from a terminal:
+Requires Node.js `22.23.4` or newer. All commands are run from the root of the project, from a terminal:
 
 | Command                   | Action                                           |
 | :------------------------ | :----------------------------------------------- |

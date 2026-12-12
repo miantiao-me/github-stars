@@ -1,6 +1,6 @@
 ---
 project: warp-docker
-stars: 1063
+stars: 1066
 description: |-
     Run Cloudflare WARP in Docker.
 url: https://github.com/cmj2002/warp-docker

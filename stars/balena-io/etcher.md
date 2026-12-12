@@ -1,6 +1,6 @@
 ---
 project: etcher
-stars: 34821
+stars: 34870
 description: |-
     Flash OS images to SD cards & USB drives, safely and easily.
 url: https://github.com/balena-io/etcher
@@ -21,7 +21,7 @@ was written correctly, and much more. It can also directly flash Raspberry Pi de
 
 ---
 
-[**Download**][etcher] | [**Support**][support] | [**Documentation**][user-documentation] | [**Contributing**][contributing] | [**Roadmap**][milestones]
+[**Download**][etcher] | [**Support**][support] | [**Documentation**][user-documentation] | [**Contributing**][contributing]
 
 ## Supported Operating Systems
 

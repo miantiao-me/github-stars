@@ -1,6 +1,6 @@
 ---
 project: waku
-stars: 6498
+stars: 6507
 description: |-
     ⛩️ The minimal React framework
 url: https://github.com/wakujs/waku
@@ -1060,7 +1060,7 @@ const logger = (): MiddlewareHandler => {
 export default logger;
 ```
 
-If you provide a custom `./src/waku.server.tsx`, pass middleware through the adapter options with `middlewareModules` or `middlewareFns`.
+With your own `./src/waku.server.tsx`, `./src/middleware` is not loaded automatically; see the [Middleware guide](https://waku.gg/guides/middleware).
 
 ## Interceptors
 

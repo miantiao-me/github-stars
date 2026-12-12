@@ -51,12 +51,12 @@ url: https://github.com/bluenight91/nezha-metrix-bar
   - 详情「概览」：规格、当前状态、实时与累计流量、一键复制摘要、CPU·内存面积图、自适应 `B/s`–`GB/s` 单位的实时网络折线图（配单位胶囊与悬停读数，需 Dashboard 启用 TSDB）以及紧凑延迟速览入口
   - 详情「网络」：全量监控线路统一时间轴折线图 + 等宽对齐明细表（`线路 | 延迟 | 最低–最高 | 丢包`），支持**点击多条线路叠加对比**并自动缩放 Y 轴，顶部一键恢复全部线路
   - 详情「在线」：在线率 / 累计在线 / 累计离线 / 最后活跃 + 每日在线时长条（`/api/v1/server/{id}/online-history`）
-- **桌面小组件** — small / medium / large 三种尺寸、完整中英本地化、四种可配置内容：全局总览（小尺寸居中大号在线比与对称网速、中尺寸精简 2×2 指标与累计流量、大尺寸含聚合带宽趋势图与 CPU Top 3）、单服务器、周期流量、关注事项；单机支持 ID、唯一完整名称或跟随面板选中项，large 复用详情历史曲线
+- **桌面小组件** — small / medium / large 三种尺寸、完整中英本地化、四种可配置内容：全局总览（小尺寸居中大号在线比与对称网速、中尺寸精简 2×2 指标与累计流量、大尺寸含聚合带宽趋势图与 CPU Top 3）、单服务器、周期流量、关注事项；单机支持 ID、唯一完整名称或跟随面板选中项，large 复用详情历史曲线；Metrix.Bar 0.4.3+ 自动呈现彩色官方标志，旧版本平滑回退单色图标
   - Metrix.Bar 0.3+ 支持安装多个 Nezha 实例以同时放置不同模式的小组件或监控多套哪吒集群
 - **流量 Tab** — 周期流量提醒（来自 `/api/v1/service` 的 `cycle_transfer_stats`）：每条周期一张卡，显示已用/配额、剩余量、已用流量占比与周期时间占比双进度条对比、精简周期起止与剩余时间；按当前速率预计期末超额时高亮提示预计百分比，≥80% 变橙、≥95% 变红
 - **服务 Tab** — HTTP / Ping / TCP 探测列表：存活率、最新延迟、失败标红；类型过滤；支持通过设置项 `maskServiceTargets` 或筛选栏右侧快捷按钮一键对探测目标 URL / 域名 / IP 脱敏打码
-- **关注 Tab + Plus Inbox 告警** — 实时关注事项（离线主机 + 失败探测 + 周期流量阈值）+ **Metrix.Bar Plus 收件箱 Webhook / 邮件告警流**（接收哪吒后端完整规则告警，支持展开详情、一键复制对勾反馈、标记已读/未读与删除）+ PAT `nezha:alertrule:read` 告警规则列表
-- **通知与省流** — 离线 / 探测失败 / 周期流量 / Inbox 告警均支持点击通知直达对应节点或告警；在 Metrix.Bar 0.3.3+ 支持副标题、macOS 通知分组、单次多条告警自动合并以及低优先级静音推送；在 Metrix.Bar 0.3.4+ 启用 `keep-alive="true"`，即使不固定任何可见入口也可按 ≥ 1 分钟间隔在后台持续推送告警；同时基于 `$metrix.outputs()` 按需裁剪渲染与详情请求，并监听 `network.change` 在唤醒/切网后即时重连刷新
+- **关注 Tab + Plus Inbox 告警** — 实时关注事项（离线主机 + 失败探测 + 周期流量阈值）+ **Metrix.Bar Plus 收件箱 Webhook / 邮件告警流**（接收哪吒后端完整规则告警，支持展开详情、一键复制对勾反馈、标记已读/未读与删除，未绑定时一键直达收件箱设置）+ PAT `nezha:alertrule:read` 告警规则列表
+- **通知、无障碍与省流恢复** — 离线 / 探测失败 / 周期流量 / Inbox 告警均支持点击通知直达对应节点或告警；在 Metrix.Bar 0.3.3+ 支持副标题、macOS 通知分组、单次多条告警自动合并以及低优先级静音推送；在 0.3.4+ 启用 `keep-alive="true"` 后台持续推送；在 0.4.5+ 系统凭据库解锁恢复 PAT 时自动重置缓存与权限域；在 0.4.6+ 响应订阅变更同步 Inbox（减少未绑定时的后台空轮询）、支持 `prefers-reduced-motion` 减弱动态与 `prefers-contrast` 提高对比度，未配置或鉴权失败时支持一键打开看板设置页；同时基于 `$metrix.outputs()` 按需裁剪渲染与详情请求，并监听 `network.change` 在唤醒/切网后即时重连刷新
 - **认证** — 游客模式（站点需允许未登录读取）或 PAT；强制登录站点会显示明确的「请填写 API Token」提示
 - **数据通道** — `liveUpdates` 开启时，游客站点使用 `/api/v1/ws/server` WebSocket + 每 30 秒 REST 对账；关闭后完全使用 REST。PAT 始终按配置间隔（2–60s）进行 REST 轮询（Worker 的 WebSocket 无法携带 `Authorization` 头，把 PAT 放进 URL 会泄漏）
 - **分级刷新** — 服务数据至少 15 秒、设置与分组 5 分钟、告警规则 60 秒更新一次；手动刷新立即拉取全量。详情请求并行、去重，缓存最多保留 8 个服务器/周期条目
@@ -66,13 +66,17 @@ url: https://github.com/bluenight91/nezha-metrix-bar
 
 ### 方式 A：通过 registry（推荐）
 
-在 Metrix.Bar **Settings → Registries** 添加 [Awesome.Metrix.Bar](https://awesome.metrix.bar/)：
+[Awesome.Metrix.Bar](https://awesome.metrix.bar/) 已预设在 Metrix.Bar 默认目录源中（可在 **Settings → Registries** 确认启用），可直接打开以下一键直装链接从 Awesome registry 安装 **Nezha**（支持在看板菜单中一键检查更新）：
+
+```text
+metrixbar://install/nezha?registry=awesome
+```
+
+若手动添加目录源，可在 **Settings → Registries** 填入：
 
 ```text
 https://awesome.metrix.bar/dashboards/index.json
 ```
-
-然后从目录中安装 **Nezha**（支持在看板菜单中一键检查更新）。
 
 ### 方式 B：一键直装链接
 
@@ -122,7 +126,7 @@ PAT 在管理前端 **设置 → API Tokens** 创建；Token 只会保存在系�
 
 ```sh
 git clone https://github.com/bluenight91/nezha-metrix-bar
-node --test helpers.test.mjs runtime.test.mjs   # 纯函数 + 真实 .bar 脚本运行时测试（134 个）
+node --test helpers.test.mjs runtime.test.mjs   # 纯函数 + 真实 .bar 脚本运行时测试（141 个）
 ```
 
 - `nezha.bar` — 看板本体（单文件，协议 v0）

@@ -1,6 +1,6 @@
 ---
 project: Karabiner-archived
-stars: 3778
+stars: 3777
 description: |-
     Karabiner (KeyRemap4MacBook) is a powerful utility for keyboard customization.
 url: https://github.com/pqrs-org/Karabiner-archived

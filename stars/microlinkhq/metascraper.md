@@ -1,6 +1,6 @@
 ---
 project: metascraper
-stars: 2755
+stars: 2757
 description: |-
     Scrape metadata from any URL using Open Graph, JSON-LD, HTML meta tags, and smart fallbacks.
 url: https://github.com/microlinkhq/metascraper
@@ -205,6 +205,8 @@ Rules work as fallbacks for one another:
 
 **metascraper** does this until it finishes all the rules or finds the first rule that resolves the value.
 
+A rule fails when it resolves no value, when `validate` rejects its value, or when it throws. A rule that throws is skipped, logged as `rule:error` under `DEBUG=metascraper:find-rule`, and the next rule runs.
+
 ## Importing rules
 
 **metascraper** exports a constructor that need to be initialized providing a collection of rules to load:
@@ -389,7 +391,7 @@ console.log(metadata)
 Type: `string`<br>
 Default: unset
 
-When it is exactly `'true'`, URL validation and URL matching use [re2](https://github.com/uhop/node-re2) instead of `RegExp`, falling back to `RegExp` if re2 cannot be loaded. Any other value, or no value, uses `RegExp`.
+When it is exactly `'true'`, URL validation uses [re2](https://github.com/uhop/node-re2) instead of `RegExp`, falling back to `RegExp` if re2 cannot be loaded. Any other value, or no value, uses `RegExp`. URL matching (`getUrls`) runs in linear time with `RegExp` semantics either way.
 
 ## Benchmark
 
@@ -405,7 +407,11 @@ A big part of the reason for **metascraper**'s higher accuracy is that it relies
 
 **metascraper**'s default settings are targetted specifically at parsing online articles, which is why it's able to be more highly-tuned than the other libraries for that purpose.
 
-If you're interested in the breakdown by individual pieces of metadata, check out the [full comparison summary](/bench), or dive into the [raw result data for each library](/bench/results).
+These numbers come from a run against 32 sites in June 2016. If you're interested in the breakdown by individual pieces of metadata, check out the [full comparison summary](/benchmark/README.md), or dive into the [raw result data for each library](https://github.com/microlinkhq/metascraper/tree/master/benchmark/results), which covers only the 7 sites still enabled in the benchmark.
+
+## Website
+
+[metascraper.js.org](https://metascraper.js.org) renders this README, served by GitHub Pages from the root of `master`. That is why the website toolchain lives in the root `package.json` and its minified output in `static/` is committed. See [Website](/CONTRIBUTING.md#website) in CONTRIBUTING for how to work on it.
 
 ## License
 

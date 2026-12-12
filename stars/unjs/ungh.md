@@ -1,6 +1,6 @@
 ---
 project: ungh
-stars: 695
+stars: 696
 description: |-
     🐙 Unlimited access to github API
 url: https://github.com/unjs/ungh

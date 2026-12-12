@@ -1,6 +1,6 @@
 ---
 project: scrollreveal
-stars: 22472
+stars: 22471
 description: |-
     Animate elements as they scroll into view.
 url: https://github.com/jlmakes/scrollreveal

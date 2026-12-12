@@ -1,6 +1,6 @@
 ---
 project: changesets
-stars: 12607
+stars: 12616
 description: |-
     🦋 A tool to manage versioning and changelogs with a focus on monorepos
 url: https://github.com/changesets/changesets

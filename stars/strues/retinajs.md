@@ -1,6 +1,6 @@
 ---
 project: retinajs
-stars: 4370
+stars: 4369
 description: |-
     JavaScript, SCSS, Sass, Less, and Stylus helpers for rendering high-resolution image variants
 url: https://github.com/strues/retinajs

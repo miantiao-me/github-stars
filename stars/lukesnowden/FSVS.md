@@ -1,6 +1,6 @@
 ---
 project: FSVS
-stars: 712
+stars: 711
 description: |-
     Full Screen Vertical Scroll
 url: https://github.com/lukesnowden/FSVS

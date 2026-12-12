@@ -1,6 +1,6 @@
 ---
 project: bottom
-stars: 14471
+stars: 14464
 description: |-
     Yet another cross-platform graphical process/system monitor.
 url: https://github.com/ClementTsang/bottom

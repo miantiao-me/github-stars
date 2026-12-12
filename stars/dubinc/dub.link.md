@@ -1,6 +1,6 @@
 ---
 project: dub.link
-stars: 25256
+stars: 25291
 description: |-
     The modern link attribution platform. Loved by world-class engineering teams at Twilio, Zillow, Jobber, Vercel, Raycast, and more.
 url: https://github.com/dubinc/dub.link

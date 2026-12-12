@@ -1,6 +1,6 @@
 ---
 project: Artalk
-stars: 2378
+stars: 2381
 description: |-
     🌌  Your Self-hosted Comment System. | 自托管评论系统
 url: https://github.com/ArtalkJS/Artalk

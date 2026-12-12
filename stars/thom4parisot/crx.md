@@ -2,7 +2,7 @@
 project: crx
 stars: 524
 description: |-
-    A node.js command line app for packing Google Chrome extensions.
+    0-dependency npm module for packaging/signing Google Chrome extensions.
 url: https://github.com/thom4parisot/crx
 ---
 

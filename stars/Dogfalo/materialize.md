@@ -1,6 +1,6 @@
 ---
 project: materialize
-stars: 38760
+stars: 38761
 description: |-
     Materialize, a CSS Framework based on Material Design
 url: https://github.com/Dogfalo/materialize

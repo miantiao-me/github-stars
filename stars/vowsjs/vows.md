@@ -1,6 +1,6 @@
 ---
 project: vows
-stars: 1553
+stars: 1551
 description: |-
     Asynchronous BDD & continuous testing for node.js
 url: https://github.com/vowsjs/vows

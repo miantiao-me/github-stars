@@ -1,6 +1,6 @@
 ---
 project: microsandbox
-stars: 9328
+stars: 9424
 description: |-
     🧱 easy, fast, programmable and local-first microVM runtime and library
 url: https://github.com/superradcompany/microsandbox

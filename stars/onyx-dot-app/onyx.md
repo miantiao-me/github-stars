@@ -1,6 +1,6 @@
 ---
 project: onyx
-stars: 33683
+stars: 33766
 description: |-
     Open Source AI Platform - AI Chat with advanced features that works with every LLM
 url: https://github.com/onyx-dot-app/onyx

@@ -1,6 +1,6 @@
 ---
 project: shadowsocks-qt5
-stars: 7905
+stars: 7901
 description: |-
     A cross-platform shadowsocks GUI client
 url: https://github.com/shadowsocks/shadowsocks-qt5

@@ -1,6 +1,6 @@
 ---
 project: omawrite
-stars: 285
+stars: 289
 description: |-
     The essence of writing
 url: https://github.com/omacom/omawrite

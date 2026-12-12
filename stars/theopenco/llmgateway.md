@@ -1,6 +1,6 @@
 ---
 project: llmgateway
-stars: 1774
+stars: 1779
 description: |-
     Route, manage, and analyze your LLM requests across multiple providers with a unified API interface.
 url: https://github.com/theopenco/llmgateway
@@ -129,6 +129,7 @@ LLMGateway is available under a dual license:
 - Advanced billing and subscription management
 - Full request and response payload retention (Retain All Data); other plans are metadata only
 - Custom provider key configurations
+- Shared sessions between coding agents
 - Team and organization management
 - Priority support
 - And more to be defined

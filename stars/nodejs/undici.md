@@ -1,6 +1,6 @@
 ---
 project: undici
-stars: 7821
+stars: 7829
 description: |-
     An HTTP/1.1 client, written from scratch for Node.js
 url: https://github.com/nodejs/undici
@@ -807,6 +807,7 @@ and `undici.Agent`) which will enable the family autoselection algorithm when es
 * [__Robert Nagy__](https://github.com/ronag), <https://www.npmjs.com/~ronag>
 * [__Trivikram Kamat__](https://github.com/trivikr), <https://www.npmjs.com/~trivikr>
 * [__tsctx__](https://github.com/tsctx)
+* [__Ulises Gascón__](https://github.com/UlisesGascon), <https://www.npmjs.com/~ulisesgascon>
 
 ## Past Collaborators
 * [__Szymon Marczak__](https://github.com/szmarczak), <https://www.npmjs.com/~szmarczak>

@@ -1,6 +1,6 @@
 ---
 project: mygo
-stars: 7574
+stars: 8235
 description: |-
     Develop desktop apps with native UI or web frontend in Go
 url: https://github.com/egoist/mygo
@@ -88,26 +88,25 @@ import { Greeter } from "./mygo"; // generated
 document.body.textContent = await Greeter.greet("Ada");
 ```
 
-A window with native UI, whose view is a Go function of the app's state:
+A window with native UI, whose view runs once and follows the app's state in
+signals:
 
 ```go
-type counter struct{ n int }
+var page = s.Of(s.Width(s.Fill), s.Height(s.Fill), s.Align(s.Center), s.Justify(s.Center), s.Gap(12))
 
-func (s *counter) view(c *ui.Context) {
-	ui.Column(c).Fill().Center().Gap(12).Children(func() {
-		ui.Text(c, fmt.Sprint(s.n)).FontSize(40).Bold()
-		if ui.PrimaryButton(c, "Increment").Clicked() {
-			s.n++
-		}
+func view() {
+	n := ui.NewSignal(0)
+	ui.Column().Style(page).Children(func() {
+		ui.Textf("%d", n).Style(s.FontSize(40), s.FontWeight(s.Bold))
+		ui.PrimaryButton("Increment").OnClick(func() { n.Update(func(v int) int { return v + 1 }) })
 	})
 }
 
 func main() {
-	s := &counter{}
 	mygo.App.WhenReady(func() {
 		mygo.NewWindow(mygo.WindowOptions{
 			Title:   "Counter",
-			Content: ui.View(s.view),
+			Content: ui.View(view),
 		})
 	})
 	if err := mygo.App.Run(); err != nil {
@@ -130,7 +129,7 @@ bun run dev
 An app of native UI needs Go alone:
 
 ```sh
-go run github.com/egoist/mygo/cmd/mygo@latest init -template native my-app
+go run github.com/egoist/mygo/cmd/mygo@v1.0.0-beta.12 init -template native my-app
 cd my-app
 go tool mygo dev
 ```

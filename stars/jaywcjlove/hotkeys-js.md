@@ -1,6 +1,6 @@
 ---
 project: hotkeys-js
-stars: 7135
+stars: 7137
 description: |-
     ➷ A robust Javascript library for capturing keyboard input. It has no dependencies. 
 url: https://github.com/jaywcjlove/hotkeys-js

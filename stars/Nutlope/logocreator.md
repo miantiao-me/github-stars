@@ -1,6 +1,6 @@
 ---
 project: logocreator
-stars: 9016
+stars: 9024
 description: |-
     A free + OSS logo generator powered by Flux on Together AI
 url: https://github.com/Nutlope/logocreator
