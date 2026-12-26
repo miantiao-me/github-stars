@@ -1,6 +1,6 @@
 ---
 project: store.js
-stars: 13956
+stars: 13954
 description: |-
     Cross-browser storage for all use cases, used across the web.
 url: https://github.com/marcuswestin/store.js

@@ -1,6 +1,6 @@
 ---
 project: sandbox-runtime
-stars: 7600
+stars: 8614
 description: |-
     A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
 url: https://github.com/anthropics/sandbox-runtime

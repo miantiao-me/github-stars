@@ -1,6 +1,6 @@
 ---
 project: omarchy-a
-stars: 459
+stars: 489
 description: |-
     The full Omarchy desktop for the whole Apple A-series platform: iPads, iPhones and iPods from A5 to A13.
 url: https://github.com/OrchardLinux/omarchy-a

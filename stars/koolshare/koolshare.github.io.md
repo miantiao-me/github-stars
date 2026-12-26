@@ -1,6 +1,6 @@
 ---
 project: koolshare.github.io
-stars: 4662
+stars: 4661
 description: |-
     网站切换到：https://www.asusgo.com
 url: https://github.com/koolshare/koolshare.github.io

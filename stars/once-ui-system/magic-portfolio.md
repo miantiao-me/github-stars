@@ -1,6 +1,6 @@
 ---
 project: magic-portfolio
-stars: 1436
+stars: 1438
 description: |-
     ⚡ Build your timeless portfolio with Once UI's Magic Portfolio
 url: https://github.com/once-ui-system/magic-portfolio
@@ -74,6 +74,7 @@ Docs available at: [docs.once-ui.com](https://docs.once-ui.com/docs/magic-portfo
 - Automatic open-graph and X image generation with next/og
 - RSS feed at `/api/rss`
 - Automatic schema and metadata generation based on the content file
+- Give a post or project a clearer title in search with `searchTitle` in its front matter; the headline on the page stays
 
 ### Aesthetics
 - Five complete looks, switched with one line (`aesthetic` in `src/resources/once-ui.config.ts`): Classic, Editorial, Swiss, Aurora and Terminal
@@ -91,6 +92,9 @@ Docs available at: [docs.once-ui.com](https://docs.once-ui.com/docs/magic-portfo
 - Enable or disable pages for blog, work, gallery and about / CV
 - Generate and display social links automatically
 - Set up password protection for URLs
+- Give gallery photos a `title` and `year` in `src/resources/content.tsx` to caption them on hover and in the viewer
+- Number posts and projects ("Nº 07") by setting `features.numbering` to `true` in `src/resources/once-ui.config.ts`
+- Tell a project's story on the work page: give it three `story` panels in its front matter, and its cover splits and turns into them on scroll
 - Write math in posts with LaTeX between `$$` signs, rendered with KaTeX
 
 ### Newsletter

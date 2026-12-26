@@ -1,6 +1,6 @@
 ---
 project: wxt
-stars: 10871
+stars: 10884
 description: |-
     ⚡ Next-gen Web Extension Framework
 url: https://github.com/wxt-dev/wxt

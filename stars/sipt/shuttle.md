@@ -1,6 +1,6 @@
 ---
 project: shuttle
-stars: 2043
+stars: 2042
 description: |-
     A web proxy in Golang with amazing features.
 url: https://github.com/sipt/shuttle

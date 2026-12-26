@@ -1,6 +1,6 @@
 ---
 project: mixpost
-stars: 4041
+stars: 4080
 description: |-
     Open source, self-hosted social media management and scheduler. Publish to Facebook, X, Mastodon, Bluesky and Pixelfed from your own server.
 url: https://github.com/inovector/mixpost

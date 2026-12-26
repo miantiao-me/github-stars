@@ -1,6 +1,6 @@
 ---
 project: luxon
-stars: 16462
+stars: 16459
 description: |-
     ⏱ A library for working with dates and times in JS
 url: https://github.com/moment/luxon

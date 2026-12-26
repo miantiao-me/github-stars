@@ -358,6 +358,7 @@ An extensive list of static Shields.io badges, sorted by category.
 | [![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?logo=ethereum&logoColor=white)](#) | `[![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?logo=ethereum&logoColor=white)](#)` |
 | [![Litecoin](https://img.shields.io/badge/Litecoin-A6A9AA?logo=litecoin&logoColor=white)](#) | `[![Litecoin](https://img.shields.io/badge/Litecoin-A6A9AA?logo=litecoin&logoColor=white)](#)` |
 | [![Monero](https://img.shields.io/badge/Monero-F60?logo=monero&logoColor=fff)](#) | `[![Monero](https://img.shields.io/badge/Monero-F60?logo=monero&logoColor=fff)](#)` |
+| [![Nano](https://img.shields.io/badge/Nano-209CE9?logo=nano&logoColor=fff)](#) | `[![Nano](https://img.shields.io/badge/Nano-209CE9?logo=nano&logoColor=fff)](#)` |
 | [![Polkadot](https://img.shields.io/badge/Polkadot-E6007A?logo=polkadot&logoColor=white)](#) | `[![Polkadot](https://img.shields.io/badge/Polkadot-E6007A?logo=polkadot&logoColor=white)](#)` |
 | [![Ripple](https://img.shields.io/badge/Ripple-2288CB?logo=ripple&logoColor=white)](#) | `[![Ripple](https://img.shields.io/badge/Ripple-2288CB?logo=ripple&logoColor=white)](#)` |
 | [![Solana](https://img.shields.io/badge/Solana-9945FF?logo=solana&logoColor=fff)](#) | `[![Solana](https://img.shields.io/badge/Solana-9945FF?logo=solana&logoColor=fff)](#)` |
@@ -484,6 +485,7 @@ An extensive list of static Shields.io badges, sorted by category.
 | [![Confluence](https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=fff)](#) | `[![Confluence](https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=fff)](#)` |
 | [![Docsify](https://img.shields.io/badge/Docsify-2ECE53?logo=docsify&logoColor=fff)](#) | `[![Docsify](https://img.shields.io/badge/Docsify-2ECE53?logo=docsify&logoColor=fff)](#)` |
 | [![Docusaurus](https://img.shields.io/badge/Docusaurus-3ECC5F?logo=docusaurus&logoColor=fff)](#) | `[![Docusaurus](https://img.shields.io/badge/Docusaurus-3ECC5F?logo=docusaurus&logoColor=fff)](#)` |
+| [![Draw.io](https://img.shields.io/badge/draw.io-%23F08705.svg?logo=diagramsdotnet&logoColor=white)](#) | `[![Draw.io](https://img.shields.io/badge/draw.io-%23F08705.svg?logo=diagramsdotnet&logoColor=white)](#)`
 | [![GitBook](https://img.shields.io/badge/GitBook-3884FF?logo=gitbook&logoColor=fff)](#) | `[![GitBook](https://img.shields.io/badge/GitBook-3884FF?logo=gitbook&logoColor=fff)](#)` |
 | [![MkDocs](https://img.shields.io/badge/MkDocs-526CFE?logo=materialformkdocs&logoColor=fff)](#) | `[![MkDocs](https://img.shields.io/badge/MkDocs-526CFE?logo=materialformkdocs&logoColor=fff)](#)` |
 | [![Notion](https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff)](#) | `[![Notion](https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff)](#)` |

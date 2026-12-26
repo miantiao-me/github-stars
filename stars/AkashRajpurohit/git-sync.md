@@ -1,6 +1,6 @@
 ---
 project: git-sync
-stars: 699
+stars: 700
 description: |-
     🔄 A simple tool to backup and sync your git repositories
 url: https://github.com/AkashRajpurohit/git-sync
@@ -42,7 +42,7 @@ url: https://github.com/AkashRajpurohit/git-sync
 
 ## 🤔 Why `git-sync`?
 
-Remember when `@defunkt` [GitHub account got banned?](https://twitter.com/defunkt/status/1754610843361362360) Well, he is the co-founder of GitHub so he did get his account un-banned pretty quickly but what if you are not that lucky?
+Remember when `@defunkt` [GitHub account got banned?](https://news.ycombinator.com/item?id=39267200) Well, he is the co-founder of GitHub so he did get his account un-banned pretty quickly but what if you are not that lucky?
 
 Recently I have seen many developers [getting their GitHub account banned](https://www.reddit.com/r/github/search/?q=account+got+banned&sort=new) and losing access to their repositories. Some may be able to recover their account (but there is delay in that) and some may not be able to recover their account at all. What would you do if you lose access to your repositories? What if GitHub goes down? What if you accidentally delete your repositories? The answer is simple, you should have a backup of your repositories.
 
@@ -57,6 +57,8 @@ Recently I have seen many developers [getting their GitHub account banned](https
 - **Configuration File:** Easily manage your settings through a YAML configuration file.
 - **Custom Backup Directory:** Specify the directory where you want to store your repositories.
 - **Multi Platform:** Currently this project supports backing up repositories from all major Git hosting services like GitHub, GitLab, Bitbucket, Gitea and Forgejo.
+- **More Than Code:** Optionally back up wikis, issues, pull requests, releases with their files, and Git LFS objects.
+- **Rewrite Protection:** Commits that a force-push or a deleted branch would erase from your backup are kept.
 - **Notifications:** Get notified when your sync is complete, or if there are any errors.
 
 ## 🚀 Getting Started
@@ -67,9 +69,9 @@ We have a thorough guide on how to set up and get started with `git-sync` in our
 
 If you found the project helpful, consider giving it a star ⭐️. If you would like to support the project in other ways, you can [buy me a coffee](https://ko-fi.com/akashrajpurohit) or [sponsor me on GitHub](https://github.com/sponsors/AkashRajpurohit).
 
-Check out my product [CatchIntent](https://catchintent.com/?ref=git-sync), helping you turn social conversations into qualified leads.
+Check out my product [Hydrafetch](https://hydrafetch.com/?ref=git-sync), clean web data for developers and agents.
 
-<a href="https://catchintent.com/?ref=git-sync"><img src="./assets/catchintent-banner.png" alt="CatchIntent" width="100%" /></a>
+<a href="https://hydrafetch.com/?ref=git-sync"><img src="./assets/hydrafetch-banner.png" alt="Hydrafetch: clean web data for developers and agents" width="100%" /></a>
 
 ## 🐛 Bugs or Requests
 

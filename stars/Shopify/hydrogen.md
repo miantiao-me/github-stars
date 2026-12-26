@@ -1,6 +1,6 @@
 ---
 project: hydrogen
-stars: 2195
+stars: 2199
 description: |-
     Shopify commerce primitives in your framework
 url: https://github.com/Shopify/hydrogen

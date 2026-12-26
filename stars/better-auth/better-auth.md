@@ -1,6 +1,6 @@
 ---
 project: better-auth
-stars: 31151
+stars: 31227
 description: |-
     The most comprehensive authentication framework
 url: https://github.com/better-auth/better-auth

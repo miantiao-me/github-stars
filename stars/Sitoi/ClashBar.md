@@ -1,6 +1,6 @@
 ---
 project: ClashBar
-stars: 1667
+stars: 1679
 description: |-
     原生 macOS 菜单栏代理客户端，基于 SwiftUI + AppKit，由 mihomo 驱动。 轻量、稳定，在菜单栏完成配置、节点、规则、连接与系统代理管理。
 url: https://github.com/Sitoi/ClashBar
@@ -66,6 +66,7 @@ url: https://github.com/Sitoi/ClashBar
 
 ## ✨ 特点
 
+- 🖥️ **[远程模式](./docs/content/docs/remote-machine.mdx)** 可在首次启动或设置中切换，管理远程 Mihomo 的节点、分流、连接、日志、代理端口和 TUN，无需本机内核
 - 🪶 **轻量**：去掉 Core 约 3 MB 内
 - 🧭 **菜单栏优先**：配置导入/更新、节点切换、延迟测试、规则与连接排障
 - 🔐 **系统集成**：系统代理、开机启动

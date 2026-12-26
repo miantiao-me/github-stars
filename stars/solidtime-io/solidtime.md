@@ -1,6 +1,6 @@
 ---
 project: solidtime
-stars: 9187
+stars: 9201
 description: |-
     Modern open-source time-tracking app
 url: https://github.com/solidtime-io/solidtime

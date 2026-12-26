@@ -1,6 +1,6 @@
 ---
 project: sim
-stars: 30333
+stars: 30375
 description: |-
     Translate company workflows into background agents. 280+ integrations, durable execution, and observability.
 url: https://github.com/simstudioai/sim

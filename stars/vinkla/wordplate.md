@@ -1,6 +1,6 @@
 ---
 project: wordplate
-stars: 2164
+stars: 2163
 description: |-
     A boilerplate for WordPress, built with Composer and designed with sensible defaults.
 url: https://github.com/vinkla/wordplate

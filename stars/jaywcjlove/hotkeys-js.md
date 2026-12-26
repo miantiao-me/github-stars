@@ -1,6 +1,6 @@
 ---
 project: hotkeys-js
-stars: 7136
+stars: 7137
 description: |-
     ➷ A robust Javascript library for capturing keyboard input. It has no dependencies. 
 url: https://github.com/jaywcjlove/hotkeys-js
@@ -9,6 +9,7 @@ url: https://github.com/jaywcjlove/hotkeys-js
 <div markdown="1">
   <sup>Using <a href="https://wangchujiang.com/#/app" target="_blank">my app</a> is also a way to <a href="https://wangchujiang.com/#/sponsor" target="_blank">support</a> me:</sup>
   <br>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6758053530" title="Scap: Screenshot & Markup Edit for macOS"><img alt="Scap: Screenshot & Markup Edit" height="52" src="https://wangchujiang.com/appicon/scap.png"></a>
@@ -271,6 +272,7 @@ hotkeys('ctrl-+', { splitKey: '-' }, function(e) {
   console.log('you pressed ctrl and +');
 });
 
+// `+` is the same key as `=`. Add shift if your layout needs it to type `+`: 'shift-+'
 hotkeys('+', { splitKey: '-' }, function(e){
   console.log('you pressed +');
 })
@@ -428,7 +430,7 @@ Returns an array of key codes currently pressed.
 
 ```js
 hotkeys('command+ctrl+shift+a,f', function() {
-  console.log(hotkeys.getPressedKeyCodes()); //=> [17, 65] or [70]
+  console.log(hotkeys.getPressedKeyCodes()); //=> [91, 17, 16, 65] or [70]
 })
 ```
 
@@ -439,7 +441,7 @@ Returns an array of key codes currently pressed.
 ```js
 hotkeys('command+ctrl+shift+a,f', function() {
   console.log(hotkeys.getPressedKeyString()); 
-  //=> ['⌘', '⌃', '⇧', 'A', 'F']
+  //=> ['⌘', '⌃', '⇧', 'A'] or ['F']
 })
 ```
 
@@ -457,7 +459,7 @@ hotkeys('command+ctrl+shift+a,f', function() {
   //      mods: [91, 17, 16], 
   //      keys: [91, 17, 16, 65] 
   //    },
-  //   { scope: 'all', shortcut: 'f', mods: [], keys: [42] }
+  //   { scope: 'all', shortcut: 'f', mods: [], keys: [70] }
   // ]
 })
 ```
@@ -498,7 +500,7 @@ hotkeys.filter = function(event){
 Relinquish HotKeys’s control of the `hotkeys` variable.
 
 ```js
-var k = hotkeys.noConflict();
+var k = hotkeys.noConflict(true);
 k('a', function() {
   console.log("do something")
 });

@@ -1,6 +1,6 @@
 ---
 project: pattern.css
-stars: 3925
+stars: 3921
 description: |-
     CSS only library to fill empty background with beautiful patterns.
 url: https://github.com/bansal/pattern.css

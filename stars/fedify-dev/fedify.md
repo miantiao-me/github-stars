@@ -1,13 +1,13 @@
 ---
 project: fedify
-stars: 1039
+stars: 1040
 description: |-
     ActivityPub server framework in TypeScript
 url: https://github.com/fedify-dev/fedify
 ---
 
-![](./logo.svg) Fedify: an ActivityPub server framework
-=======================================================
+![](https://fedify.dev/logo.svg) Fedify: an ActivityPub server framework
+========================================================================
 
 [![npm][npm badge]][npm]
 [![JSR][JSR badge]][JSR]
@@ -51,6 +51,7 @@ resources:
  -  [Migrating from other libraries]
  -  [API reference][JSR]
  -  [Examples]
+ -  [Logo and artwork license]
 
 If you have any questions, suggestions, or feedback, please feel free to
 join our [Matrix chat space][Matrix] or [GitHub Discussions].  Or tag [#Fedify]
@@ -86,6 +87,7 @@ in the fediverse!
 [Building a threadiverse community platform]: https://fedify.dev/tutorial/threadiverse
 [Migrating from other libraries]: https://fedify.dev/manual/migrate
 [Examples]: https://github.com/fedify-dev/fedify/tree/main/examples
+[Logo and artwork license]: https://github.com/fedify-dev/fedify/tree/main/artwork
 [GitHub Discussions]: https://github.com/fedify-dev/fedify/discussions
 [#Fedify]: https://mastodon.social/tags/fedify
 
@@ -252,7 +254,7 @@ financial contributors:[^2]
 
 ### Backers
 
-Encyclia, Robin Riley, Evan Prodromou, box464, taye, malte, okin, yamanoku, Rafael Goulart, Andy Piper, paperbox, JeongHoon Byun, Sungjoon Moon
+Encyclia, Robin Riley, Evan Prodromou, box464, taye, malte, okin, yamanoku, Rafael Goulart, Andy Piper, paperbox, JeongHoon Byun, Sungjoon Moon, isaacschemm
 
 ### One-time donations
 

@@ -1,6 +1,6 @@
 ---
 project: qart.js
-stars: 3182
+stars: 3181
 description: |-
     Generate artistic QR code. 🎨
 url: https://github.com/kciter/qart.js

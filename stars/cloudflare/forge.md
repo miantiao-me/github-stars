@@ -1,6 +1,6 @@
 ---
 project: forge
-stars: 1229
+stars: 1234
 description: |-
     null
 url: https://github.com/cloudflare/forge

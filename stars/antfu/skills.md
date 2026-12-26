@@ -1,6 +1,6 @@
 ---
 project: skills
-stars: 6156
+stars: 6178
 description: |-
     Anthony Fu's curated collection of agent skills.
 url: https://github.com/antfu/skills

@@ -1,6 +1,6 @@
 ---
 project: opennextjs-cloudflare
-stars: 1929
+stars: 1930
 description: |-
     Open Next.js adapter for Cloudflare
 url: https://github.com/opennextjs/opennextjs-cloudflare

@@ -1,6 +1,6 @@
 ---
 project: open-connector
-stars: 6421
+stars: 6457
 description: |-
     Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.
 url: https://github.com/oomol-lab/open-connector
@@ -277,7 +277,7 @@ See [docs/docker-ghcr.md](docs/docker-ghcr.md) for tags, pulling, and running.
 
 ## Development
 
-Use Node.js 22.23.4+, 24.22.1+, or 26.12.1+ within those release lines. See the
+Use Node.js 22.24.0+, 24.24.0+, or 26.15.1+ within those release lines. See the
 [runtime security baseline](SECURITY.md#runtime-security-baseline) before deploying:
 
 ```bash

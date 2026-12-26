@@ -1,6 +1,6 @@
 ---
 project: takumi
-stars: 3288
+stars: 3305
 description: |-
     Render JSX, HTML, and CSS to images, SVG, PDFs, or a paint tree without a headless browser.
 url: https://github.com/kane50613/takumi
@@ -148,7 +148,7 @@ const image = await render(
 );
 ```
 
-`render()` registers only the font subsets the content uses, and every render in the process shares the fonts it loaded. See [Fonts](https://takumi.kane.tw/docs/fonts#reusing-fonts-across-renders).
+`render()` registers only the font subsets the content uses, and every render in the process shares the fonts it loaded. See [Fonts](https://takumi.kane.tw/docs/font-loading#reusing-fonts-across-renders).
 
 </details>
 
@@ -272,7 +272,7 @@ More examples live in [`example/`](./example) for [invoices](./example/generate-
 - [Luma](https://lu.ma) renders event share images
 - [shiki-image](https://github.com/pi0/shiki-image) turns syntax-highlighted code into images
 
-See more in the [showcase](https://takumi.kane.tw/showcase). Using Takumi in your project? [Tell us about it](https://github.com/kane50613/takumi/issues/3074). Takumi is part of the [Vercel OSS Program](https://vercel.com/oss).
+See more in the [showcase](https://takumi.kane.tw/showcase). Takumi is part of the [Vercel OSS Program](https://vercel.com/oss).
 
 ## Contributing
 

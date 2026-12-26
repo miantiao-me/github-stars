@@ -1,6 +1,6 @@
 ---
 project: tui.editor
-stars: 17971
+stars: 17968
 description: |-
     🍞📝 Markdown WYSIWYG Editor. GFM Standard + Chart & UML Extensible.
 url: https://github.com/nhn/tui.editor

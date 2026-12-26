@@ -1,6 +1,6 @@
 ---
 project: vim.js
-stars: 4438
+stars: 4437
 description: |-
     JavaScript port of Vim
 url: https://github.com/coolwanglu/vim.js

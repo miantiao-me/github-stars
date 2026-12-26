@@ -1,6 +1,6 @@
 ---
 project: openwrt
-stars: 3658
+stars: 3659
 description: |-
     Lienol's Modified OpenWrt source
 url: https://github.com/Lienol/openwrt

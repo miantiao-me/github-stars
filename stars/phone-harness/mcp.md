@@ -1,6 +1,6 @@
 ---
 project: mcp
-stars: 874
+stars: 879
 description: |-
     Connect AI agents to real iPhones and Androids
 url: https://github.com/phone-harness/mcp

@@ -188,7 +188,9 @@ Resolution takes its network from the caller — `fetch` is externalized, never 
 
 ```js
 // input: tweet text, an x.com status URL, or post JSON.
-const resolved = await xeet.resolve(input, { media: true, width: 390, dpr: 2 }, {
+// Pass `apiKey` (an official X API v2 bearer token) whenever resolving an x.com status URL,
+// trailing quote link, or /status/<id>/video|photo/<N> attachment.
+const resolved = await xeet.resolve(input, { apiKey: process.env.X_API_KEY, media: true, width: 390, dpr: 2 }, {
   fetch: (request) => fetch(request.url, { redirect: "manual", headers: request.headers }),
   lookup: (host) => dns.resolve(host),         // optional: enables the DNS-hop SSRF guard
   cacheGet: async (key) => store.get(key),     // optional: { value, storedAt } | null
@@ -238,7 +240,7 @@ npm i -g @xeet/cli               # or: cargo install --git https://github.com/ra
 xeet render post.json --surface web-detail --width 390 --theme dark --dpr 3 -o post.png   # writes PNG (-o - for stdout)
 xeet explain post.json --compact | jq .size                                               # prints Report JSON to stdout
 xeet sheet post.json --widths 320,390,600 --themes light,dark -o sheet.png                # writes contact-sheet PNG
-xeet resolve https://x.com/NASA/status/2119833829389041896 --media | xeet render - -o nasa.png # Resolved JSON → PNG
+xeet resolve https://x.com/NASA/status/2119833829389041896 --api-key "$X_API_KEY" --media | xeet render - -o nasa.png # Resolved JSON → PNG (or set X_API_KEY / X_BEARER_TOKEN)
 xeet-render serve --stdio        # JSONL server: { id, op: "render" | "explain" | "info", ... }
 ```
 

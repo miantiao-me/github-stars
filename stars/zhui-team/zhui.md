@@ -1,6 +1,6 @@
 ---
 project: zhui
-stars: 1445
+stars: 1444
 description: |-
     🚀 A Chinese style component library powered by React 
 url: https://github.com/zhui-team/zhui

@@ -1,6 +1,6 @@
 ---
 project: number-flow
-stars: 7903
+stars: 8097
 description: |-
     An animated number component for React, Vue, Svelte, and TS/JS.
 url: https://github.com/barvian/number-flow

@@ -1,6 +1,6 @@
 ---
 project: web-llm
-stars: 19495
+stars: 19512
 description: |-
     High-performance In-browser LLM Inference Engine 
 url: https://github.com/mlc-ai/web-llm

@@ -1,6 +1,6 @@
 ---
 project: marktext
-stars: 65110
+stars: 65326
 description: |-
     📝A simple and elegant markdown editor, available for Linux, macOS and Windows.
 url: https://github.com/marktext/marktext

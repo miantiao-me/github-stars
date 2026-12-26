@@ -1,6 +1,6 @@
 ---
 project: multithreading
-stars: 1621
+stars: 1620
 description: |-
     The missing standard library for multithreading in JavaScript (Works in the browser, Node.js, Deno, Bun)
 url: https://github.com/W4G1/multithreading

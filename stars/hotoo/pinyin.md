@@ -1,6 +1,6 @@
 ---
 project: pinyin
-stars: 7838
+stars: 7837
 description: |-
     :cn: 汉字拼音 ➜ hàn zì pīn yīn
 url: https://github.com/hotoo/pinyin

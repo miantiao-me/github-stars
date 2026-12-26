@@ -1,6 +1,6 @@
 ---
 project: cult-ui
-stars: 8090
+stars: 8248
 description: |-
     Animated components for design engineers. 150+ free shadcn/ui components, built with Tailwind CSS and Motion. MIT licensed.
 url: https://github.com/nolly-studio/cult-ui

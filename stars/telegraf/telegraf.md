@@ -1,6 +1,6 @@
 ---
 project: telegraf
-stars: 9219
+stars: 9222
 description: |-
     Modern Telegram Bot Framework for Node.js
 url: https://github.com/telegraf/telegraf

@@ -1,6 +1,6 @@
 ---
 project: markdoc
-stars: 8544
+stars: 8551
 description: |-
     A powerful, flexible, Markdown-based authoring framework.
 url: https://github.com/markdoc/markdoc

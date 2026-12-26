@@ -1,6 +1,6 @@
 ---
 project: nano-staged
-stars: 689
+stars: 691
 description: |-
     Tiny tool to run commands for modified, staged, and committed files in a GIT repository.
 url: https://github.com/usmanyunusov/nano-staged

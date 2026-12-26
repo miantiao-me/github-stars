@@ -1,6 +1,6 @@
 ---
 project: mr-boxington
-stars: 1051
+stars: 1127
 description: |-
     A build cache for Rust. mbx reuses Cargo's compiler outputs across worktrees and CI, makes CI builds incremental, and keeps target directories within a disk budget.
 url: https://github.com/jdx/mr-boxington

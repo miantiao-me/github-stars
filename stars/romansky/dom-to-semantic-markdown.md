@@ -1,6 +1,6 @@
 ---
 project: dom-to-semantic-markdown
-stars: 1004
+stars: 1006
 description: |-
     DOM to Semantic-Markdown for use with LLMs
 url: https://github.com/romansky/dom-to-semantic-markdown

@@ -1,6 +1,6 @@
 ---
 project: ui-skills
-stars: 12447
+stars: 12720
 description: |-
     Skills for Design Engineers
 url: https://github.com/ibelick/ui-skills
@@ -42,6 +42,21 @@ Tools: `list_skills`, `get_skill`
 Distilled UI lessons from the best design engineering skills.
 
 [ui-skills.com/playbook](https://www.ui-skills.com/playbook)
+
+## Sponsors
+
+<table>
+  <tr>
+    <td align="center" width="104">
+      <a href="https://www.context.dev/taste?utm_source=ui-skills">
+        <img src="public/sponsors/context-dev-logomark.svg" alt="Context.dev" width="52" height="36" />
+      </a>
+    </td>
+    <td><a href="https://www.context.dev/taste?utm_source=ui-skills"><strong>Context.dev</strong></a> · Give your coding agent taste. Get screenshots, logos, fonts, colors and component CSS from any site.</td>
+  </tr>
+</table>
+
+<p><sub>Want to sponsor UI Skills? See <a href="https://www.ui-skills.com/sponsor">ui-skills.com/sponsor</a>.</sub></p>
 
 ## License
 

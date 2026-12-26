@@ -1,6 +1,6 @@
 ---
 project: webtorrent
-stars: 31498
+stars: 31505
 description: |-
     ⚡️ Streaming torrent client for the web
 url: https://github.com/webtorrent/webtorrent

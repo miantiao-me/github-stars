@@ -1,6 +1,6 @@
 ---
 project: open-appleremote
-stars: 262
+stars: 266
 description: |-
     Use the first-gen Apple Siri Remote (A1513/A1962) on Linux: unlock it, decode touch and buttons, tvOS-style gestures, a virtual keyboard. Pure-stdlib Python.
 url: https://github.com/a-funk/open-appleremote

@@ -1,6 +1,6 @@
 ---
 project: material
-stars: 16366
+stars: 16362
 description: |-
     Material design for AngularJS
 url: https://github.com/angular/material

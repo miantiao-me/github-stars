@@ -1,6 +1,6 @@
 ---
 project: browserslist
-stars: 13595
+stars: 13597
 description: |-
     🦔 Share target browsers between different front-end tools, like Autoprefixer, Stylelint and babel-preset-env
 url: https://github.com/browserslist/browserslist
@@ -761,6 +761,15 @@ Return browsers market coverage.
 ```js
 const browsers = browserslist('> 1% in US')
 browserslist.coverage(browsers, 'US') //=> 83.1
+```
+
+### `browserslist.resolve()`
+
+Returns selected browsers together with the config file used to load queries:
+
+```js
+browserslist.resolve(undefined, { path: './src/main.css' })
+//=> { browsers: ['ie 11'], configFile: '/project/.browserslistrc' }
 ```
 
 ### `browserslist.loadConfig()`

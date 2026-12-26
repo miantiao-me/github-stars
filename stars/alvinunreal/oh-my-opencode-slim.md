@@ -1,6 +1,6 @@
 ---
 project: oh-my-opencode-slim
-stars: 10610
+stars: 10657
 description: |-
     Lean, fine tuned Opencode multi agent suite · Mix any models · Auto delegate tasks
 url: https://github.com/alvinunreal/oh-my-opencode-slim
@@ -23,7 +23,16 @@ url: https://github.com/alvinunreal/oh-my-opencode-slim
   </p>
 
   <p>
-    <b>English</b> | <a href="README.zh-CN.md">简体中文</a> | <a href="README.zh-TW.md">繁體中文</a> | <a href="README.ja-JP.md">日本語</a> | <a href="README.ko-KR.md">한국어</a> | <a href="README.fa-IR.md">فارسی</a>
+    <a href="https://trustopensourcealternative.com/tool/oh-my-opencode-slim">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://trustopensourcealternative.com/badge/oh-my-opencode-slim-inline-dark.svg">
+        <img src="https://trustopensourcealternative.com/badge/oh-my-opencode-slim-inline.svg" alt="oh-my-opencode-slim - Trust Verified 5/6 True FOSS MIT" width="253" height="30">
+      </picture>
+    </a>
+  </p>
+
+  <p>
+    <b>English</b> | <a href="README.zh-CN.md">简体中文</a> | <a href="README.zh-TW.md">繁體中文</a> | <a href="README.ja-JP.md">日本語</a> | <a href="README.ko-KR.md">한국어</a> | <a href="README.fa-IR.md">فارسی</a> | <a href="README.ar-EG.md">العربية</a> | <a href="README.tr-TR.md">Türkçe</a>
   </p>
 
   <p><sub>✦ ✦ ✦</sub></p>
@@ -125,11 +134,9 @@ The six agents as gold tarot artwork, on clothing, desk gear and prints.
 
 Copy and paste this prompt to your LLM agent (Claude Code, AmpCode, Cursor, etc.):
 
-
 ```
 Install and configure oh-my-opencode-slim: https://raw.githubusercontent.com/alvinunreal/oh-my-opencode-slim/refs/heads/master/README.md
 ```
-
 
 ### Manual Installation
 
@@ -170,7 +177,7 @@ bun run build
 
 ### Getting Started
 
-Slim requires OpenCode **2.4.3 or newer**. OpenCode delivers subagent completions to the parent. Slim removed its five-minute idle TODO reminder. See the [upgrade guide](docs/installation.md#upgrading) for the host update and configuration changes.
+Slim requires **OpenCode 2.6.0 or newer**. See the [upgrade guide](docs/installation.md#upgrading).
 
 The installer generates both OpenAI and OpenCode Go presets, with OpenAI active by default.
 
@@ -187,12 +194,15 @@ Then:
    ```bash
    opencode auth login
    ```
+
 2. **Refresh and list the models OpenCode can see**:
 
    ```bash
    opencode models
    ```
+
    On OpenCode v2, use `opencode models` instead.
+
 3. **Open your plugin config** at `~/.config/opencode/oh-my-opencode-slim.json`
 
 4. **Update the models you want for each agent**
@@ -211,13 +221,13 @@ The default generated configuration includes both `openai` and `opencode-go` pre
   "preset": "openai",
   "presets": {
     "openai": {
-      "orchestrator": { "model": "openai/gpt-6.1-sol", "variant": "medium", "skills": ["*"] },
-      "oracle": { "model": "openai/gpt-6.1-sol", "variant": "high", "skills": ["simplify"] },
-      "explorer": { "model": "openai/gpt-6-luna", "variant": "low", "skills": [] },
-      "designer": { "model": "openai/gpt-6-luna", "variant": "medium", "skills": [] },
-      "fixer": { "model": "openai/gpt-6.1-sol", "variant": "low", "skills": [] }
-    }
-  }
+      "orchestrator": { "model": "openai/gpt-6.1-sol", "variant": "medium" },
+      "oracle": { "model": "openai/gpt-6.1-sol", "variant": "high" },
+      "explorer": { "model": "openai/gpt-6-luna", "variant": "low" },
+      "designer": { "model": "openai/gpt-6-luna", "variant": "medium" },
+      "fixer": { "model": "openai/gpt-6.1-sol", "variant": "low" },
+    },
+  },
 }
 ```
 
@@ -225,22 +235,23 @@ Presets can inherit from one base preset with `extends`: a `design` preset can
 extend `base` and override only its designer model. On v2, `/preset` lets you
 apply subagent inference settings to **Current session** or change the
 **Global default**.
-`/preset <name>` applies the preset to the session you are
-in — no restart — while manual configuration edits change the default for
-future sessions and refresh default-bound roots on their next admission.
-Explicitly applied sessions keep their saved configuration until you reapply
-the preset to that session.
+Unless you choose a preset first, Slim saves the effective default before
+the session's first prompt. Changing the default or editing a preset leaves
+that snapshot intact. Run `/preset <name>` in the current session to switch
+presets or pick up edits to the same preset without restarting.
 After reapplying, explicitly continuing a bound child with the same agent
 adopts the parent's updated inference settings while retaining its ID and
 history. This is best-effort: a failed continuation can leave the native
 model changed without saving the new team snapshot. Main-session models,
 prompts, tools, skills and MCPs are not switched by the session action.
-The sidebar shows the current session's saved team models and variants;
+The sidebar shows the current session's saved team models and variants.
+A `! live` line flags active subagents using a different provider or model.
 `/preset` marks its bound preset separately from the global default. In Web
 and Desktop, bare `/preset` displays the session binding and configured defaults.
 V2 defaults to `backgroundJobs.mode: "native"`: OpenCode owns the child Job
-lifecycle, and Slim keeps exact-ID status, cancellation, permission reply, and
-child progress reporting. V2 applies the old `"managed"` mode as `"native"`
+lifecycle. Slim adds [child lookup by title](docs/tools.md#background-task-control),
+exact-ID status, cancellation, permission replies and child progress reports.
+V2 applies the old `"managed"` mode as `"native"`
 with a warning.
 With `backgroundJobs.mode: "off"`, V2 delegation stays fully native: session
 bindings and all OMOS task tools are disabled by default, while the configured
@@ -257,9 +268,8 @@ example and precedence rules.
 Project settings in `.opencode/oh-my-opencode-slim.json[c]` are inherited from
 ancestor directories up to the filesystem root. `OPENCODE_DISABLE_PROJECT_CONFIG`
 disables the project walk.
-Closer settings override matching fields. Prompt files and the optional
-`skills_include_local` grants also search ancestor `.opencode` directories,
-following OpenCode's directory discovery. See
+Closer settings override matching fields. Prompt files also search ancestor
+`.opencode` directories, following OpenCode's directory discovery. See
 [Configuration](docs/configuration.md#config-files) for precedence and trust boundaries.
 
 To use Council and Observer without Slim's primary agent or optional runtime
@@ -309,7 +319,7 @@ If any agent fails to respond, check your provider authentication and config fil
 ## 🏛️ Meet the Pantheon
 
 > [!TIP]
-> **The Pantheon has a saga.** *The Chronicle of the Pantheon* tells where
+> **The Pantheon has a saga.** _The Chronicle of the Pantheon_ tells where
 > these agents came from, starting in the emptiness before the world.
 > Read it at [ohmyopencodeslim.com/lore](https://ohmyopencodeslim.com/lore).
 
@@ -660,8 +670,11 @@ activation, and update flow.
 > [!NOTE]
 > **Why a separate agent?** If your Orchestrator model is not multimodal, enable Observer to handle images, screenshots, and other visual files. Observer is disabled by default and gives the Orchestrator a dedicated multimodal reader without forcing you to change your main reasoning model. Set `disabled_agents: []` and an `observer` model in your configuration. The bundled `opencode-go` install preset does this automatically because its GLM Orchestrator is not multimodal. Omitting `image_routing` preserves existing conditional Observer behavior. `"auto"` is capability-aware: models that accept image input keep attachments inline for native vision; non-vision chains get attachments saved under `.opencode/images/<session>/` with a delegation nudge by path. `"direct"` always keeps image parts inline. Saved workspace images are not automatically deleted. Remove the whole `.opencode/images/` directory or a single session subdirectory manually when no longer needed (references in old conversations then stop resolving); images from session-less messages are saved at the top level.
 
+> [!NOTE]
+> **`disabled_agents` only skips Slim registration.** It does not delete a host agent with the same ID (default: `observer`). To recreate a disabled agent as a primary, define the exact registered ID in a host `agent/<id>.md` and add `agents.<id>.permissions` in `opencode.json[c]`. Markdown frontmatter is applied after JSON in the same directory, and the last native definition wins; put `disabled: true` in the last definition to suppress it. Run `/reload` and verify with `/api/agent`.
+
 > [!TIP]
-> **Subagents reading images.** Advisory subagents (explorer, oracle, designer, councillors) read visual files directly when they can and can delegate to `@observer` when they need help. OpenCode v2.6.0+ allows two levels of subagents by default, so this needs no override. OpenCode v2.4.3–2.5.x needs `"experimental": { "subagent_depth": 2 }` in opencode config for the extra hop. OMOS still scopes these agents to Observer-only delegation when Observer is enabled. Fixer and observer stay non-spawning by design; the council synthesizer can inspect repository evidence with read-only tools but cannot write, run shell commands, or delegate.
+> **Subagents reading images.** Advisory subagents (explorer, oracle, designer, councillors) can read images directly or delegate only to `@observer` when enabled. OpenCode 2.6.0+ defaults to two levels of subagents; no depth override is needed. Fixer, Observer and the Council synthesizer cannot spawn subagents.
 
 <table>
   <tr>
@@ -699,6 +712,7 @@ activation, and update flow.
       <b>Model Guidance:</b> Choose a vision-capable model if you want the agent to read screenshots, images, PDFs, and other visual files.
     </td>
   </tr>
+
 </table>
 
 ---
@@ -730,9 +744,12 @@ bundled version.
 | <img src="img/skills/oh-my-opencode-slim.webp" width="120" alt="oh-my-opencode-slim artifact"><br>[`oh-my-opencode-slim`](src/skills/oh-my-opencode-slim/SKILL.md) | Configures and safely improves the plugin setup itself | `orchestrator` | ask to tune your setup |
 
 Skill assignments are permission grants — an agent can only activate skills it
-has been given. Configure them per agent with the `skills` array in
-`~/.config/opencode/oh-my-opencode-slim.json`: an explicit list, `"*"` for
-everything, or `"!skill-name"` to deny one.
+has been given. Configure them per agent in `oh-my-opencode-slim.json[c]` with
+`skills`, `skills_add`, `skills_remove`, and `skills_include_local` (or with
+native `agents.<id>.permissions` `skill` rules in `opencode.json[c]`), and deny
+a Skill globally with an OpenCode `skill.use` policy. Native rules run after
+Slim registration defaults, so prefer per-agent restrictions when you also set a
+global `*` allow.
 
 See **[Skills](docs/skills.md)** for full documentation, or browse the
 illustrated overview at
@@ -804,12 +821,12 @@ Use this section as a map: start with installation, then jump to features, confi
 | **[Runtime Efficiency](docs/runtime-efficiency.md)** | Shared configuration reads, request-local facts, optional implementation loading and verification |
 | **[Configuration](docs/configuration.md)** | Config file locations, JSONC support, prompt overrides, and full option reference |
 | **[Marketplace](docs/marketplace.md)** | Install, inspect, activate, and update marketplace agent packages |
-| **[Project Customization](docs/configuration.md)** | Repository-specific custom agents, prompt overrides, per-agent skills, and precedence |
+| **[Project Customization](docs/configuration.md)** | Repository-specific custom agents, prompt overrides, per-agent permissions, and precedence |
 | **[Background Orchestration](docs/background-orchestration.md)** | Scheduler-first orchestrator model built around native background subagents |
 | **[Maintainer Guide](docs/maintainers.md)** | Issue triage rules, label meanings, support routing, and repo maintenance workflow |
 | **[Developer Evals](docs/evals.md)** | Source-checkout routing/reliability harness, offline scoring, and advisory model judging |
 | **[Skills](docs/skills.md)** | Bundled skills such as `simplify`, `codemap`, `clonedeps`, `deepwork`, `verification-planning`, `step-back`, `deanchor`, `ai-estimates`, `reflect`, `worktrees`, and `oh-my-opencode-slim` |
-| **[MCPs](docs/mcps.md)** | `context7`, `gh_grep`, and how MCP permissions work per agent |
+| **[MCPs](docs/mcps.md)** | `context7`, `gh_grep`, and how to control MCP access with per-agent `mcps` selectors, native permissions, and policies |
 | **[Tools](docs/tools.md)** | What Slim adds: background task control, `ast_grep` search, and the enhanced `webfetch` |
 
 ---
@@ -821,7 +838,7 @@ Use this section as a map: start with installation, then jump to features, confi
   <p><sub>Every merged contribution leaves a mark on the realm.</sub></p>
 
   <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-156-orange.svg?style=flat-square)](#contributors-)
+[![All Contributors](https://img.shields.io/badge/all_contributors-167-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 </div>
 
@@ -1039,6 +1056,21 @@ Use this section as a map: start with installation, then jump to features, confi
       <td align="center" valign="top" width="16.66%"><a href="https://github.com/vitornp"><img src="https://avatars.githubusercontent.com/u/1016814?v=4?s=100" width="100px;" alt="Vitor de Moraes"/><br /><sub><b>Vitor de Moraes</b></sub></a><br /><a href="https://github.com/alvinunreal/oh-my-opencode-slim/commits?author=vitornp" title="Code">💻</a></td>
       <td align="center" valign="top" width="16.66%"><a href="https://github.com/brixtonpham"><img src="https://avatars.githubusercontent.com/u/117471232?v=4?s=100" width="100px;" alt="Brixton Pham"/><br /><sub><b>Brixton Pham</b></sub></a><br /><a href="https://github.com/alvinunreal/oh-my-opencode-slim/commits?author=brixtonpham" title="Code">💻</a></td>
       <td align="center" valign="top" width="16.66%"><a href="https://github.com/LucasCarballo"><img src="https://avatars.githubusercontent.com/u/51387518?v=4?s=100" width="100px;" alt="Lucas Carballo"/><br /><sub><b>Lucas Carballo</b></sub></a><br /><a href="https://github.com/alvinunreal/oh-my-opencode-slim/commits?author=LucasCarballo" title="Code">💻</a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="top" width="16.66%"><a href="https://github.com/Bel105"><img src="https://avatars.githubusercontent.com/u/280348187?v=4?s=100" width="100px;" alt="Bel105"/><br /><sub><b>Bel105</b></sub></a><br /><a href="https://github.com/alvinunreal/oh-my-opencode-slim/commits?author=Bel105" title="Code">💻</a></td>
+      <td align="center" valign="top" width="16.66%"><a href="https://aghaz.pk/"><img src="https://avatars.githubusercontent.com/u/56648169?v=4?s=100" width="100px;" alt="Arsalan Khan"/><br /><sub><b>Arsalan Khan</b></sub></a><br /><a href="https://github.com/alvinunreal/oh-my-opencode-slim/commits?author=arsalankhan786777" title="Code">💻</a></td>
+      <td align="center" valign="top" width="16.66%"><a href="https://github.com/ehsan310"><img src="https://avatars.githubusercontent.com/u/9997552?v=4?s=100" width="100px;" alt="Ehsan Golpayegani"/><br /><sub><b>Ehsan Golpayegani</b></sub></a><br /><a href="https://github.com/alvinunreal/oh-my-opencode-slim/commits?author=ehsan310" title="Code">💻</a></td>
+      <td align="center" valign="top" width="16.66%"><a href="https://github.com/sarankumar1325"><img src="https://avatars.githubusercontent.com/u/120080287?v=4?s=100" width="100px;" alt="sarankumar"/><br /><sub><b>sarankumar</b></sub></a><br /><a href="https://github.com/alvinunreal/oh-my-opencode-slim/commits?author=sarankumar1325" title="Code">💻</a></td>
+      <td align="center" valign="top" width="16.66%"><a href="https://harnos.app/"><img src="https://avatars.githubusercontent.com/u/81862107?v=4?s=100" width="100px;" alt="Vadim Didenko"/><br /><sub><b>Vadim Didenko</b></sub></a><br /><a href="https://github.com/alvinunreal/oh-my-opencode-slim/commits?author=mccalpink" title="Code">💻</a></td>
+      <td align="center" valign="top" width="16.66%"><a href="https://pinsay.dev/"><img src="https://avatars.githubusercontent.com/u/23304602?v=4?s=100" width="100px;" alt="Moamen Abdulraouf"/><br /><sub><b>Moamen Abdulraouf</b></sub></a><br /><a href="https://github.com/alvinunreal/oh-my-opencode-slim/commits?author=moamen-ui" title="Code">💻</a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="top" width="16.66%"><a href="https://github.com/lumpenop"><img src="https://avatars.githubusercontent.com/u/68418005?v=4?s=100" width="100px;" alt="LUMPEN"/><br /><sub><b>LUMPEN</b></sub></a><br /><a href="https://github.com/alvinunreal/oh-my-opencode-slim/commits?author=lumpenop" title="Code">💻</a></td>
+      <td align="center" valign="top" width="16.66%"><a href="https://github.com/tannn86"><img src="https://avatars.githubusercontent.com/u/164230068?v=4?s=100" width="100px;" alt="Nguyen Ngoc Tan"/><br /><sub><b>Nguyen Ngoc Tan</b></sub></a><br /><a href="https://github.com/alvinunreal/oh-my-opencode-slim/commits?author=tannn86" title="Code">💻</a></td>
+      <td align="center" valign="top" width="16.66%"><a href="https://github.com/tumbledseea"><img src="https://avatars.githubusercontent.com/u/121598879?v=4?s=100" width="100px;" alt="Zhang Jing Bin"/><br /><sub><b>Zhang Jing Bin</b></sub></a><br /><a href="https://github.com/alvinunreal/oh-my-opencode-slim/commits?author=tumbledseea" title="Code">💻</a></td>
+      <td align="center" valign="top" width="16.66%"><a href="https://github.com/alper-dev"><img src="https://avatars.githubusercontent.com/u/137002618?v=4?s=100" width="100px;" alt="Alper"/><br /><sub><b>Alper</b></sub></a><br /><a href="https://github.com/alvinunreal/oh-my-opencode-slim/commits?author=alper-dev" title="Code">💻</a></td>
+      <td align="center" valign="top" width="16.66%"><a href="https://github.com/fuchami"><img src="https://avatars.githubusercontent.com/u/27998202?v=4?s=100" width="100px;" alt="fuchami"/><br /><sub><b>fuchami</b></sub></a><br /><a href="https://github.com/alvinunreal/oh-my-opencode-slim/commits?author=fuchami" title="Code">💻</a></td>
     </tr>
   </tbody>
 </table>

@@ -1,6 +1,6 @@
 ---
 project: litlyx
-stars: 1743
+stars: 1745
 description: |-
     Powerful Analytics Solution. Setup in 30 seconds. Display all your data on a Simple, AI-powered dashboard. Fully self-hostable and GDPR compliant. Alternative to Google Analytics, MixPanel, Plausible, Umami & Matomo.
 url: https://github.com/Litlyx/litlyx

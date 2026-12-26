@@ -1,6 +1,6 @@
 ---
 project: crawl4ai
-stars: 89191
+stars: 89462
 description: |-
     Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.
 url: https://github.com/unclecode/crawl4ai
@@ -123,7 +123,7 @@ claude mcp add --transport http crawl4ai https://api.crawl4ai.com/mcp \
 
 ## Run Crawl4AI yourself
 
-**Latest: [v0.9.6](https://github.com/unclecode/crawl4ai/releases/tag/v0.9.6) (20 Nov 2026)** · [all releases →](https://github.com/unclecode/crawl4ai/releases)
+**Latest: [v0.9.7](https://github.com/unclecode/crawl4ai/releases/tag/v0.9.7) (24 Dec 2026)** · [all releases →](https://github.com/unclecode/crawl4ai/releases)
 
 
 ```bash

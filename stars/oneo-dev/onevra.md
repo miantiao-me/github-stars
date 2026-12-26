@@ -1,9 +1,9 @@
 ---
 project: onevra
-stars: 356
+stars: 359
 description: |-
-     Native desktop UI components for Go, built on MyGo. Themed controls, window shells, Lucide icons, plus chat, Markdown, code highlighting, charts and a command palette. Also includes a standalone packager for macOS, Windows and Linux.
-url: https://github.com/oneo-me/onevra
+    Native desktop UI components for Go, built on MyGo
+url: https://github.com/oneo-dev/onevra
 ---
 
 <p align="center">

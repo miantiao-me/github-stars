@@ -1,6 +1,6 @@
 ---
 project: solid-glass
-stars: 1859
+stars: 1557
 description: |-
     A design system for AI applications. Material, physical, tactile, technical.
 url: https://github.com/deeplethe/solid-glass

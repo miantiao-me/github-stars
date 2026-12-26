@@ -1,6 +1,6 @@
 ---
 project: lucia
-stars: 10442
+stars: 10443
 description: |-
     Authentication, simple and clean
 url: https://github.com/lucia-auth/lucia

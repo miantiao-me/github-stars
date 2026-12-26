@@ -1,6 +1,6 @@
 ---
 project: react
-stars: 251535
+stars: 251651
 description: |-
     The library for web and native user interfaces.
 url: https://github.com/react/react

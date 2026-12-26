@@ -1,6 +1,6 @@
 ---
 project: lowdb
-stars: 22579
+stars: 22573
 description: |-
     Simple and fast JSON database
 url: https://github.com/typicode/lowdb

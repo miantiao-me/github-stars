@@ -1,6 +1,6 @@
 ---
 project: opennhp
-stars: 13977
+stars: 13979
 description: |-
     Make your infrastructure invisible to attackers. OpenNHP implements the Network-infrastructure Hiding Protocol (NHP): authenticate before connection, cryptographically. IETF draft.
 url: https://github.com/OpenNHP/opennhp
@@ -14,6 +14,7 @@ url: https://github.com/OpenNHP/opennhp
 [![fr](https://img.shields.io/badge/lang-fr-green.svg)](https://github.com/OpenNHP/opennhp/blob/main/README.fr.md)
 [![es](https://img.shields.io/badge/lang-es-green.svg)](https://github.com/OpenNHP/opennhp/blob/main/README.es.md)
 [![id](https://img.shields.io/badge/lang-id-green.svg)](https://github.com/OpenNHP/opennhp/blob/main/README.id.md)
+[![ar](https://img.shields.io/badge/lang-ar-green.svg)](https://github.com/OpenNHP/opennhp/blob/main/README.ar.md)
 
 ![OpenNHP Logo](docs/images/logo11.png)
 

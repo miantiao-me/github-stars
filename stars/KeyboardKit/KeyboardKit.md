@@ -1,6 +1,6 @@
 ---
 project: KeyboardKit
-stars: 1919
+stars: 1922
 description: |-
     Create custom iOS keyboards with Swift & SwiftUI.
 url: https://github.com/KeyboardKit/KeyboardKit

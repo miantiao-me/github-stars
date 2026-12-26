@@ -1,6 +1,6 @@
 ---
 project: reylo
-stars: 2007
+stars: 2116
 description: |-
     Import .sql files into TypeScript with full type inference and zero codegen.
 url: https://github.com/reylosql/reylo
@@ -119,12 +119,12 @@ To make `.sql` imports work at run time too, load Reylo where your code runs. On
 node --env-file=.env --import reylo/register main.ts
 ```
 
-For Bun, Nub, Vite, Next.js, esbuild, Rolldown, Rollup, webpack, Rspack, Cloudflare Workers and Jest, add [the plugin for your setup](https://reylo.dev/docs/typescript#plugins), or copy its complete [example project](https://github.com/reylosql/reylo/tree/main/examples). To see the types as you type, set up [your editor](https://reylo.dev/docs/typescript#editors).
+For Bun, Nub, Vite, Next.js, esbuild, Rolldown, Rollup, webpack, Rspack, Cloudflare Workers and Jest, add [the plugin for your setup](https://reylo.dev/docs/typescript#plugins), or copy its complete [example project](https://github.com/reylosql/reylo/tree/release/examples). To see the types as you type, set up [your editor](https://reylo.dev/docs/typescript#editors).
 
 To give your coding agent Reylo's rules for writing and running queries, install its skill:
 
 ```sh
-npx skills add reylosql/reylo --skill reylo
+npx skills add https://github.com/reylosql/reylo/tree/release --skill reylo
 ```
 
 ## Usage
@@ -154,7 +154,7 @@ It resolves to the rows, shaped by how many the query can return:
 | An `insert`, `update` or `delete` without `returning` | `void` |
 | Anything else | `Row[]` |
 
-An imported query also has `.runSync()`, `.try()`, `.readOnly`, `.bindClient()`, `.sql`, `.raw` and `.source` ([Usage](https://reylo.dev/docs/typescript#usage)). Reylo publishes queries except streams on Node's tracing channel `reylo:query` ([Observability](https://reylo.dev/docs/typescript#observability)).
+An imported query also has `.runSync()`, `.try()`, `.readOnly`, `.bindClient()`, `.sql`, `.raw` and `.source` ([API](https://reylo.dev/docs/typescript/api)). Reylo publishes queries except streams on Node's tracing channel `reylo:query` ([Observability](https://reylo.dev/docs/typescript/observability)).
 
 ## What Reylo infers
 
@@ -165,13 +165,13 @@ To type a query, Reylo has your dev database prepare it, without running it, and
 - **Unions** — an enum, or a column whose check constraint lists its values, is a union of them.
 - **JSON** — JSON the query builds, and a JSON column with a JSON Schema check, keep their shape.
 
-Each has examples in [Inference](https://reylo.dev/docs/inference).
+Each has examples in [Inference](https://reylo.dev/docs/typescript/inference).
 
 ## Supported drivers
 
 Reylo is bring-your-own-driver. Pass `.run()` a client from any of these, or a Drizzle connection or Knex instance over one:
 
-- **Postgres** — `pg`, postgres.js, `Bun.sql`, PGlite, Neon, `pg-promise`, `slonik`, `@vercel/postgres`, Drizzle Postgres
+- **Postgres** — `pg`, postgres.js, `Bun.sql`, [PGlite](https://pglite.dev/), Neon, `pg-promise`, `slonik`, `@vercel/postgres`, Drizzle Postgres
 - **MySQL** — `mysql2`, `mariadb`, PlanetScale, `Bun.sql`
 - **SQLite** — `better-sqlite3`, `node:sqlite`, `bun:sqlite`, `Bun.sql`, libSQL, Turso, SQLite Wasm, sql.js, Cloudflare D1 and Durable Objects, `sqlite3`, `sqlite`
 - **ClickHouse** (preview) — `@clickhouse/client`, `@clickhouse/client-web`

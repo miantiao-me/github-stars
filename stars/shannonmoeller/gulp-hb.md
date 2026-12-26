@@ -1,6 +1,6 @@
 ---
 project: gulp-hb
-stars: 147
+stars: 146
 description: |-
     A sane Gulp plugin to compile Handlebars templates. Useful as a static site generator.
 url: https://github.com/shannonmoeller/gulp-hb

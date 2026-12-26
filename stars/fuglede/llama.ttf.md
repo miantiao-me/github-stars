@@ -1,6 +1,6 @@
 ---
 project: llama.ttf
-stars: 337
+stars: 336
 description: |-
     A font for writing tiny stories
 url: https://github.com/fuglede/llama.ttf

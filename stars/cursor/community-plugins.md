@@ -1,6 +1,6 @@
 ---
 project: community-plugins
-stars: 4032
+stars: 4034
 description: |-
     Plugins from the Cursor community
 url: https://github.com/cursor/community-plugins

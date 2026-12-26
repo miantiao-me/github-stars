@@ -1,6 +1,6 @@
 ---
 project: icono
-stars: 3964
+stars: 3962
 description: |-
     One tag One icon, no font or svg, Pure CSS
 url: https://github.com/saeedalipoor/icono

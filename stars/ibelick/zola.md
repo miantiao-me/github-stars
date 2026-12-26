@@ -1,6 +1,6 @@
 ---
 project: zola
-stars: 1549
+stars: 1546
 description: |-
     Open chat interface for all your models.
 url: https://github.com/ibelick/zola

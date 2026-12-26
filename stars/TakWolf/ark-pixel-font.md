@@ -1,6 +1,6 @@
 ---
 project: ark-pixel-font
-stars: 5098
+stars: 5117
 description: |-
     开源的泛拉丁与泛中日韩像素字体，黑体风格
 url: https://github.com/TakWolf/ark-pixel-font

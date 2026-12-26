@@ -1,6 +1,6 @@
 ---
 project: moejs
-stars: 804
+stars: 842
 description: |-
     A pure-Go JavaScript runtime built for running many small plugin sandboxes fast.
 url: https://github.com/MoeForge/moejs
@@ -96,7 +96,7 @@ at package initialization, before `main`.
 | Setting | Default | Effect |
 |---|---|---|
 | `MOEJS_JIT` | on | `0` disables the JIT; any other value leaves it on. |
-| `MOEJS_JIT_THRESHOLD` | `1000` | Calls before compilation; functions with backward jumps use one sixty-fourth of this threshold. `0` compiles eligible functions on their first call. |
+| `MOEJS_JIT_THRESHOLD` | `1000` | Calls before compilation. Functions with loops usually use one sixty-fourth of this threshold. Large functions with frequent interpreter fallbacks may use the full threshold. `0` compiles eligible functions on their first call. |
 | `MOEJS_JIT_OPT` | on | `0` disables the optimizing tier D, leaving the baseline JIT. |
 | `MOEJS_JIT_STATS` | off | `1` enables diagnostic counters and compilation progress on stderr; `2` also counts exits by site. |
 | `MOEJS_JIT_WBEXIT` | off | `1` uses exits to Go for heap pointer stores during GC marking instead of the buffered write barrier. |
@@ -117,9 +117,10 @@ macOS applications and iOS are unsupported by the JIT.
 Mapped code memory is capped at 256 MiB per process, with no separate
 compiled-function count cap or public setting for the memory cap. Code is
 released when its template tree is collected. Compiled frames support up
-to 256 registers and each function has at most 16 D regions. A runtime
-with a memory limit does not enter D regions. Low thresholds can spend
-more time compiling than they save, especially when scripts run once.
+to 256 registers and each function has at most 16 D regions. With a
+memory limit, tier D can still optimize hot loops. The JIT disables its
+object pool so Go charges each allocation. Low thresholds can spend more
+time compiling than they save, especially when scripts run once.
 
 V8 suite v7, session started on 2026-11-29: single core, 3 rounds, keeping each
 configuration's run with the median total. The default interpreter scored
@@ -403,8 +404,9 @@ usually brings them, and `ParseJSONString` hands the text to the plugin
 without copying it. This is the "reads the caller's string" row of the chart
 above. An HTTP handler can read the body into a `strings.Builder`, growing it
 to `r.ContentLength` first when that is known, and pass `b.String()`, which
-shares the builder's buffer. `ParseJSON` takes a `[]byte` and copies it once,
-and `FromGo` takes Go maps, slices and structs.
+shares the builder's buffer. `ParseJSON` reads a `[]byte` directly and copies
+the string data it keeps, so the caller can reuse the buffer when it returns.
+`FromGo` takes Go maps, slices and structs.
 
 A server calling plugins the way `Plugin` does pays the least per request.
 Taking a runtime from the pool is one channel receive, while a new runtime

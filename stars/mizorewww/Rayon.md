@@ -1,6 +1,6 @@
 ---
 project: Rayon
-stars: 2432
+stars: 2433
 description: |-
     Native macOS SSH terminal, SFTP, and live server monitor built on Ghostty.
 url: https://github.com/mizorewww/Rayon

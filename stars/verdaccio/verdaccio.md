@@ -1,6 +1,6 @@
 ---
 project: verdaccio
-stars: 18055
+stars: 18062
 description: |-
     A lightweight Node.js private proxy registry
 url: https://github.com/verdaccio/verdaccio

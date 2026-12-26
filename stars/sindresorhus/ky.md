@@ -1,6 +1,6 @@
 ---
 project: ky
-stars: 17265
+stars: 17274
 description: |-
     🌳 Tiny & elegant JavaScript HTTP client based on the Fetch API
 url: https://github.com/sindresorhus/ky

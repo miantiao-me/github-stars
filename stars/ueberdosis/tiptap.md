@@ -1,6 +1,6 @@
 ---
 project: tiptap
-stars: 39342
+stars: 39391
 description: |-
     The headless rich text editor framework for web artisans.
 url: https://github.com/ueberdosis/tiptap

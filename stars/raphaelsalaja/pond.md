@@ -1,6 +1,6 @@
 ---
 project: pond
-stars: 610
+stars: 620
 description: |-
     Your personal web archiver.
 url: https://github.com/raphaelsalaja/pond

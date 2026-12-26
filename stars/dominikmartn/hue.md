@@ -1,6 +1,6 @@
 ---
 project: hue
-stars: 992
+stars: 997
 description: |-
     open-source skill that learns any brand and turns it into a complete design system. works on claude code and codex. install once, every UI your assistant builds matches your brand.
 url: https://github.com/dominikmartn/hue

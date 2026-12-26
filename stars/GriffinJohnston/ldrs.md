@@ -1,6 +1,6 @@
 ---
 project: ldrs
-stars: 2242
+stars: 2252
 description: |-
     Modern, minimalist loaders & spinners. Made with CSS, HTML and SVG. https://uiball.com/ldrs
 url: https://github.com/GriffinJohnston/ldrs

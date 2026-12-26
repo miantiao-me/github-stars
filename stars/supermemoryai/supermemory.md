@@ -1,6 +1,6 @@
 ---
 project: supermemory
-stars: 32255
+stars: 32321
 description: |-
     Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.
 url: https://github.com/supermemoryai/supermemory

@@ -1,6 +1,6 @@
 ---
 project: zimg
-stars: 2681
+stars: 2680
 description: |-
     A lightweight and high performance image storage and processing system.
 url: https://github.com/buaazp/zimg

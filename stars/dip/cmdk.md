@@ -1,6 +1,6 @@
 ---
 project: cmdk
-stars: 13371
+stars: 13530
 description: |-
     Fast, unstyled command menu React component.
 url: https://github.com/dip/cmdk

@@ -1,6 +1,6 @@
 ---
 project: trailbase
-stars: 5821
+stars: 5835
 description: |-
     An open, sub-millisecond, single-executable Firebase alternative with type-safe APIs, built-in WebAssembly runtime, realtime subscriptions, auth, MCP and admin UI built on Rust, SQLite (PG) & Wasmtime.
 url: https://github.com/trailbaseio/trailbase

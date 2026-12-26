@@ -1,6 +1,6 @@
 ---
 project: agents
-stars: 6290
+stars: 6335
 description: |-
     Build and deploy AI Agents on Cloudflare 
 url: https://github.com/cloudflare/agents
@@ -91,19 +91,33 @@ function Counter() {
 
 State changes sync to all connected clients automatically. Call methods like they're local functions.
 
-The agent is a Durable Object, so it needs a binding and a SQLite migration in `wrangler.jsonc`:
+The agent is a Durable Object, so it needs a SQLite-backed export and a binding in `cloudflare.config.ts`:
 
-```jsonc
-{
-  "name": "counter",
-  "main": "server.ts",
-  "compatibility_date": "2026-06-11",
-  "compatibility_flags": ["nodejs_compat"],
-  "durable_objects": {
-    "bindings": [{ "name": "CounterAgent", "class_name": "CounterAgent" }]
-  },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["CounterAgent"] }]
-}
+```ts
+import { bindings, defineConfig, defineWorker, exports } from "cf/config";
+import * as entrypoint from "./server.ts" with { type: "cf-worker" };
+
+const worker = defineWorker({
+  name: "counter",
+  entrypoint,
+  compatibilityDate: "2026-06-11",
+  compatibilityFlags: ["nodejs_compat"],
+  exports: {
+    CounterAgent: exports.durableObject({ storage: "sqlite" })
+  }
+});
+
+export default defineConfig({
+  worker: {
+    ...worker,
+    env: {
+      CounterAgent: bindings.durableObject({
+        worker,
+        exportName: "CounterAgent"
+      })
+    }
+  }
+});
 ```
 
 ## Features
@@ -151,14 +165,14 @@ The [`examples/`](examples) directory has 30+ self-contained demos. A non-exhaus
 
 - **Showcase** — [`playground/`](examples/playground) is the kitchen-sink app: state, callable methods, scheduling, chat, tools, MCP, workflows, email, voice — all in one UI
 - **Chat & assistants** — [`agents-as-tools/`](examples/agents-as-tools), [`computer-skills/`](examples/computer-skills), [`r2-skills/`](examples/r2-skills), [`workspace-chat/`](examples/workspace-chat), [`resumable-stream-chat/`](examples/resumable-stream-chat), [`structured-input/`](examples/structured-input), [`dynamic-tools/`](examples/dynamic-tools), [`multi-ai-chat/`](examples/multi-ai-chat), [`context-overflow-recovery/`](examples/context-overflow-recovery)
-- **MCP** — [`mcp/`](examples/mcp), [`mcp-client/`](examples/mcp-client), [`mcp-server/`](examples/mcp-server), [`mcp-worker/`](examples/mcp-worker), [`mcp-worker-authenticated/`](examples/mcp-worker-authenticated), [`mcp-elicitation-mrtr/`](examples/mcp-elicitation-mrtr), [`mcp-elicitation/`](examples/mcp-elicitation), [`mcp-rpc-transport/`](examples/mcp-rpc-transport), [`webmcp/`](examples/webmcp), [`webmcp-react/`](examples/webmcp-react)
+- **MCP** — [`mcp/`](examples/mcp), [`mcp-client/`](examples/mcp-client), [`mcp-server/`](examples/mcp-server), [`mcp-worker/`](examples/mcp-worker), [`mcp-worker-authenticated/`](examples/mcp-worker-authenticated), [`mcp-elicitation-mrtr/`](examples/mcp-elicitation-mrtr), [`mcp-elicitation/`](examples/mcp-elicitation), [`webmcp/`](examples/webmcp), [`webmcp-react/`](examples/webmcp-react)
 - **Code Mode & sandboxes** — [`codemode/`](examples/codemode), [`codemode-mcp/`](examples/codemode-mcp), [`codemode-mcp-openapi/`](examples/codemode-mcp-openapi), [`dynamic-workers/`](examples/dynamic-workers), [`dynamic-workers-playground/`](examples/dynamic-workers-playground), [`worker-bundler-playground/`](examples/worker-bundler-playground)
 - **Voice** — [`voice-agent/`](examples/voice-agent) is the unified voice pipeline example with Workers AI, AssemblyAI, Telnyx, and ElevenLabs STT; [`voice-input/`](examples/voice-input) covers dictation; [`telnyx-voice-agent/`](examples/telnyx-voice-agent) covers phone transport; [`elevenlabs-starter/`](examples/elevenlabs-starter) covers broader ElevenLabs media APIs
 - **Workflows & approvals** — [`workflows/`](examples/workflows), [`a2a/`](examples/a2a)
 - **Auth, payments, comms** — [`auth-agent/`](examples/auth-agent), [`cross-domain/`](examples/cross-domain), [`x402/`](examples/x402), [`x402-mcp/`](examples/x402-mcp), [`email-agent/`](examples/email-agent), [`github-webhook/`](examples/github-webhook), [`push-notifications/`](examples/push-notifications)
 - **Game & misc** — [`tictactoe/`](examples/tictactoe), [`ai-chat/`](examples/ai-chat)
 
-Examples using the [OpenAI Agents SDK](https://openai.github.io/openai-agents-js/) live in [`openai-sdk/`](openai-sdk).
+Two more examples live in [`openai-sdk/`](openai-sdk): [`chess-app/`](openai-sdk/chess-app), a multiplayer chess app for ChatGPT, and [`call-my-agent/`](openai-sdk/call-my-agent), a phone agent built with the [OpenAI Agents SDK](https://openai.github.io/openai-agents-js/).
 
 Run any example locally:
 
@@ -171,9 +185,7 @@ npm start
 
 - [Full docs](https://developers.cloudflare.com/agents/) on developers.cloudflare.com
 - [`docs/`](docs) directory in this repo (synced upstream)
-- [Anthropic Patterns guide](guides/anthropic-patterns) — sequential, routing, parallel, orchestrator, evaluator
 - [Human-in-the-Loop guide](guides/human-in-the-loop) — approval workflows with pause/resume
-- [`design/`](design) — architecture and design decision records (chat API, sub-agents, agent tools, workspace, voice, browser tools, retries, and more)
 
 ## Repository Structure
 
@@ -187,11 +199,10 @@ npm start
 | [`packages/worker-bundler/`](packages/worker-bundler) | Runtime Workers bundler                                  |
 | [`packages/hono-agents/`](packages/hono-agents)       | Hono integration                                         |
 | [`examples/`](examples)                               | Self-contained demo apps                                 |
-| [`openai-sdk/`](openai-sdk)                           | Examples using the OpenAI Agents SDK                     |
+| [`openai-sdk/`](openai-sdk)                           | A ChatGPT app and an OpenAI Agents SDK phone agent       |
 | [`guides/`](guides)                                   | In-depth pattern tutorials                               |
 | [`docs/`](docs)                                       | Markdown docs synced to developers.cloudflare.com        |
 | [`site/`](site)                                       | Deployed websites (agents.cloudflare.com, AI playground) |
-| [`design/`](design)                                   | Architecture and design decision records                 |
 | [`scripts/`](scripts)                                 | Repo-wide tooling                                        |
 
 ## Development
@@ -214,7 +225,7 @@ Changes to `packages/` need a changeset:
 pnpm exec changeset
 ```
 
-See [`AGENTS.md`](AGENTS.md) for deeper contributor guidance.
+See [`AGENTS.md`](AGENTS.md) for the rules coding agents follow here.
 
 ## Contributing
 

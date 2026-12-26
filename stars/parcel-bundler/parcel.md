@@ -1,6 +1,6 @@
 ---
 project: parcel
-stars: 44032
+stars: 44035
 description: |-
     The zero configuration build tool for the web. 📦🚀
 url: https://github.com/parcel-bundler/parcel

@@ -210,3 +210,5 @@ Found a vulnerability? Please follow [SECURITY.md](SECURITY.md) rather than open
 
 This site is powered by [Netlify](https://www.netlify.com).
 
+Error monitoring sponsored by [Sentry](https://sentry.io).
+

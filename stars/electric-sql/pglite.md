@@ -1,6 +1,6 @@
 ---
 project: pglite
-stars: 16472
+stars: 16488
 description: |-
     Embeddable Postgres with real-time, reactive bindings.
 url: https://github.com/electric-sql/pglite

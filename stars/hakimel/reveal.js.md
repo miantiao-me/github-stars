@@ -1,6 +1,6 @@
 ---
 project: reveal.js
-stars: 72798
+stars: 72829
 description: |-
     The HTML Presentation Framework
 url: https://github.com/hakimel/reveal.js

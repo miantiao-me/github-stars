@@ -1,6 +1,6 @@
 ---
 project: mcporter
-stars: 5176
+stars: 5190
 description: |-
     Call MCPs via TypeScript, masquerading as simple TypeScript API. Or package them as cli.
 url: https://github.com/openclaw/mcporter
@@ -48,7 +48,26 @@ npx mcporter call https://mcp.context7.com/mcp.resolve-library-id \
   query="React hooks docs" libraryName=react
 ```
 
-The first command prints the server's TypeScript-style tool signatures. The second returns matching Context7 library IDs without requiring local configuration or credentials. See the [five-minute quickstart](docs/quickstart.md) for resources, generated CLIs, and typed clients.
+The first command prints the server's tools as TypeScript signatures:
+
+```text
+mcp-context7-com-mcp
+  function resolve-library-id(query: string, libraryName: string);
+  function query-docs(libraryId: string, query: string, language?: string, version?: string);
+  2 tools · 536ms · HTTP https://mcp.context7.com/mcp
+```
+
+The second calls one of them. No config file, no API key:
+
+```text
+- Title: React
+- Context7-compatible library ID: /reactjs/react.dev
+- Description: React.dev is the official documentation website for React, …
+- Code Snippets: 5023
+- Source Reputation: High
+```
+
+Both outputs are shortened. See the [five-minute quickstart](docs/quickstart.md) for resources, generated CLIs, and typed clients.
 
 ## Core workflows
 
@@ -81,7 +100,7 @@ MCPorter reads project and user config, then imports MCP servers from Cursor, Cl
 
 Config files accept JSONC, environment placeholders (`${VAR}`, `${VAR:-fallback}`, or whole-value `$env:VAR`), HTTP and stdio definitions, OAuth settings, tool filters, and lifecycle policy. The [configuration guide](docs/config.md) defines precedence and the full schema; the [import reference](docs/import.md) lists every discovered client format. The `${env:VAR}` form used by some MCP clients is not supported; mcporter rejects it with the accepted alternatives instead of sending it literally.
 
-Chrome DevTools definitions using `--autoConnect` can control Chrome through a paired [OpenClaw extension relay](docs/daemon.md#chrome-devtools-through-the-openclaw-extension-relay). MCPorter discovers OpenClaw's active extension relay endpoint, with a 20-second cold-start budget and an optional `MCPORTER_CHROME_DEVTOOLS_RELAY_URL` in the canonical Chrome definition’s `env` map. Failed discovery reports its cause without guessing a default port. It uses Browser Relay Authentication v2 over one retained loopback socket, keeps the host key out of the network and child process, and gives `chrome-devtools-mcp` a credential-free loopback URL plus ephemeral authorization through an OS-protected preload handoff. Old relay authentication is never retried. Under shared ownership, both the default `prefer` and `require` fail closed; `off` requires matching canonical configuration. Caller shell relay controls do not override the daemon’s canonical Chrome configuration.
+Chrome DevTools definitions using `--autoConnect` can control Chrome through a paired [OpenClaw extension relay](docs/daemon.md#chrome-devtools-through-the-openclaw-extension-relay). MCPorter discovers OpenClaw's active extension relay endpoint, with a 20-second cold-start budget and an optional `MCPORTER_CHROME_DEVTOOLS_RELAY_URL` in the canonical Chrome definition’s `env` map. Failed discovery reports its cause without guessing a default port. Trusted host-owned discovery selects the existing v2 route or listener-bound v3 over one retained loopback socket, keeps the host key out of the network and child process, and gives `chrome-devtools-mcp` a credential-free loopback URL plus ephemeral authorization through an OS-protected preload handoff. Failed v3 authentication never retries v2 or legacy bearer authentication. Under shared ownership, both the default `prefer` and `require` fail closed; `off` requires matching canonical configuration. Caller shell relay controls do not override the daemon’s canonical Chrome configuration.
 
 ## TypeScript runtime
 

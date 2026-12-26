@@ -1,6 +1,6 @@
 ---
 project: jstips
-stars: 12405
+stars: 12401
 description: |-
     This is about useful JS tips!
 url: https://github.com/loverajoel/jstips

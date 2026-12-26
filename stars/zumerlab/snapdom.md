@@ -1,6 +1,6 @@
 ---
 project: snapdom
-stars: 8282
+stars: 8286
 description: |-
     High-performance engine for capturing, modifying, and converting DOM elements into any format.
 url: https://github.com/zumerlab/snapdom
@@ -52,7 +52,7 @@ url: https://github.com/zumerlab/snapdom
 
 # SnapDOM
 
-SnapDOM is a high-performance DOM engine that captures a rendered element in the browser and exports it as PNG, SVG or canvas. Plugins turn the same capture into self-contained HTML, PDF, editable vectors, GIF, video or context for agents. Everything runs in the page, with no core dependencies.
+SnapDOM is a high-performance DOM engine that captures a rendered element in the browser and exports it as PNG, SVG or canvas. Plugins turn the same capture into HTML, PDF, editable vectors, GIF, video or context for agents. Everything runs in the page, with no core dependencies.
 
 [Documentation and demos](https://snapdom.dev/) · [Technical features](FEATURES.md) · [Official plugins](packages/plugins/README.md) · [SnapStudio for Chrome and Firefox](https://snapdom.dev/snapstudio/) · [简体中文](README_CN.md)
 
@@ -211,7 +211,7 @@ const result = await snapdom(card, {
 | `scale` / `dpr` | `1` / device pixel ratio | Output resolution |
 | `width` / `height` | Unset | Output dimensions |
 | `embedFonts` | `'auto'` | Embed the web fonts the capture uses |
-| `backgroundColor` | Transparent; white for JPG/WebP | Output background |
+| `backgroundColor` | Transparent; white for JPG/WebP | Background of raster exports; SVG output does not take it |
 | `exclude` | None | Selectors or predicates; `true` means exclude |
 | `excludeMode` | `'hide'` | Keep an invisible spacer, or use `'remove'` |
 | `filter` | None | Predicate; `true` keeps a node and `false` filters it out |
@@ -219,7 +219,7 @@ const result = await snapdom(card, {
 | `clip` | Unset | Capture the viewport or a page-coordinate rectangle |
 | `captureSelection` | `false` | Include the user's text selection |
 | `canvas` | Unset | Reuse an existing canvas |
-| `invalidate` | `false` | Refresh after changes such as programmatic CSSOM edits |
+| `invalidate` | `false` | Refresh after changes such as programmatic CSSOM edits or an image replaced at the same address |
 | `fast` | `true` | `false` keeps the page responsive during long captures |
 | `compress` | `true` | `false` embeds each image's source bytes instead of a copy resized to its displayed size |
 | `debug` | `false` | Log fallbacks and errors to the console; without it SnapDOM stays quiet and `result.warnings` reports them |
@@ -327,9 +327,10 @@ async function refresh(element) {
 - SnapDOM needs a browser DOM. A server-side Node.js process needs a browser environment to run it.
 - Cross-origin images, fonts and stylesheets need readable resources or an appropriate proxy. `crossorigin` does not grant access unless the server also allows it. Cross-origin iframes use placeholders.
 - SVG output includes HTML inside `<foreignObject>`. It is suitable for browsers; support varies in other SVG viewers and document tools.
+- Opening an SVG or HTML export as a document can load external resources from retained stylesheets or SVG references. Treat markup from untrusted pages as untrusted. For a static file to share, use `toBlob({ format: 'png' })` and redact private content before capture.
 - Output depends on browser rendering and image limits; for tall PNG files see [Export a long page](#export-a-long-page). Safari may fall back to PNG when WebP encoding is unavailable.
 - Canvas, video and other changing surfaces are captured fresh. JavaScript CSSOM edits are not observable automatically; use `invalidate: true` after them.
-- Core captures visible input values. Semantic plugins redact sensitive field values in their text/map output, but their attached image needs `redactInputs` or `exclude` if you want those pixels hidden too.
+- Core captures visible input values. A CSS mask alone can leave private data in attributes or generated content. Use `exclude` for private subtrees or a single `redactInputs` plugin with all your rules. A local instance overrides a global one. Semantic plugins mask sensitive field values in their text/map output, but their attached image also needs those capture rules.
 
 [Technical features and browser behavior](FEATURES.md) covers the details.
 
@@ -367,7 +368,7 @@ The main capture pattern remains `snapdom(element, options)`. This guide compare
 | `cache: 'auto'` or `'full'` | Both map to `'soft'` | Usually omit it; `'disabled'` / `false` is for debugging |
 | `compress` controlled embedded image downsampling | Image optimization is on by default; `compress: false` keeps each image's source bytes | Usually remove `compress`; keep `compress: false` when the capture must match the page pixel for pixel |
 | `resolvePicturePlaceholders` / `pictureResolver` configured lazy-image preparation | Responsive/lazy image resolution happens on the clone; these options are no longer documented or supported | Remove the options and handle custom loading/timeouts in your app before capture; the engine still reads `resolvePicturePlaceholders` for internal use, do not rely on it |
-| Some visible input values were redacted | Core masks passwords only | Add `redactInputs()` for other fields |
+| Some visible input values were redacted | Core preserves password and CSS text masks | Add `redactInputs()` for other fields |
 | `afterExport` returns became the next hook's payload, not the caller's result | Returns are ignored; hooks receive the same export payload | Stop chaining through return values; use `defineExports` to produce a different output |
 | Plugins v2.x.x exposed `@zumer/snapdom-plugins/html-in-canvas` | That subpath is removed | Use the core option `engine: 'html-in-canvas'`; browsers without the API get SVG |
 | TypeScript exported `PluginExportFacade` | The named type is removed; `ctx.exports` still provides core exporters | Infer it in `defineExports`, or use `NonNullable<CaptureContext['exports']>` |
@@ -392,7 +393,7 @@ Both modes default to `'hide'`. Per node, `data-capture="exclude"` is checked fi
 
 ### Prefer selectors to callbacks in polling loops
 
-A function-valued `filter`, `exclude`, `excludeStyleProps` or `fallbackURL` turns off memoization and differential recapture, so a polling loop with a predicate pays a full capture on every tick. When the rule can be written as a selector, pass the selector and keep the reuse.
+A simple selector such as `.private` keeps automatic reuse available. Selectors with pseudo-classes such as `:has()` or sibling combinators (`+`, `~`) force a fresh capture because a change elsewhere can affect which nodes must be hidden.
 
 Captures with function-valued `filter`, `exclude`, `excludeStyleProps` or `fallbackURL` run fresh so applicable callbacks can read current application state on each new capture. They do not reuse an unchanged capture or an earlier callback's style/fallback decision. You do not need `invalidate` just because a callback's closure changed:
 
@@ -479,6 +480,7 @@ The main test commands (`npm test`, `test:firefox`, `test:webkit` and `test:full
 <a href="https://github.com/ninecc" title="ninecc"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F18310590%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="ninecc"/></a>
 <a href="https://github.com/00200200" title="00200200"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83299832%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="00200200"/></a>
 <a href="https://github.com/17biubiu" title="17biubiu"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F13295895%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="17biubiu"/></a>
+<a href="https://github.com/andriytyurnikov" title="andriytyurnikov"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F3668%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="andriytyurnikov"/></a>
 <a href="https://github.com/av01d" title="av01d"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F6247646%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="av01d"/></a>
 <a href="https://github.com/CHOYSEN" title="CHOYSEN"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F25995358%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="CHOYSEN"/></a>
 <a href="https://github.com/pedrocateexte" title="pedrocateexte"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F207524750%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="pedrocateexte"/></a>

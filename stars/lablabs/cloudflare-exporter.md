@@ -1,6 +1,6 @@
 ---
 project: cloudflare-exporter
-stars: 435
+stars: 433
 description: |-
     Prometheus CloudFlare Exporter
 url: https://github.com/lablabs/cloudflare-exporter

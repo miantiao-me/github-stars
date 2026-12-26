@@ -1,6 +1,6 @@
 ---
 project: crosspoint-reader
-stars: 9322
+stars: 9421
 description: |-
     Open-source e-reader firmware
 url: https://github.com/crosspoint-reader/crosspoint-reader

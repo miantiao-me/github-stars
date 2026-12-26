@@ -1,6 +1,6 @@
 ---
 project: microsandbox
-stars: 9499
+stars: 9605
 description: |-
     🧱 local-first microVM runtime
 url: https://github.com/superradcompany/microsandbox

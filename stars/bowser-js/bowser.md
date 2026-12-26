@@ -1,6 +1,6 @@
 ---
 project: bowser
-stars: 5773
+stars: 5774
 description: |-
     a browser detector
 url: https://github.com/bowser-js/bowser

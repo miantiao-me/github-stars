@@ -1,6 +1,6 @@
 ---
 project: node123
-stars: 3514
+stars: 3513
 description: |-
     node.js中文资料导航
 url: https://github.com/youyudehexie/node123

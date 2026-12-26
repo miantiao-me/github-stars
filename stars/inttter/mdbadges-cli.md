@@ -2,7 +2,7 @@
 project: mdbadges-cli
 stars: 18
 description: |-
-    An extensive CLI tool to find over 500+ Shields.io badges for your projects.
+    An extensive CLI tool to find over 600+ Shields.io badges for your projects.
 url: https://github.com/inttter/mdbadges-cli
 ---
 
@@ -88,6 +88,7 @@ This section contains the categories that are currently available, with their co
 | Data Science            | `data-science`         |
 | Delivery                | `delivery`             |
 | Design                  | `design`               |
+| Desktop Environment     | `desktop-environment`  |
 | Documentation           | `documentation`        |
 | Education               | `education`            |
 | Funding                 | `funding`              |
@@ -96,6 +97,7 @@ This section contains the categories that are currently available, with their co
 | Gaming Platform         | `game-platform`        |
 | Gaming Storefront       | `game-store`           |
 | Jobs                    | `jobs`                 |
+| Microcontroller         | `microcontroller`      |
 | Monitoring              | `monitoring`           |
 | Operating System        | `os`                   |
 | ORM                     | `orm`                  |
@@ -125,4 +127,4 @@ If you would like to contribute in any way, such as adding a badge, please make 
 
 ## License 
 
-© **2026** - mdbadges-cli is licensed under the [MIT License](LICENSE).
+© **2027** - mdbadges-cli is licensed under the [MIT License](LICENSE).

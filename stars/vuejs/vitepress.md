@@ -1,6 +1,6 @@
 ---
 project: vitepress
-stars: 18597
+stars: 18627
 description: |-
     Vite & Vue powered static site generator.
 url: https://github.com/vuejs/vitepress

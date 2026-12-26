@@ -1,6 +1,6 @@
 ---
 project: PromptJailbreakManual
-stars: 3727
+stars: 3728
 description: |-
     Prompt越狱手册
 url: https://github.com/Acmesec/PromptJailbreakManual

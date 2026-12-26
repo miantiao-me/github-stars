@@ -1,6 +1,6 @@
 ---
 project: rangi
-stars: 176
+stars: 175
 description: |-
     🎨 Tiny Syntax Highlighter
 url: https://github.com/pi0/rangi

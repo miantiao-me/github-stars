@@ -1,6 +1,6 @@
 ---
 project: letta-code
-stars: 4036
+stars: 4080
 description: |-
     Agents that self-improve with experience
 url: https://github.com/letta-ai/letta-code
@@ -70,6 +70,12 @@ letta --new-agent --personality tutorial
 Letta Cloud is the default. On first launch, choose to sign in with Letta or proceed locally; your choice is saved for future runs. Run `letta setup` to choose again, or `letta backend cloud` / `letta backend local` to change the default. Use `--backend cloud` or `--backend local` for a one-off override without changing the saved default.
 
 Run `/connect` to configure your own LLM API keys (OpenAI / ChatGPT, Anthropic, Z.ai coding plan, etc.), and use `/model` to swap models.
+
+### Workspace trust
+
+Letta Code skips hooks and permissions in `.letta/settings.json` and `.letta/settings.local.json` until you trust the workspace. User hooks and permissions still apply. When the agent calls `TrustWorkspace`, review the directory, hook commands, and permission rules in the approval prompt. Approval takes effect immediately and persists across sessions. Even `--yolo` requires approval for this tool.
+
+You can also run `letta trust` in the directory after reviewing both files. Trusting a Git root covers directories in that repository. Trust entries live in `trustedWorkspaces` in your user settings (by default `~/.letta/settings.json`). Run `letta trust --remove` in the same directory to revoke its entry. Restart other sessions and listeners to pick up command-line changes.
 
 ## Letta Cloud
 

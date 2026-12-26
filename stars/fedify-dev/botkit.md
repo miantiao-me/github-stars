@@ -6,7 +6,7 @@ description: |-
 url: https://github.com/fedify-dev/botkit
 ---
 
-<img src="./logo.svg" alt="BotKit by Fedify" width="203" height="165">
+<img src="https://botkit.fedify.dev/logo.svg" alt="BotKit by Fedify" width="203" height="165">
 
 [BotKit] by Fedify
 ==================
@@ -64,6 +64,8 @@ export default bot;
 
 For more information, see the [BotKit docs][BotKit].
 
+The [BotKit logo] is © Hong Minhee (洪 民憙) and licensed under [CC BY-SA 4.0].
+
 [BotKit]: https://botkit.fedify.dev/
 [JSR badge]: https://jsr.io/badges/@fedify/botkit
 [JSR]: https://jsr.io/@fedify/botkit
@@ -77,6 +79,8 @@ For more information, see the [BotKit docs][BotKit].
 [Fediverse]: https://hackers.pub/@botkit
 [ActivityPub]: https://activitypub.rocks/
 [Fedify]: https://fedify.dev/
+[BotKit logo]: https://github.com/fedify-dev/botkit/tree/main/artwork
+[CC BY-SA 4.0]: https://creativecommons.org/licenses/by-sa/4.0/
 
 <!-- cSpell: ignore greetbot mydomain -->
 

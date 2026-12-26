@@ -1,6 +1,6 @@
 ---
 project: ioredis
-stars: 15374
+stars: 15377
 description: |-
     🚀 A robust, performance-focused, and full-featured Redis client for Node.js.
 url: https://github.com/redis/ioredis

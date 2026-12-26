@@ -1,6 +1,6 @@
 ---
 project: qrframe
-stars: 3381
+stars: 3384
 description: |-
     code-based qr code designer
 url: https://github.com/zhengkyl/qrframe

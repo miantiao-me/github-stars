@@ -1,6 +1,6 @@
 ---
 project: vue-email
-stars: 1089
+stars: 1088
 description: |-
     💌 Write email templates with vue
 url: https://github.com/vue-email/vue-email

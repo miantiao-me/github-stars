@@ -1,6 +1,6 @@
 ---
 project: omarchy
-stars: 48757
+stars: 49087
 description: |-
     Beautiful, Modern & Opinionated Linux
 url: https://github.com/omacom/omarchy

@@ -1,6 +1,6 @@
 ---
 project: font-spider
-stars: 5136
+stars: 5134
 description: |-
     Smart webfont compression and format conversion tool
 url: https://github.com/aui/font-spider

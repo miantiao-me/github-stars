@@ -1,6 +1,6 @@
 ---
 project: SQLNoir
-stars: 1691
+stars: 1694
 description: |-
     Solve mysteries through SQL.
 url: https://github.com/hristo2612/SQLNoir

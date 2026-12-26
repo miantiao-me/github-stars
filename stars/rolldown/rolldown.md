@@ -1,6 +1,6 @@
 ---
 project: rolldown
-stars: 14179
+stars: 14194
 description: |-
     Fast Rust bundler for JavaScript/TypeScript with Rollup-compatible API.
 url: https://github.com/rolldown/rolldown
@@ -25,7 +25,6 @@ url: https://github.com/rolldown/rolldown
 
 [![MIT licensed][badge-license]][url-license]
 [![NPM version][badge-npm-version]][url-npm]
-[![CodSpeed Badge](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://codspeed.io/rolldown/rolldown)
 [![Discord chat][badge-discord]][discord-url]
 
 </div>

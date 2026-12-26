@@ -1,6 +1,6 @@
 ---
 project: rehype
-stars: 2263
+stars: 2264
 description: |-
     HTML processor powered by plugins part of the @unifiedjs collective
 url: https://github.com/rehypejs/rehype

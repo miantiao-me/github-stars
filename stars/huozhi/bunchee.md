@@ -165,6 +165,8 @@ The `dependencies` and `peerDependencies` will be marked as externalized and won
 }
 ```
 
+If the output or its type declarations import a package that `package.json` does not declare, the build warns about it, as the package would be missing for whoever installs yours. Declare it in `dependencies` or `peerDependencies`, or pass it to `--external` if the runtime provides it.
+
 ### Multiple Runtime
 
 For exports condition like `react-native`, `react-server` and `edge-light` as they're special platforms, they could have different exports or different code conditions. In this case bunchee provides an override input source file convention if you want to build them as different code bundle.
@@ -540,6 +542,28 @@ import './style.css'
 
 export const Foo = () => <div className="foo">foo</div>
 ```
+
+#### CSS Files as Exports
+
+To publish a stylesheet that users import themselves, which also works with server rendering, add it to `exports`. The source is the file of the same name in `src`:
+
+```json5
+{
+  "exports": {
+    ".": "./dist/index.js",
+    // entry: ./src/style.css
+    "./style.css": "./dist/style.css",
+    // entries: ./src/themes/*.css
+    "./themes/*.css": "./dist/themes/*.css",
+  },
+  // Keeps bundlers from dropping `import 'coffee/style.css'`
+  "sideEffects": ["**/*.css"],
+}
+```
+
+`@import`s of local files are inlined, and files used with a relative `url()` are copied next to the output. An `@import` of a package in `dependencies` or `peerDependencies` stays in the output, like it does in JavaScript. The rest of the CSS is written as is, or without comments and extra whitespace with `--minify`.
+
+CSS imported from JavaScript is still bundled into the JavaScript. Import a file from one or the other, not both.
 
 ### Text Files
 

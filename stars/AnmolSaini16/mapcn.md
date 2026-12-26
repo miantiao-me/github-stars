@@ -1,6 +1,6 @@
 ---
 project: mapcn
-stars: 12433
+stars: 12480
 description: |-
     Beautiful map components. 100% Free, Zero config, one command setup.
 url: https://github.com/AnmolSaini16/mapcn

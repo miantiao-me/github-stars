@@ -1,6 +1,6 @@
 ---
 project: umbrella
-stars: 2353
+stars: 2352
 description: |-
     :umbrella: Lightweight javascript library for DOM manipulation and events
 url: https://github.com/franciscop/umbrella

@@ -1,6 +1,6 @@
 ---
 project: BiliBite
-stars: 74
+stars: 73
 description: |-
     The most elegant Bilibili client in the west hemisphere
 url: https://github.com/XIAZY/BiliBite

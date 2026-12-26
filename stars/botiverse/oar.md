@@ -1,6 +1,6 @@
 ---
 project: oar
-stars: 905
+stars: 928
 description: |-
     oar (Open Agent Runtime): programming interface for all agent harnesses
 url: https://github.com/botiverse/oar
@@ -262,8 +262,11 @@ A session gives you:
   ([record stream](docs/spec/record-stream.md)).
 - **Control with honest answers.** `prompt`, `steer`, `queue`, `withdraw` and
   `abort` answer accepted or rejected with a typed code
-  ([conversation](docs/spec/conversation.md)). Runtimes with native compaction
-  also offer `compact` ([contract](docs/spec/manual-compaction.md)).
+  ([conversation](docs/spec/conversation.md)). Runtimes with verified live
+  controls also offer between-turn [`configure`](docs/spec/configure.md),
+  native [`compact`](docs/spec/manual-compaction.md), and host-answered
+  [questions](docs/spec/runtime-matrix.md#user-questions) and
+  [approvals](docs/spec/runtime-matrix.md#host-approvals).
 - **Your own tools and subagents.** `serveMcpTools` attaches host tools to any
   runtime; `@botiverse/oar/agents` hands work to other runtimes
   ([host tools](docs/spec/runtime-matrix.md#host-served-tools)).

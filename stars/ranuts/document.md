@@ -1,6 +1,6 @@
 ---
 project: document
-stars: 2068
+stars: 2075
 description: |-
     Local-first browser editor for Word, Excel, PowerPoint and PDF, with an experimental AI assistant. No Office installation or account required.
 url: https://github.com/ranuts/document
@@ -128,7 +128,7 @@ pnpm install --frozen-lockfile
 pnpm run dev
 ```
 
-Feedback and contributions are welcome: [Issues](https://github.com/ranuts/document/issues) · [Pull requests](https://github.com/ranuts/document/pulls)
+Feedback and contributions are welcome: [Issues](https://github.com/ranuts/document/issues) · [Pull requests](https://github.com/ranuts/document/pulls) · [Vendor maintenance workflow](docs/vendor-maintenance.md)
 
 ## 📚 Built on
 

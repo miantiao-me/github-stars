@@ -1,6 +1,6 @@
 ---
 project: Rocket
-stars: 25848
+stars: 25856
 description: |-
     A web framework for Rust.
 url: https://github.com/rwf2/Rocket

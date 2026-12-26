@@ -1,6 +1,6 @@
 ---
 project: PraisonAI
-stars: 10558
+stars: 10624
 description: |-
     Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.
 url: https://github.com/MervinPraison/PraisonAI

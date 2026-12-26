@@ -1,6 +1,6 @@
 ---
 project: openclaw
-stars: 396471
+stars: 396871
 description: |-
     The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 url: https://github.com/openclaw/openclaw
@@ -106,7 +106,7 @@ Tools run on the host for the main session unless you configure sandboxing. Read
 The repository is a pnpm workspace. Plain `npm install` at the repository root is not supported.
 
 ```bash
-git clone https://github.com/openclaw/openclaw.git
+git clone --single-branch --filter=blob:none https://github.com/openclaw/openclaw.git
 cd openclaw
 pnpm install
 pnpm build

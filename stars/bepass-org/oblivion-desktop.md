@@ -1,6 +1,6 @@
 ---
 project: oblivion-desktop
-stars: 8356
+stars: 8354
 description: |-
     Oblivion Desktop - Unofficial Warp Client for Windows/Mac/Linux
 url: https://github.com/bepass-org/oblivion-desktop

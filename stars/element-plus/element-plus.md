@@ -1,6 +1,6 @@
 ---
 project: element-plus
-stars: 27902
+stars: 27910
 description: |-
     🎉 A Vue.js 3 UI Library made by Element team
 url: https://github.com/element-plus/element-plus

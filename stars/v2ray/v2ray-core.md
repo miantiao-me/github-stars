@@ -1,6 +1,6 @@
 ---
 project: v2ray-core
-stars: 46890
+stars: 46870
 description: |-
     A platform for building proxies to bypass network restrictions.
 url: https://github.com/v2ray/v2ray-core

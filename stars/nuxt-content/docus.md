@@ -1,6 +1,6 @@
 ---
 project: docus
-stars: 3142
+stars: 3146
 description: |-
     Write beautiful documentations with Nuxt and Markdown.
 url: https://github.com/nuxt-content/docus

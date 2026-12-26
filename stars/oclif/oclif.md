@@ -1,6 +1,6 @@
 ---
 project: oclif
-stars: 9617
+stars: 9613
 description: |-
     CLI for generating, building, and releasing oclif CLIs. Built by Salesforce.
 url: https://github.com/oclif/oclif

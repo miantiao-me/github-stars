@@ -1,6 +1,6 @@
 ---
 project: masonic
-stars: 1417
+stars: 1415
 description: |-
     🧱 High-performance masonry layouts for React
 url: https://github.com/jaredLunde/masonic

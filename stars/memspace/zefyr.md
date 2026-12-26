@@ -1,6 +1,6 @@
 ---
 project: zefyr
-stars: 2217
+stars: 2216
 description: |-
     Soft and gentle rich text editing for Flutter applications.
 url: https://github.com/memspace/zefyr

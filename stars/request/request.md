@@ -1,6 +1,6 @@
 ---
 project: request
-stars: 25464
+stars: 25462
 description: |-
     🏊🏾 Simplified HTTP request client.
 url: https://github.com/request/request

@@ -1,6 +1,6 @@
 ---
 project: shadowsocks
-stars: 33477
+stars: 33470
 description: |-
     null
 url: https://github.com/shadowsocks/shadowsocks

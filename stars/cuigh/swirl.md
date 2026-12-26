@@ -1,6 +1,6 @@
 ---
 project: swirl
-stars: 666
+stars: 665
 description: |-
     A web UI for Docker, focused on swarm cluster.
 url: https://github.com/cuigh/swirl
@@ -191,4 +191,5 @@ $ go build
 
 ## License
 
-This product is licensed to you under the MIT License. You may not use this product except in compliance with the License. See LICENSE and NOTICE for more information.
+Swirl is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+

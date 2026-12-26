@@ -1,6 +1,6 @@
 ---
 project: offen
-stars: 986
+stars: 987
 description: |-
     Offen Fair Web Analytics
 url: https://github.com/offen/offen

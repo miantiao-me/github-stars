@@ -1,6 +1,6 @@
 ---
 project: SandboxFusion
-stars: 1087
+stars: 1090
 description: |-
     null
 url: https://github.com/bytedance/SandboxFusion

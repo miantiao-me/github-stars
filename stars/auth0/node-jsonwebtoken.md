@@ -1,6 +1,6 @@
 ---
 project: node-jsonwebtoken
-stars: 18178
+stars: 18177
 description: |-
     JsonWebToken implementation for node.js http://self-issued.info/docs/draft-ietf-oauth-json-web-token.html
 url: https://github.com/auth0/node-jsonwebtoken

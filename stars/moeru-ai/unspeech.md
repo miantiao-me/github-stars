@@ -1,6 +1,6 @@
 ---
 project: unspeech
-stars: 110
+stars: 111
 description: |-
     🗣️🔊 Your Text-to-Speech Services, All-in-One.
 url: https://github.com/moeru-ai/unspeech

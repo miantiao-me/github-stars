@@ -1,6 +1,6 @@
 ---
 project: pines
-stars: 3438
+stars: 3437
 description: |-
     The Pines UI library
 url: https://github.com/thedevdojo/pines

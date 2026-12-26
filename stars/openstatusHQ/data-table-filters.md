@@ -1,6 +1,6 @@
 ---
 project: data-table-filters
-stars: 2297
+stars: 2295
 description: |-
     React data tables for shadcn/ui: faceted filters, sorting, infinite scroll. Filtering, faceted counts and cursor pagination can run in SQL with Drizzle.
 url: https://github.com/openstatusHQ/data-table-filters

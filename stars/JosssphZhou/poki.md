@@ -1,6 +1,6 @@
 ---
 project: poki
-stars: 2837
+stars: 2947
 description: |-
     Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.
 url: https://github.com/JosssphZhou/poki

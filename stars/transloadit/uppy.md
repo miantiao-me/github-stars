@@ -1,6 +1,6 @@
 ---
 project: uppy
-stars: 31114
+stars: 31134
 description: |-
     The next open source file uploader for web browsers :dog: 
 url: https://github.com/transloadit/uppy
@@ -26,7 +26,7 @@ no paid service.
 <img src="https://github.com/transloadit/uppy/raw/main/assets/uppy-2-0-demo-aug-2021.gif">
 
 **[Read the docs](https://uppy.io/docs)** |
-**[Try Uppy](https://uppy.io/examples/dashboard/)**
+**[Try Uppy](https://uppy.io/examples/#dashboard)**
 
 <p>
   <a href="https://transloadit.com" target="_blank">
@@ -69,7 +69,7 @@ const uppy = new Uppy()
   })
 ```
 
-**[Try it online](https://uppy.io/examples/dashboard/)** or
+**[Try it online](https://uppy.io/examples/#dashboard)** or
 **[read the docs](https://uppy.io/docs)** for more details on how to use Uppy
 and its plugins.
 
@@ -116,7 +116,7 @@ npm install @uppy/core @uppy/dashboard @uppy/tus
 ```
 
 Add CSS
-[uppy.min.css](https://releases.transloadit.com/uppy/v6.0.9/uppy.min.css),
+[uppy.min.css](https://releases.transloadit.com/uppy/v6.0.10/uppy.min.css),
 either to your HTML page’s `<head>` or include in JS, if your bundler of choice
 supports it.
 
@@ -130,7 +130,7 @@ CDN. In that case `Uppy` will attach itself to the global `window.Uppy` object.
 ```html
 <!-- 1. Add CSS to `<head>` -->
 <link
-  href="https://releases.transloadit.com/uppy/v6.0.9/uppy.min.css"
+  href="https://releases.transloadit.com/uppy/v6.0.10/uppy.min.css"
   rel="stylesheet"
 />
 
@@ -141,7 +141,7 @@ CDN. In that case `Uppy` will attach itself to the global `window.Uppy` object.
     Uppy,
     Dashboard,
     Tus,
-  } from 'https://releases.transloadit.com/uppy/v6.0.9/uppy.min.mjs'
+  } from 'https://releases.transloadit.com/uppy/v6.0.10/uppy.min.mjs'
 
   const uppy = new Uppy()
   uppy.use(Dashboard, { target: '#files-drag-drop' })

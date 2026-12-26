@@ -1,6 +1,6 @@
 ---
 project: hyperformula
-stars: 2843
+stars: 2848
 description: |-
     HyperFormula is a headless spreadsheet for business web apps. It comes with over 400 formulas, CRUD operations, undo-redo, clipboard support, and sorting.
 url: https://github.com/handsontable/hyperformula

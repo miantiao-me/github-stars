@@ -1,6 +1,6 @@
 ---
 project: nord
-stars: 6928
+stars: 6926
 description: |-
     An arctic, north-bluish color palette.
 url: https://github.com/nordtheme/nord

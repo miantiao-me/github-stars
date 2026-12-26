@@ -1,6 +1,6 @@
 ---
 project: dicebear
-stars: 10314
+stars: 10364
 description: |-
     DiceBear is an avatar library for designers and developers. 🌍
 url: https://github.com/dicebear/dicebear

@@ -1,6 +1,6 @@
 ---
 project: badgen.net
-stars: 1571
+stars: 1573
 description: |-
     Fast badge service
 url: https://github.com/badgen/badgen.net

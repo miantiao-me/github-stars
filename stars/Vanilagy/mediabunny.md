@@ -1,6 +1,6 @@
 ---
 project: mediabunny
-stars: 7667
+stars: 7707
 description: |-
     Pure TypeScript media toolkit for reading, writing, and converting video and audio files, directly in the browser.
 url: https://github.com/Vanilagy/mediabunny

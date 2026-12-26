@@ -1,6 +1,6 @@
 ---
 project: tldts
-stars: 789
+stars: 790
 description: |-
     JavaScript Library to extract domains, subdomains and public suffixes from complex URIs.
 url: https://github.com/remusao/tldts

@@ -1,6 +1,6 @@
 ---
 project: cline
-stars: 72248
+stars: 72374
 description: |-
     Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
 url: https://github.com/cline/cline

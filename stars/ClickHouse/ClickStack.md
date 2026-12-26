@@ -1,18 +1,15 @@
 ---
 project: ClickStack
-stars: 10151
+stars: 10186
 description: |-
     Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.
 url: https://github.com/ClickHouse/ClickStack
 ---
 
 <p align="center">
-  <a href="https://clickhouse.com/clickstack">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="./brand/logos/icon/clickstack-icon-on-light.svg">
-      <img alt="ClickStack logo" src="./brand/logos/icon/clickstack-icon-on-dark.svg" width="128">
-    </picture>
-  </a>
+  <!-- GitHub hides an element by its href fragment, so the fragment goes on the link around each image. -->
+  <a href="https://clickhouse.com/clickstack#gh-dark-mode-only"><img alt="ClickStack logo" src="./brand/logos/icon/clickstack-icon-on-dark.svg" width="128"></a>
+  <a href="https://clickhouse.com/clickstack#gh-light-mode-only"><img alt="ClickStack logo" src="./brand/logos/icon/clickstack-icon-on-light.svg" width="128"></a>
 </p>
 
 <h1 align="center">ClickStack</h1>

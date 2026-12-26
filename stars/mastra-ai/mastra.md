@@ -1,6 +1,6 @@
 ---
 project: mastra
-stars: 30294
+stars: 30386
 description: |-
     Mastra is the modern TypeScript framework for AI-powered applications and agents.
 url: https://github.com/mastra-ai/mastra

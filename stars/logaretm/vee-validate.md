@@ -1,6 +1,6 @@
 ---
 project: vee-validate
-stars: 11248
+stars: 11242
 description: |-
     ✅  Painless Vue forms
 url: https://github.com/logaretm/vee-validate

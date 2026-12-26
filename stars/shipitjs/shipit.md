@@ -1,6 +1,6 @@
 ---
 project: shipit
-stars: 5284
+stars: 5283
 description: |-
     Universal automation and deployment tool ⛵️
 url: https://github.com/shipitjs/shipit

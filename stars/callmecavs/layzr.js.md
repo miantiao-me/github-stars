@@ -1,6 +1,6 @@
 ---
 project: layzr.js
-stars: 5481
+stars: 5479
 description: |-
     A modern lazy loading library for images.
 url: https://github.com/callmecavs/layzr.js

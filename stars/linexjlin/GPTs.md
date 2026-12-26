@@ -1,6 +1,6 @@
 ---
 project: GPTs
-stars: 32003
+stars: 31997
 description: |-
     leaked prompts of GPTs
 url: https://github.com/linexjlin/GPTs

@@ -1,6 +1,6 @@
 ---
 project: scratch
-stars: 1669
+stars: 1670
 description: |-
     A minimalist, offline-first markdown note-taking app
 url: https://github.com/erictli/scratch

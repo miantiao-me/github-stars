@@ -1,6 +1,6 @@
 ---
 project: libvips
-stars: 11900
+stars: 11918
 description: |-
     A fast image processing library with low memory needs.
 url: https://github.com/libvips/libvips

@@ -1,6 +1,6 @@
 ---
 project: ai-app-lab
-stars: 2459
+stars: 2460
 description: |-
     null
 url: https://github.com/volcengine/ai-app-lab

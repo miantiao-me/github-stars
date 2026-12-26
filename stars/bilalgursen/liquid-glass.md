@@ -1,6 +1,6 @@
 ---
 project: liquid-glass
-stars: 7318
+stars: 8167
 description: |-
     Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.
 url: https://github.com/bilalgursen/liquid-glass
@@ -37,9 +37,10 @@ One verb each. Nothing overlaps, so picking one takes a second.
 | Press | `GlassButton` | Clear or tinted glass button that swells under the pointer. `asChild` puts it on your own `<Link>`. Needs `@ui-sdk/core` and `@ui-sdk/react`. |
 | Merge | `GlassActionButton` | Async action button: its arrow is a separate droplet that melts into the body when pressed and stays merged through Deploying… → Deployed ✓. The kit's only gooey effect. |
 | Travel | `GlassTabs` | Segmented control whose selection travels as a lens. Ships `GlassLens` for your own Radix Tabs. Needs `@ui-sdk/core` and `@ui-sdk/react`. |
+| Navigate | `GlassTabBar` | Floating tab bar for the main sections of an app. The selection lifts into a lens, and dragging past an end stretches the whole bar. Needs `@ui-sdk/core` and `@ui-sdk/react`. |
 | Flow | `GlassBadge` | One-word badge with its text flowing through the glass. |
 | Drag | `GlassSlideToConfirm` | Slide-to-confirm track: drag the glass thumb to the end to run one deliberate action (Sending… → Sent ✓); let go early and it springs back. |
-| Hold | `GlassCard` | A frosted glass card that holds your content while its rim bends what slides behind. `live` for moving backdrops. |
+| Hold | `GlassCard` | A glass card, frosted or clear, that holds your content and adapts to what is behind it. `live` for moving backdrops. |
 | Share | `GlassButtonGroup` | Related actions in one body of glass, side by side or stacked, with separators and text. The whole body swells under the pointer. A toolbar: one tab stop, arrow keys between its items. Needs `@ui-sdk/core` and `@ui-sdk/react`. |
 | Open | `GlassDropdownMenu` | Menu of actions that swells out of its button, or out of a whole `GlassButtonGroup`, as one body of glass. Needs `@ui-sdk/core` and `@ui-sdk/react`. |
 | Unfold | `GlassPopover` | Small surface its button unfolds into, right where the button is. Needs `@ui-sdk/core` and `@ui-sdk/react`. |

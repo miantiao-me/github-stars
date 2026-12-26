@@ -1,6 +1,6 @@
 ---
 project: glances
-stars: 34120
+stars: 34138
 description: |-
     Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems.
 url: https://github.com/nicolargo/glances
@@ -20,28 +20,24 @@ url: https://github.com/nicolargo/glances
    :align: center
 An Eye on your System
 
-|  |pypi| |test| |contributors| |codacity| |quality|
+|  |pypi| |contributors| |codacity| 
 |  |starts| |docker| |pypistat| |sponsors|
 |  |reddit|
 
 .. |pypi| image:: https://img.shields.io/pypi/v/glances.svg
     :target: https://pypi.python.org/pypi/Glances
 
-.. |starts| image:: https://img.shields.io/github/stars/nicolargo/glances.svg
+.. |starts| image:: https://img.shields.io/github/stars/nicolargo/glances?style=plastic
     :target: https://github.com/nicolargo/glances/
     :alt: Github stars
 
-.. |docker| image:: https://img.shields.io/docker/pulls/nicolargo/glances
+.. |docker| image:: https://img.shields.io/docker/pulls/nicolargo/glances?style=plastic
     :target: https://hub.docker.com/r/nicolargo/glances/
     :alt: Docker pull
 
 .. |pypistat| image:: https://pepy.tech/badge/glances/month
     :target: https://clickpy.clickhouse.com/dashboard/glances
     :alt: Pypi downloads
-
-.. |test| image:: https://github.com/nicolargo/glances/actions/workflows/ci.yml/badge.svg?branch=develop
-    :target: https://github.com/nicolargo/glances/actions
-    :alt: Linux tests (GitHub Actions)
 
 .. |contributors| image:: https://img.shields.io/github/contributors/nicolargo/glances
     :target: https://github.com/nicolargo/glances/issues?q=is%3Aissue+is%3Aopen+label%3A%22needs+contributor%22
@@ -50,10 +46,6 @@ An Eye on your System
 .. |codacity| image:: https://app.codacy.com/project/badge/Grade/40708882575f4cb3943565889de2ed6e
     :target: https://app.codacy.com/gh/nicolargo/glances/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade
     :alt: Codacity
-
-.. |quality| image:: https://scrutinizer-ci.com/g/nicolargo/glances/badges/quality-score.png?b=develop
-    :target: https://scrutinizer-ci.com/g/nicolargo/glances/?branch=develop
-    :alt: Code quality
 
 .. |sponsors| image:: https://img.shields.io/github/sponsors/nicolargo
     :target: https://github.com/sponsors/nicolargo
@@ -692,6 +684,12 @@ There is also a chat dedicated to the Glances developers:
 .. image:: https://badges.gitter.im/Join%20Chat.svg
         :target: https://gitter.im/nicolargo/glances?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge
 
+Code quality 🤝
+===============
+
+Glances uses `Codacy`_ to analyse every pull request for code quality and security issues. The current grade is shown by the badge
+at the top of this page.
+
 Project sponsorship 🙌
 ======================
 
@@ -749,4 +747,5 @@ Glances is distributed under the LGPL version 3 license. See ``COPYING`` for mor
 .. _contributors: https://github.com/nicolargo/glances/graphs/contributors
 .. _launcher: https://github.com/yottajunaid/glances-launcher
 .. _opencode: https://opencode.ai
+.. _Codacy: https://www.codacy.com/
 

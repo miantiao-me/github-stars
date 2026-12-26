@@ -75,7 +75,11 @@ const result = await RuleEngine.evaluate(discountRules, { user, order });
 
 ## 📦 Packages
 
-This monorepo contains two powerful packages:
+See the [workspace feature and test index](docs/implementation.md) for all implementation phases, optional integrations and local verification commands.
+
+For live debugging, see [Rule DevTools](./packages/devtools/README.md#quick-start). Open the floating dock with Alt R, inspect a rule on the page, then follow a recorded decision or step through an isolated draft. The [Vite plugin](./packages/devtools/README.md#framework-installation) injects the dock only during development.
+
+Core and Builder packages
 
 | Package                                                                                                                                                                                                   | Description                                                                 | Install                                 |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------- |
@@ -812,6 +816,8 @@ See our [Contributing Guide](./CONTRIBUTING.md) for details.
 
 ## 🗺️ Roadmap
 
+The version labels below describe the historical plan. See the [implementation phases and verification guide](docs/implementation.md) for current workspace capabilities.
+
 ### Version 1.0 (Current)
 
 - ✅ Core rule engine with 121+ operators
@@ -882,7 +888,7 @@ This project is licensed under the MIT License - see the [LICENSE](./LICENCE) fi
 `@usex/rule-engine-visualizer` is a standalone React Flow viewer for nested rules,
 with explicit TRUE/FALSE decisions, ordered first-match routes and drill-down into
 AND/OR/NONE groups. Search, JSON structure inspection, minimap navigation and light/dark
-themes are included. It displays possible decision paths without executing operators.
+themes are included. Pass a core execution trace to highlight actual decisions, or use the separate FlowEditor to update a policy.
 See [usage and limits](packages/visualizer/README.md).
 
 ```sh
@@ -890,4 +896,6 @@ bun run --filter @usex/rule-engine-visualizer dev
 ```
 
 The JSON playground runs at `http://localhost:5174`.
+
+See the [local playground](apps/playground/README.md) to edit, run and share a rule.
 

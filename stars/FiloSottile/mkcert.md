@@ -1,6 +1,6 @@
 ---
 project: mkcert
-stars: 60069
+stars: 60076
 description: |-
     A simple zero-config tool to make locally trusted development certificates with any names you'd like.
 url: https://github.com/FiloSottile/mkcert

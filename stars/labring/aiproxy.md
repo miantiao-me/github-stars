@@ -1,6 +1,6 @@
 ---
 project: aiproxy
-stars: 577
+stars: 580
 description: |-
     AI Proxy is a high performance AI gateway using OpenAI / Claude / Gemini protocol as the entry point. It features intelligent error handling, multi-channel management, and comprehensive monitoring. With support for multiple models, rate limiting, and multi-tenant isolation.
 url: https://github.com/labring/aiproxy
@@ -150,8 +150,11 @@ docker-compose up -d
 ```bash
 LISTEN=:3000                    # Server listen address
 ADMIN_KEY=your-admin-key        # Admin API key
+ADMIN_API_ALLOWED_IPS=10.0.0.0/8,192.168.1.10  # Only these addresses (IP or CIDR) may call the admin API; unset allows any
 DISABLE_WEB_ROOT=true           # Redirect only `/` to GitHub, keep other web routes available
 ```
+
+Behind a reverse proxy, `ADMIN_API_ALLOWED_IPS` matches the client address that `X-Forwarded-For` names, which is trusted from the proxies of `TRUSTED_PROXIES` only.
 
 #### **Body limits**
 
@@ -171,6 +174,19 @@ SQL_DSN=postgres://user:pass@host:5432/db    # Primary database
 LOG_SQL_DSN=postgres://user:pass@host:5432/log_db  # Log database (optional)
 REDIS=redis://localhost:6379     # Redis for caching
 ```
+
+An empty `SQL_DSN` selects SQLite. An empty `LOG_SQL_DSN` reuses the primary connection. Each DSN can independently select PostgreSQL, MySQL or OceanBase in MySQL mode. Both settings reject unrecognized nonempty DSNs.
+
+This example uses an OceanBase tenant for the primary database and MySQL for logs. URL-encode special characters in credentials, including the `@` in `app@tenant`.
+
+```bash
+SQL_DSN=mysql://app%40tenant:pass@ob:2881/aiproxy?charset=utf8mb4
+LOG_SQL_DSN=mysql://app:pass@mysql:3306/aiproxy_logs?charset=utf8mb4
+```
+
+- Create the databases first with `utf8mb4` and the case-sensitive `utf8mb4_bin` collation. Automatic migration requires permission to create and alter tables and create indexes. Changing a DSN does not copy existing data.
+- The driver also accepts `mysql://app:pass@tcp(host:3306)/aiproxy`. It always enables `parseTime` and `clientFoundRows`. Check the server's `max_allowed_packet` when storing large request details.
+- Run `bash scripts/check-mysql.sh oceanbase` from the repository root to test migrations, restarts and model operations. Use `mysql` or `seekdb` for the other engines. The script requires Go, Docker and OpenSSL and removes its disposable database and Redis containers on exit.
 
 #### **Feature Toggles**
 
@@ -193,9 +209,11 @@ GROUP_MAX_TOKEN_NUM=100        # Max tokens per group
 #### **Logging & Retention**
 
 ```bash
-LOG_STORAGE_HOURS=168          # Log retention (0 = unlimited)
-LOG_DETAIL_STORAGE_HOURS=72    # Detail log retention
-CLEAN_LOG_BATCH_SIZE=5000      # Log cleanup batch size
+LOG_STORAGE_HOURS=168                      # Log retention (0 = unlimited)
+LOG_DETAIL_STORAGE_HOURS=72                # Detail log retention (-1 = disable)
+GROUP_CHANNEL_LOG_STORAGE_HOURS=72         # Group channel log retention (0 = inherit LOG_STORAGE_HOURS, -1 = disable)
+GROUP_CHANNEL_LOG_DETAIL_STORAGE_HOURS=-1  # Group channel detail retention (0 = inherit LOG_DETAIL_STORAGE_HOURS, -1 = disable)
+CLEAN_LOG_BATCH_SIZE=5000                  # Log cleanup batch size
 ```
 
 #### **Security & Access Control**
@@ -376,7 +394,7 @@ AI Proxy provides comprehensive MCP support for extending AI capabilities:
 
 - Go 1.24+
 - Node.js 22+ (for frontend development)
-- PostgreSQL (optional, SQLite by default)
+- PostgreSQL, MySQL or OceanBase in MySQL mode (optional, SQLite by default)
 - Redis (optional, for caching)
 
 ### Building from Source

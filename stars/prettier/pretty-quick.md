@@ -1,6 +1,6 @@
 ---
 project: pretty-quick
-stars: 2292
+stars: 2293
 description: |-
     ⚡ Get Pretty Quick
 url: https://github.com/prettier/pretty-quick

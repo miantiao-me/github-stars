@@ -1,6 +1,6 @@
 ---
 project: magick.css
-stars: 1044
+stars: 1045
 description: |-
     magically playful, yet simple styling. all in one file.
 url: https://github.com/wintermute-cell/magick.css

@@ -1,6 +1,6 @@
 ---
 project: KittenTTS
-stars: 17310
+stars: 17340
 description: |-
     Open-source Frontier TTS and ASR 😻 
 url: https://github.com/KittenML/KittenTTS

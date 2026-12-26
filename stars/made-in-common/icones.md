@@ -1,6 +1,6 @@
 ---
 project: icones
-stars: 7672
+stars: 7689
 description: |-
     ⚡️ Icon Explorer with Instant searching, powered by Iconify
 url: https://github.com/made-in-common/icones

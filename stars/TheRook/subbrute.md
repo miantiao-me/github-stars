@@ -1,6 +1,6 @@
 ---
 project: subbrute
-stars: 3542
+stars: 3543
 description: |-
     A DNS meta-query spider that enumerates DNS records, and subdomains.
 url: https://github.com/TheRook/subbrute

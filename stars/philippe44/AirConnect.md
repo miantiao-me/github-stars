@@ -1,6 +1,6 @@
 ---
 project: AirConnect
-stars: 4260
+stars: 4266
 description: |-
     Use AirPlay to stream to UPnP/Sonos & Chromecast devices
 url: https://github.com/philippe44/AirConnect

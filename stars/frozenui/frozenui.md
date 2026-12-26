@@ -1,6 +1,6 @@
 ---
 project: frozenui
-stars: 2972
+stars: 2970
 description: |-
     FrozenUI的CSS组件库，基于腾讯手Q样式规范，腾讯QXD出品
 url: https://github.com/frozenui/frozenui

@@ -1,6 +1,6 @@
 ---
 project: gatus
-stars: 13180
+stars: 13224
 description: |-
     Automated developer-oriented status page with alerting and incident support
 url: https://github.com/TwiN/gatus
